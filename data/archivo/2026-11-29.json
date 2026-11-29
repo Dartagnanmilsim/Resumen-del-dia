@@ -1,0 +1,589 @@
+{
+  "fecha": "2026-11-29",
+  "generado": "2026-11-29T10:39:17.419863Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Semana decisiva para la Ley de Rescate: la ponencia se radica el lunes y la oposición presenta una alternativa; la OPEP+ define hoy la producción de 2027 y la TRM baja a cerca de $3.498.",
+  "lo_esencial": [
+    "Ley de Rescate: la ponencia se radica el lunes 30 y el debate inicia el 1 de diciembre; la oposición presentó una ponencia alternativa.",
+    "Un atentado contra torres de energía dejó sin luz a cinco departamentos del suroccidente; Nariño ya recuperó el servicio.",
+    "El Gobierno seguirá desmontando esquemas de la UNP y niega haber reducido la protección de Petro.",
+    "La OPEP+ se reúne hoy; se espera que mantenga las metas del primer trimestre de 2027.",
+    "El rial iraní toca mínimos récord cerca de 3 millones por dólar por el bloqueo de EE. UU.",
+    "Zelensky restringe la información sobre daños a la infraestructura crítica de Ucrania."
+  ],
+  "colombia": [
+    {
+      "titulo": "Ley de Rescate: la ponencia se radica este lunes y el debate arranca el 1 de diciembre; la oposición presenta una alternativa",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "La ponencia para primer debate se radicaría el lunes 30 de noviembre; ese día se citaría a sesión para anunciar el proyecto, requisito para votarlo, y el debate arrancaría el martes 1 de diciembre, según La República. Las comisiones económicas tendrán menos de tres semanas, hasta el 16 de diciembre. Según Infobae, la bancada de oposición radicó una ponencia alternativa que propone que el ajuste recaiga en la clase alta y no en los estratos 1, 2 y 3, con cambios en la declaración de renta. Yahoo Noticias reporta, entre los nuevos impuestos en discusión, IVA a arriendos turísticos, una sobretasa a los más ricos y un mayor impuesto al carbono. Según reportes de prensa, el presidente de la Comisión Tercera de la Cámara dijo que aún no hay acuerdos con el Gobierno.",
+      "por_que_importa": "La ponencia definirá qué impuestos quedan para 2027 y el tamaño real del ajuste fiscal, clave para el peso y la deuda.",
+      "perspectivas": [
+        {
+          "medio": "La República",
+          "enfoque": "Se centra en el calendario y lo que queda, sale y se discute."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Explica la ponencia alternativa de la oposición."
+        },
+        {
+          "medio": "Yahoo Noticias",
+          "enfoque": "Detalla los nuevos impuestos en discusión."
+        }
+      ],
+      "coincidencias": "El calendario es muy apretado y el texto aún no tiene consenso.",
+      "diferencias": "El Gobierno defiende su paquete; la oposición propone cargar el ajuste en los ingresos altos.",
+      "analisis": "Con dos ponencias en juego, la negociación de esta semana definirá si el Gobierno logra mayoría en comisiones. Los cambios recientes reducen el recaudo previsto.",
+      "implicaciones": "Empresas de turismo, energía con emisiones de carbono y personas de altos ingresos deben seguir el texto del lunes.",
+      "que_vigilar": "Radicación de la ponencia (30 nov) y votación del 1–2 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "La República",
+          "titulo": "Ponencia de la Ley de Rescate se radicará el lunes y el debate iniciará el 1 de diciembre",
+          "url": "https://www.larepublica.co/economia/ponencia-de-la-ley-de-rescate-se-radicara-el-lunes-y-el-debate-iniciara-el-1-de-diciembre-4532208"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Presentan propuesta para que la ley de rescate del Gobierno impacte a la clase alta y no a los estratos 1, 2 y 3",
+          "url": "https://www.infobae.com/colombia/2026/11/25/presentan-propuesta-para-que-la-ley-de-rescate-del-gobierno-impacte-a-la-clase-alta-y-no-a-los-estratos-1-2-y-3-asi-seria-la-declaracion-de-renta/"
+        },
+        {
+          "medio": "Yahoo Noticias",
+          "titulo": "IVA a arriendos turísticos, sobretasa a los más ricos y más al carbono: nuevos impuestos de la Ley de Rescate",
+          "url": "https://es-us.noticias.yahoo.com/iva-arriendos-tur%C3%ADsticos-sobretasa-ricos-160944743.html"
+        },
+        {
+          "medio": "La República",
+          "titulo": "Qué queda, qué se discute y qué sale hasta ahora de la Ley de Rescate Económico",
+          "url": "https://www.larepublica.co/economia/que-queda-que-se-discute-y-que-sale-hasta-ahora-de-la-ley-de-rescate-economico-4528829"
+        }
+      ]
+    },
+    {
+      "titulo": "Atentado contra torres de energía dejó sin luz a cinco departamentos; Nariño recupera el servicio",
+      "categoria": "Infraestructura y seguridad",
+      "importancia": 4,
+      "resumen": "La noche del martes 24, un atentado derribó torres de 230 kV en Taminango (Nariño) y afectó los circuitos entre las subestaciones San Bernardino (Cauca) y Jamondino (Pasto), según El Tiempo. Hubo cortes en Nariño, Putumayo, Caquetá, Huila y Cauca. El Gobierno lo atribuyó preliminarmente a disidencias de las FARC y ordenó un plan especial para proteger redes eléctricas y de gas. Según Cambio, con datos de XM, el 25 se atendía solo 57 % de la demanda del bloque Cauca-Nariño. El Tiempo reporta que Cedenar confirmó el restablecimiento total en Nariño.",
+      "por_que_importa": "Los ataques a la infraestructura eléctrica afectan la producción, el comercio y los costos de las empresas del suroccidente.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Detalla la ubicación de las torres y la respuesta presidencial."
+        },
+        {
+          "medio": "Cambio",
+          "enfoque": "Sigue la recuperación con datos de XM."
+        },
+        {
+          "medio": "KienyKe",
+          "enfoque": "Destaca la orden de reforzar la seguridad energética."
+        }
+      ],
+      "coincidencias": "Fue un atentado contra la transmisión eléctrica con impacto regional amplio.",
+      "diferencias": "La autoría es preliminar; las cifras de recuperación cambian según el momento del reporte.",
+      "analisis": "Atacar la red eléctrica es una forma de presión de los grupos armados con alto costo económico. Proteger miles de kilómetros de líneas es difícil.",
+      "implicaciones": "Empresas en el suroccidente deben revisar planes de respaldo energético.",
+      "que_vigilar": "Nuevos ataques a infraestructura y resultados del plan de protección.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Atentado terrorista ocasiona apagón en Nariño, Putumayo, Caquetá, Huila y Cauca",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-terrorista-ocasiona-apagon-en-narino-putumayo-caqueta-huila-y-cauca-donde-quedan-las-torres-de-energia-que-derribaron-3604052"
+        },
+        {
+          "medio": "Cambio",
+          "titulo": "Atentado en el suroccidente dejó sin luz a cinco departamentos: así avanza el servicio",
+          "url": "https://cambiocolombia.com/pais/articulo/2026/11/atentado-terrorista-provoco-apagon-en-cinco-departamentos-asi-avanza-la-recuperacion-de-energia"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Nariño recupera el 100 por ciento de la energía tras apagón por atentado contra torres en Taminango",
+          "url": "https://eltiempo.com/colombia/otras-ciudades/narino-recupera-el-100-por-ciento-de-la-energia-tras-apagon-por-atentado-contra-torres-en-taminango-cedenar-confirmo-el-restablecimiento-total-3604964"
+        },
+        {
+          "medio": "KienyKe",
+          "titulo": "Atentado terrorista provocó apagón en Nariño, Putumayo y Cauca",
+          "url": "https://www.kienyke.com/colombia/atentado-provoco-apagon-en-narino-putumayo-y-cauca"
+        }
+      ]
+    },
+    {
+      "titulo": "El Gobierno seguirá desmontando esquemas de la UNP y niega haber reducido la protección de Petro",
+      "categoria": "Gobierno",
+      "importancia": 3,
+      "resumen": "El presidente De la Espriella anunció que seguirá desmontando esquemas de protección de la UNP asignados a personas que, según el Gobierno, no los necesitan, y ordenó que los veteranos de la Fuerza Pública sean 45 % de los equipos de protección, según Infobae. El vocero del Gobierno negó que al expresidente Petro le hayan retirado vehículos blindados y dijo que su esquema 'se mantiene intacto'. Por separado, el Gobierno informó 14 nuevas deportaciones, con lo que suma más de 1.000, según El Espectador. Iván Cepeda criticó la decisión de retirar el cuadro presidencial de Petro de la Casa de Nariño, según Infobae.",
+      "por_que_importa": "La protección de líderes políticos es sensible en un clima de alta polarización y violencia.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Recoge el anuncio sobre la UNP y la respuesta a Petro."
+        },
+        {
+          "medio": "El Espectador",
+          "enfoque": "Destaca la cifra de deportaciones."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Recoge la crítica de Cepeda sobre el cuadro de Petro."
+        }
+      ],
+      "coincidencias": "Hay un nuevo frente de tensión entre el Gobierno y Petro.",
+      "diferencias": "Petro denuncia una reducción de su protección; el Gobierno la niega.",
+      "analisis": "Para el Gobierno, se trata de racionalizar costos y criterios. Para la oposición, de un mensaje político hacia el expresidente. La versión de cada parte no ha sido verificada de forma independiente.",
+      "implicaciones": "La polarización puede complicar los acuerdos legislativos de esta semana.",
+      "que_vigilar": "Posibles acciones judiciales sobre los esquemas de protección.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Gobierno seguirá desmontando esquemas de seguridad de la UNP y ordenó aumentar al 45% la participación de veteranos",
+          "url": "https://www.infobae.com/colombia/2026/11/29/gobierno-seguira-desmontando-esquemas-de-seguridad-de-la-unp-y-ordeno-aumentar-al-45-la-participacion-de-veteranos/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Vocero del Gobierno De la Espriella negó que a Petro le retiraron los carros blindados asignados a su esquema de seguridad",
+          "url": "https://www.infobae.com/colombia/2026/11/29/vocero-del-gobierno-de-la-espriella-nego-que-a-petro-le-retiraron-los-carros-blindados-asignados-a-su-esquema-de-seguridad-esta-mintiendo/"
+        },
+        {
+          "medio": "El Espectador",
+          "titulo": "Gobierno De la Espriella llevó a cabo nuevas deportaciones: ya suman más de 1.000",
+          "url": "https://www.elespectador.com/politica/gobierno-de-la-espriella-ejecuto-nuevas-deportaciones-ya-suman-mas-de-1-000/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Iván Cepeda rechazó la decisión del gobierno de retirar el cuadro presidencial de Petro de la Casa de Nariño",
+          "url": "https://www.infobae.com/colombia/2026/11/28/ivan-cepeda-rechazo-la-decision-del-gobierno-de-abelardo-de-la-espriella-de-retirar-el-cuadro-presidencial-de-petro-de-la-casa-de-narino-no-podra-borrar-su-legado/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "La OPEP+ se reúne hoy para fijar la producción de 2027; se espera que mantenga las metas del primer trimestre",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "Los ministros de la OPEP+ se reúnen este domingo 29. Según fuentes citadas por la prensa, hay un acuerdo de principio para mantener sin cambios las metas del primer trimestre de 2027, aunque no hay decisión final, según JBizNews. Las cuotas de 2027 dependen de una revisión de capacidad: Irak rechaza un estimado preliminar de 4,9 millones de barriles diarios y Kazajistán pide uno mayor, según House of Saud. Jorge León, de Rystad, la calificó como 'una de las reuniones más complicadas en años'. La guerra con Irán complica las líneas base.",
+      "por_que_importa": "La decisión fijará el piso del precio del crudo en 2027, determinante para los ingresos de Ecopetrol y de la Nación.",
+      "perspectivas": [
+        {
+          "medio": "JBizNews",
+          "enfoque": "Recoge el acuerdo de principio según fuentes."
+        },
+        {
+          "medio": "House of Saud",
+          "enfoque": "Detalla las disputas por la capacidad de producción."
+        },
+        {
+          "medio": "Wisevoter",
+          "enfoque": "Resume la agenda de la reunión."
+        }
+      ],
+      "coincidencias": "Se espera continuidad en el corto plazo y un debate difícil sobre 2027.",
+      "diferencias": "Unos reportes hablan de mantener metas; otros, de aplazar el marco anual completo.",
+      "analisis": "Mantener cuotas sostendría el Brent cerca de US$95. Un desacuerdo sobre capacidades podría abrir la puerta a más producción y menores precios.",
+      "implicaciones": "El resultado afectará las proyecciones de ingresos petroleros en el debate fiscal colombiano.",
+      "que_vigilar": "Comunicado oficial de la OPEP+ y reacción del Brent el lunes.",
+      "fuentes": [
+        {
+          "medio": "JBizNews",
+          "titulo": "OPEC+ set to keep Q1 2027 output targets unchanged at Sunday meeting, sources say",
+          "url": "https://jbiznews.com/opec-set-to-keep-q1-2027-output-targets-unchanged-at-sunday-meeting-sources-say/"
+        },
+        {
+          "medio": "House of Saud",
+          "titulo": "OPEC+ Meets Nov 29 to Set 2027 Oil Quotas",
+          "url": "https://houseofsaud.com/opec-nov29-2027-quotas/"
+        },
+        {
+          "medio": "Wisevoter",
+          "titulo": "OPEC+ Ministers Meet to Set 2027 Oil Output",
+          "url": "https://wisevoter.com/world/2026/11/29/opec-ministers-meet-2027-oil-production-plans"
+        }
+      ]
+    },
+    {
+      "titulo": "El rial iraní toca mínimos récord cerca de 3 millones por dólar; EE. UU. inhabilita un buque que intentó romper el bloqueo",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "El dólar se vendía el sábado en cerca de 2,99 millones de riales en el mercado libre, frente a 2,938 millones el viernes, según Investing.com y Arab News, que lo atribuyen a las sanciones y al bloqueo naval. JFeed reporta que el domingo el rial superó por primera vez los 3 millones. El Comando Central de EE. UU. dijo el viernes que inhabilitó la propulsión de un buque comercial que intentó romper el bloqueo, sin heridos en la tripulación, según The Times of Israel. Irán advirtió a Irak que no sea 'herramienta' de los esfuerzos de bloqueo.",
+      "por_que_importa": "La presión económica sobre Irán puede forzar una negociación o aumentar el riesgo de escalada, con efecto sobre el petróleo.",
+      "perspectivas": [
+        {
+          "medio": "Arab News",
+          "enfoque": "Mirada regional sobre el colapso de la moneda."
+        },
+        {
+          "medio": "The Times of Israel",
+          "enfoque": "Pone el foco en la aplicación del bloqueo."
+        },
+        {
+          "medio": "Gulf News",
+          "enfoque": "Pregunta si cunde el pánico en Teherán por el 'asedio económico'."
+        }
+      ],
+      "coincidencias": "La economía iraní está bajo fuerte presión por el bloqueo y las sanciones.",
+      "diferencias": "Las fuentes difieren sobre si el rial cruzó los 3 millones el sábado o el domingo.",
+      "analisis": "Washington apuesta a que el costo económico fuerce concesiones. El riesgo es que Teherán responda con más ataques en el Golfo.",
+      "implicaciones": "Volatilidad del crudo y del transporte marítimo.",
+      "que_vigilar": "Nuevos intentos de romper el bloqueo y mediación de Catar.",
+      "fuentes": [
+        {
+          "medio": "Arab News",
+          "titulo": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+          "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407"
+        },
+        {
+          "medio": "The Times of Israel",
+          "titulo": "Iran warns Iraq not to be 'tool' of US blockade efforts amid oil smuggling crackdown",
+          "url": "https://www.timesofisrael.com/iran-warns-iraq-not-to-be-tool-of-us-blockade-efforts-amid-oil-smuggling-crackdown/"
+        },
+        {
+          "medio": "Gulf News",
+          "titulo": "Is panic setting in? How Iran is feeling the heat of Trump's economic siege",
+          "url": "https://gulfnews.com/world/mena/is-panic-setting-in-how-iran-is-feeling-the-heat-of-trump-s-economic-siege-1.500759131"
+        }
+      ]
+    },
+    {
+      "titulo": "Zelensky restringe la información sobre daños a la infraestructura crítica; Ucrania derriba por primera vez un dron con láser",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "Zelensky firmó el 28 de noviembre un decreto que ordena al Gobierno tomar medidas urgentes contra la publicación de información sobre daños, tiempos de reparación y estructuras de protección en energía, combustibles y servicios públicos, según Kyiv Independent. Las autoridades dicen que busca impedir que Moscú mida la eficacia de sus ataques, según France 24. Brave1 informó que Ucrania usó por primera vez un arma láser para derribar un dron ruso de propulsión a chorro, una tecnología aún experimental.",
+      "por_que_importa": "Muestra la intensidad de los ataques rusos contra la energía antes del invierno y el riesgo de nuevas alzas en precios energéticos europeos.",
+      "perspectivas": [
+        {
+          "medio": "Kyiv Independent",
+          "enfoque": "Detalla el alcance del decreto."
+        },
+        {
+          "medio": "France 24",
+          "enfoque": "Combina el decreto con el uso del láser."
+        },
+        {
+          "medio": "Tempo (Indonesia)",
+          "enfoque": "Mirada asiática centrada en la restricción informativa."
+        }
+      ],
+      "coincidencias": "Ucrania endurece el control de información en plena ofensiva rusa contra la energía.",
+      "diferencias": "Unos medios lo presentan como prohibición; otros, como instrucción al Gobierno con aplicación incierta.",
+      "analisis": "La medida responde a razones de seguridad, pero plantea dudas sobre transparencia. La guerra sigue sin alto el fuego.",
+      "implicaciones": "Efecto indirecto en precios de energía y fertilizantes.",
+      "que_vigilar": "Nuevos ataques rusos a la red ucraniana y conversaciones de paz.",
+      "fuentes": [
+        {
+          "medio": "Kyiv Independent",
+          "titulo": "Zelensky restricts media coverage of critical infrastructure targeted by Russian attacks",
+          "url": "https://kyivindependent.com/zelensky-restricts-media-coverage-of-critical-infrastructure-targeted-by-russian-attacks/"
+        },
+        {
+          "medio": "France 24",
+          "titulo": "Zelensky limits reporting on Russian strike damage to critical infrastructure",
+          "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault"
+        },
+        {
+          "medio": "Tempo",
+          "titulo": "Amid Russian Strikes, Ukraine Restricts Reporting on Their Impact",
+          "url": "https://en.tempo.co/read/2124635/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Fin de semana sin operaciones: los indicadores corresponden al cierre del viernes 27. La TRM vigente para el fin de semana baja a cerca de $3.498, reflejando la caída del dólar del viernes. La decisión de la OPEP+ de este domingo marcará la apertura del petróleo el lunes. En Colombia, la ponencia de la Ley de Rescate será el principal factor para el peso esta semana.",
+  "agenda": [
+    "Hoy, 29 de noviembre: reunión de la OPEP+ sobre producción de 2027.",
+    "30 de noviembre: radicación prevista de la ponencia de la Ley de Rescate y anuncio del proyecto.",
+    "1–2 de diciembre: debate y votación prevista en comisiones económicas conjuntas.",
+    "9 de diciembre: decisión de tasas de la Reserva Federal.",
+    "16 de diciembre: fin del periodo ordinario del Congreso.",
+    "18 de diciembre: decisión de tasas del Banco de la República.",
+    "10 de enero de 2027: vence la tregua comercial entre EE. UU. y China."
+  ],
+  "balance_cobertura": "Edición de domingo. La TRM del fin de semana ($3.498,46) proviene de sitios de cotización y de un reporte atribuido a Portafolio que no se pudo abrir; Minuto30 había indicado que regiría $3.630,89, por lo que el dato debe confirmarse con la Superfinanciera. Los demás mercados son los cierres del viernes 27. El resultado de la OPEP+ no se conocía al cierre. La autoría del atentado eléctrico es preliminar. La versión sobre la protección de Petro es del Gobierno; la de Petro no fue verificada. El cruce de 3 millones de riales por dólar tiene fechas distintas según la fuente. La ponencia alternativa de la oposición fue reportada el 25 de noviembre. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3498.46,
+      "variacion_pct": -3.65,
+      "variacion_mes_pct": null,
+      "vigencia": "28–30 nov (dato de sitios de cotización)",
+      "fuente": "Superfinanciera (vía DolarHoy / Dolar-Colombia.net)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3488.0,
+      "variacion_pct": -1.88,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "El Comercio"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 95.44,
+      "variacion_pct": -1.2,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Reuters (vía mlq.ai / The Circuitry)"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI (ene.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 83.08,
+      "variacion_pct": -0.7,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Reuters (vía The Circuitry)"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7297.49,
+      "variacion_pct": 1.6,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24129.5,
+      "variacion_pct": 2.31,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50774.94,
+      "variacion_pct": 1.18,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Yahoo Finance"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,30 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/amp/economia/sectores/inflacion-en-colombia-no-da-tregua-y-llego-al-6-30-en-octubre-los-detalles-que-revelo-el-dane-3599737",
+      "comentario": "Tercer mes al alza; mensual 0,20 %, año corrido 5,94 %; hogares vulnerables 6,39 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "3,75 %–4,00 %",
+      "fecha_dato": "Decisión del 28 oct 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
+      "comentario": "Próxima decisión el 9 de diciembre. Las minutas de octubre y el gobernador Waller apuntan a una posible alza; las probabilidades de mercado citadas varían según la fuente."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "CUT propone 38,5 %; escenarios técnicos entre 8 % y 10 %."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,1 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS (vía CNBC)",
+      "url": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html",
+      "comentario": "165.000 empleos nuevos, muy por encima de lo esperado."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "+0,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "comentario": "Subyacente +0,3 %; ambos por encima de lo esperado. Sin tasa anual oficial."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 21,
+    "medios": [
+      {
+        "medio": "Infobae",
+        "articulos": 4,
+        "ok": true
+      },
+      {
+        "medio": "La República",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Noticias",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Cambio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "KienyKe",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Espectador",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "JBizNews",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "House of Saud",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Wisevoter",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Arab News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Times of Israel",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Gulf News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Kyiv Independent",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "France 24",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Tempo",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}

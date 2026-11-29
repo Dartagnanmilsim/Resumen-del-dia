@@ -1,338 +1,305 @@
 {
-  "fecha": "2026-11-28",
-  "generado": "2026-11-28T10:39:59.127608Z",
+  "fecha": "2026-11-29",
+  "generado": "2026-11-29T10:39:17.419863Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "El dólar da un respiro y baja a cerca de $3.488 mientras Wall Street cierra su mejor semana desde 2025; la Ley de Rescate termina sus audiencias y la OPEP+ decide este domingo.",
+  "titular_del_dia": "Semana decisiva para la Ley de Rescate: la ponencia se radica el lunes y la oposición presenta una alternativa; la OPEP+ define hoy la producción de 2027 y la TRM baja a cerca de $3.498.",
   "lo_esencial": [
-    "El dólar cerró el viernes cerca de $3.488; la TRM se frenó en $3.630,89 tras seis alzas seguidas.",
-    "134 capturas en operativos en Cesar y Antioquia; el Gobierno ordena ofensiva contra el ELN en el Catatumbo.",
-    "Ley de Rescate: cerraron las audiencias en Barranquilla; la ponencia se radicaría el lunes 30.",
-    "Wall Street ganó cerca de 5,6 % en la semana (S&P 500), su mejor desde abril de 2025.",
-    "El Brent logró su primera ganancia semanal de noviembre; la OPEP+ mantendría cuotas, según fuentes.",
-    "China rechaza los nuevos aranceles de EE. UU.; la UE elige a Hernández de Cos para presidir el BCE."
+    "Ley de Rescate: la ponencia se radica el lunes 30 y el debate inicia el 1 de diciembre; la oposición presentó una ponencia alternativa.",
+    "Un atentado contra torres de energía dejó sin luz a cinco departamentos del suroccidente; Nariño ya recuperó el servicio.",
+    "El Gobierno seguirá desmontando esquemas de la UNP y niega haber reducido la protección de Petro.",
+    "La OPEP+ se reúne hoy; se espera que mantenga las metas del primer trimestre de 2027.",
+    "El rial iraní toca mínimos récord cerca de 3 millones por dólar por el bloqueo de EE. UU.",
+    "Zelensky restringe la información sobre daños a la infraestructura crítica de Ucrania."
   ],
   "colombia": [
     {
-      "titulo": "El dólar baja a cerca de $3.488 el viernes; la TRM se frena en $3.630,89 tras seis alzas seguidas",
-      "categoria": "Mercados",
-      "importancia": 5,
-      "resumen": "La TRM del viernes 27 quedó en $3.630,89, igual a la del jueves, tras seis días hábiles al alza, según Minuto30; es $303,93 más que hace una semana. En el mercado, el dólar cerró el viernes cerca de $3.488, $67 menos que el cierre del miércoles 25 ($3.555), según El Comercio; el promedio de la jornada fue $3.498,33. En casas de cambio, la compra promedió $3.396,09 y la venta $3.531,30, según la misma fuente.",
-      "por_que_importa": "El respiro del peso al cierre de la semana reduce algo la presión sobre importadores, aunque la TRM, usada en contratos, sigue en máximos de seis meses.",
-      "perspectivas": [
-        {
-          "medio": "Minuto30",
-          "enfoque": "Destaca que la TRM frenó su escalada."
-        },
-        {
-          "medio": "El Comercio (Perú)",
-          "enfoque": "Reporta el cierre del viernes y precios en casas de cambio."
-        },
-        {
-          "medio": "Semana",
-          "enfoque": "Se centra en dónde pagan más las casas de cambio."
-        }
-      ],
-      "coincidencias": "El dólar de contado bajó al final de la semana mientras la TRM se estabilizó.",
-      "diferencias": "Algunos sitios publicaron una TRM de $3.517,40 para el 27 que no coincide con la mayoría y parece un error.",
-      "analisis": "El rebote de Wall Street y el alivio arancelario ayudaron al peso. La TRM del fin de semana debería reflejar la baja del viernes.",
-      "implicaciones": "Para pagos en dólares, la baja del contado puede ser una ventana; la TRM tardará en reflejarla.",
-      "que_vigilar": "TRM vigente del 28 al 30 de noviembre y apertura del lunes.",
-      "fuentes": [
-        {
-          "medio": "Minuto30",
-          "titulo": "Dólar hoy en Colombia: la TRM frenó su escalada, así quedó este viernes 27 de noviembre",
-          "url": "https://www.minuto30.com/dolar-hoy-en-colombia-la-trm-freno-su-escalada-asi-quedo-este-viernes-27-de-noviembre/1735413/"
-        },
-        {
-          "medio": "El Comercio (Perú)",
-          "titulo": "¿A cuánto cerró el dólar en Colombia hoy, viernes 27 de noviembre de 2026?",
-          "url": "https://elcomercio.pe/mag/a-cuanto-cerro-el-dolar-en-colombia-hoy-viernes-27-de-noviembre-de-2026-nnda-nnrt-noticia/"
-        },
-        {
-          "medio": "Semana",
-          "titulo": "Dólar en Colombia hoy, 27 de noviembre: así está el precio en casas de cambio y dónde pagan más",
-          "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-en-colombia-hoy-27-de-noviembre-asi-esta-el-precio-en-casas-de-cambio-y-donde-pagan-mas/202607/"
-        }
-      ]
-    },
-    {
-      "titulo": "134 capturas en Cesar y Antioquia; el Gobierno ordena ofensiva contra el ELN en el Catatumbo",
-      "categoria": "Orden público",
-      "importancia": 4,
-      "resumen": "El presidente anunció 134 capturas en operativos de seguridad urbana el jueves 26, según Blu Radio. Según Minuto30, en Antioquia la operación 'Cerco Épico 2.0' movilizó 1.182 uniformados, hizo 116 allanamientos en 18 municipios y capturó a 64 personas; en Cesar, la operación 'Eccehomo' detuvo a 70 personas en ocho municipios, con 19 estructuras criminales afectadas en total. Según el resumen Colombia Hoy, el Gobierno ordenó una ofensiva contra el ELN en el Catatumbo tras el asesinato de Anyi Jácome. Minuto30 reporta dos policías heridos por una explosión en Los Patios (Norte de Santander), atribuida por las autoridades a estructuras urbanas del ELN.",
-      "por_que_importa": "La seguridad urbana y regional incide en el comercio, la logística y los costos de las empresas en el nororiente y el Caribe.",
-      "perspectivas": [
-        {
-          "medio": "Blu Radio",
-          "enfoque": "Recoge el anuncio presidencial."
-        },
-        {
-          "medio": "Minuto30",
-          "enfoque": "Detalla el balance por departamento."
-        },
-        {
-          "medio": "Colombia Hoy",
-          "enfoque": "Resume el contexto de la ofensiva contra el ELN."
-        }
-      ],
-      "coincidencias": "Operativos masivos y una estrategia de ofensiva contra el ELN.",
-      "diferencias": "El resumen de Colombia Hoy habla de 113 capturados en Antioquia, cifra que no coincide con el desglose policial (64).",
-      "analisis": "El Gobierno muestra resultados operativos para respaldar su política de seguridad. El ELN mantiene capacidad de ataque urbano, como en Los Patios.",
-      "implicaciones": "Empresas en Norte de Santander y Cesar deben reforzar protocolos; el Catatumbo sigue siendo zona de alto riesgo.",
-      "que_vigilar": "Resultados de la ofensiva en el Catatumbo y posibles retaliaciones del ELN.",
-      "fuentes": [
-        {
-          "medio": "Blu Radio",
-          "titulo": "Presidente anuncia 134 capturas en Cesar y Antioquia tras nuevos operativos de seguridad urbana",
-          "url": "https://www.bluradio.com/regiones/caribe/presidente-anuncia-134-capturas-en-cesar-y-antioquia-tras-nuevos-operativos-de-seguridad-urbana-rg10"
-        },
-        {
-          "medio": "Minuto30",
-          "titulo": "134 capturados en Cesar y Antioquia: el balance de los nuevos operativos ordenados por De la Espriella",
-          "url": "https://www.minuto30.com/134-capturados-en-cesar-y-antioquia-el-balance-de-los-nuevos-operativos-ordenados-por-de-la-espriella/1735397/"
-        },
-        {
-          "medio": "Minuto30",
-          "titulo": "Reportan dos policías heridos tras explosión en Los Patios, Norte de Santander",
-          "url": "https://www.minuto30.com/usaron-un-cadaver-como-senuelo-dos-policias-heridos-tras-explosion-en-los-patios-norte-de-santander/1735403/"
-        },
-        {
-          "medio": "Colombia Hoy",
-          "titulo": "Colombia Hoy — viernes, 27 de noviembre de 2026",
-          "url": "https://colombiahoy.substack.com/p/colombia-hoy-viernes-27-de-noviembre"
-        }
-      ]
-    },
-    {
-      "titulo": "Ley de Rescate: cierra la ronda de audiencias en Barranquilla; el vicepresidente insiste en el riesgo de crisis sin ajuste",
+      "titulo": "Ley de Rescate: la ponencia se radica este lunes y el debate arranca el 1 de diciembre; la oposición presenta una alternativa",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "Barranquilla fue sede el viernes 27 de la última audiencia pública regional, donde gremios, sindicatos y organizaciones del Caribe expusieron sus preocupaciones, según CV Noticias. El vicepresidente José Manuel Restrepo sostuvo que sin ley fiscal Colombia enfrentaría una recesión, según 360 Radio; antes había advertido, según Bloomberg Línea, de un riesgo de impago si no hay solución fiscal. La ponencia se radicaría el lunes 30 y la votación en primer debate está prevista para el 1–2 de diciembre. Si no se aprueba antes del 16 de diciembre, el Gobierno podría convocar sesiones extraordinarias.",
-      "por_que_importa": "La próxima semana define el primer debate de la reforma más importante del Gobierno y la señal fiscal para los mercados.",
+      "resumen": "La ponencia para primer debate se radicaría el lunes 30 de noviembre; ese día se citaría a sesión para anunciar el proyecto, requisito para votarlo, y el debate arrancaría el martes 1 de diciembre, según La República. Las comisiones económicas tendrán menos de tres semanas, hasta el 16 de diciembre. Según Infobae, la bancada de oposición radicó una ponencia alternativa que propone que el ajuste recaiga en la clase alta y no en los estratos 1, 2 y 3, con cambios en la declaración de renta. Yahoo Noticias reporta, entre los nuevos impuestos en discusión, IVA a arriendos turísticos, una sobretasa a los más ricos y un mayor impuesto al carbono. Según reportes de prensa, el presidente de la Comisión Tercera de la Cámara dijo que aún no hay acuerdos con el Gobierno.",
+      "por_que_importa": "La ponencia definirá qué impuestos quedan para 2027 y el tamaño real del ajuste fiscal, clave para el peso y la deuda.",
       "perspectivas": [
         {
-          "medio": "CV Noticias",
-          "enfoque": "Recoge las preocupaciones de gremios y sindicatos del Caribe."
+          "medio": "La República",
+          "enfoque": "Se centra en el calendario y lo que queda, sale y se discute."
         },
         {
-          "medio": "360 Radio",
-          "enfoque": "Destaca la advertencia de recesión del vicepresidente."
+          "medio": "Infobae",
+          "enfoque": "Explica la ponencia alternativa de la oposición."
         },
         {
-          "medio": "Bloomberg Línea",
-          "enfoque": "Enmarca el riesgo de impago."
+          "medio": "Yahoo Noticias",
+          "enfoque": "Detalla los nuevos impuestos en discusión."
         }
       ],
-      "coincidencias": "Calendario apretado y urgencia del Gobierno.",
-      "diferencias": "El Gobierno advierte de crisis sin la ley; sectores afectados y parte del Congreso cuestionan sus impuestos.",
-      "analisis": "Las advertencias del Gobierno buscan sumar votos en una semana decisiva. El tamaño final del ajuste dependerá de cuántas concesiones sectoriales incluya la ponencia.",
-      "implicaciones": "Las empresas deben revisar la ponencia del lunes para conocer los impuestos que sobreviven.",
-      "que_vigilar": "Ponencia del 30 de noviembre y votación del 1–2 de diciembre.",
+      "coincidencias": "El calendario es muy apretado y el texto aún no tiene consenso.",
+      "diferencias": "El Gobierno defiende su paquete; la oposición propone cargar el ajuste en los ingresos altos.",
+      "analisis": "Con dos ponencias en juego, la negociación de esta semana definirá si el Gobierno logra mayoría en comisiones. Los cambios recientes reducen el recaudo previsto.",
+      "implicaciones": "Empresas de turismo, energía con emisiones de carbono y personas de altos ingresos deben seguir el texto del lunes.",
+      "que_vigilar": "Radicación de la ponencia (30 nov) y votación del 1–2 de diciembre.",
       "fuentes": [
         {
-          "medio": "CV Noticias",
-          "titulo": "Congreso debate en Barranquilla el proyecto de Ley de Rescate Económico",
-          "url": "https://cvnoticias.com.co/ley-rescate-economico-debate-barranquilla/"
+          "medio": "La República",
+          "titulo": "Ponencia de la Ley de Rescate se radicará el lunes y el debate iniciará el 1 de diciembre",
+          "url": "https://www.larepublica.co/economia/ponencia-de-la-ley-de-rescate-se-radicara-el-lunes-y-el-debate-iniciara-el-1-de-diciembre-4532208"
         },
         {
-          "medio": "360 Radio",
-          "titulo": "Sin Ley Fiscal, Colombia enfrentaría una recesión",
-          "url": "https://360radio.com.co/sin-ley-fiscal-colombia-enfrentar-recesion/237196"
+          "medio": "Infobae",
+          "titulo": "Presentan propuesta para que la ley de rescate del Gobierno impacte a la clase alta y no a los estratos 1, 2 y 3",
+          "url": "https://www.infobae.com/colombia/2026/11/25/presentan-propuesta-para-que-la-ley-de-rescate-del-gobierno-impacte-a-la-clase-alta-y-no-a-los-estratos-1-2-y-3-asi-seria-la-declaracion-de-renta/"
         },
         {
-          "medio": "Bloomberg Línea",
-          "titulo": "Restrepo dice que Colombia corre el riesgo de entrar en impago si no se adopta una solución fiscal",
-          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/restrepo-dice-que-colombia-corre-el-riesgo-de-entrar-en-impago-si-no-se-adopta-una-solucion-fiscal/"
+          "medio": "Yahoo Noticias",
+          "titulo": "IVA a arriendos turísticos, sobretasa a los más ricos y más al carbono: nuevos impuestos de la Ley de Rescate",
+          "url": "https://es-us.noticias.yahoo.com/iva-arriendos-tur%C3%ADsticos-sobretasa-ricos-160944743.html"
+        },
+        {
+          "medio": "La República",
+          "titulo": "Qué queda, qué se discute y qué sale hasta ahora de la Ley de Rescate Económico",
+          "url": "https://www.larepublica.co/economia/que-queda-que-se-discute-y-que-sale-hasta-ahora-de-la-ley-de-rescate-economico-4528829"
+        }
+      ]
+    },
+    {
+      "titulo": "Atentado contra torres de energía dejó sin luz a cinco departamentos; Nariño recupera el servicio",
+      "categoria": "Infraestructura y seguridad",
+      "importancia": 4,
+      "resumen": "La noche del martes 24, un atentado derribó torres de 230 kV en Taminango (Nariño) y afectó los circuitos entre las subestaciones San Bernardino (Cauca) y Jamondino (Pasto), según El Tiempo. Hubo cortes en Nariño, Putumayo, Caquetá, Huila y Cauca. El Gobierno lo atribuyó preliminarmente a disidencias de las FARC y ordenó un plan especial para proteger redes eléctricas y de gas. Según Cambio, con datos de XM, el 25 se atendía solo 57 % de la demanda del bloque Cauca-Nariño. El Tiempo reporta que Cedenar confirmó el restablecimiento total en Nariño.",
+      "por_que_importa": "Los ataques a la infraestructura eléctrica afectan la producción, el comercio y los costos de las empresas del suroccidente.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Detalla la ubicación de las torres y la respuesta presidencial."
+        },
+        {
+          "medio": "Cambio",
+          "enfoque": "Sigue la recuperación con datos de XM."
+        },
+        {
+          "medio": "KienyKe",
+          "enfoque": "Destaca la orden de reforzar la seguridad energética."
+        }
+      ],
+      "coincidencias": "Fue un atentado contra la transmisión eléctrica con impacto regional amplio.",
+      "diferencias": "La autoría es preliminar; las cifras de recuperación cambian según el momento del reporte.",
+      "analisis": "Atacar la red eléctrica es una forma de presión de los grupos armados con alto costo económico. Proteger miles de kilómetros de líneas es difícil.",
+      "implicaciones": "Empresas en el suroccidente deben revisar planes de respaldo energético.",
+      "que_vigilar": "Nuevos ataques a infraestructura y resultados del plan de protección.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Atentado terrorista ocasiona apagón en Nariño, Putumayo, Caquetá, Huila y Cauca",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-terrorista-ocasiona-apagon-en-narino-putumayo-caqueta-huila-y-cauca-donde-quedan-las-torres-de-energia-que-derribaron-3604052"
+        },
+        {
+          "medio": "Cambio",
+          "titulo": "Atentado en el suroccidente dejó sin luz a cinco departamentos: así avanza el servicio",
+          "url": "https://cambiocolombia.com/pais/articulo/2026/11/atentado-terrorista-provoco-apagon-en-cinco-departamentos-asi-avanza-la-recuperacion-de-energia"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Nariño recupera el 100 por ciento de la energía tras apagón por atentado contra torres en Taminango",
+          "url": "https://eltiempo.com/colombia/otras-ciudades/narino-recupera-el-100-por-ciento-de-la-energia-tras-apagon-por-atentado-contra-torres-en-taminango-cedenar-confirmo-el-restablecimiento-total-3604964"
+        },
+        {
+          "medio": "KienyKe",
+          "titulo": "Atentado terrorista provocó apagón en Nariño, Putumayo y Cauca",
+          "url": "https://www.kienyke.com/colombia/atentado-provoco-apagon-en-narino-putumayo-y-cauca"
+        }
+      ]
+    },
+    {
+      "titulo": "El Gobierno seguirá desmontando esquemas de la UNP y niega haber reducido la protección de Petro",
+      "categoria": "Gobierno",
+      "importancia": 3,
+      "resumen": "El presidente De la Espriella anunció que seguirá desmontando esquemas de protección de la UNP asignados a personas que, según el Gobierno, no los necesitan, y ordenó que los veteranos de la Fuerza Pública sean 45 % de los equipos de protección, según Infobae. El vocero del Gobierno negó que al expresidente Petro le hayan retirado vehículos blindados y dijo que su esquema 'se mantiene intacto'. Por separado, el Gobierno informó 14 nuevas deportaciones, con lo que suma más de 1.000, según El Espectador. Iván Cepeda criticó la decisión de retirar el cuadro presidencial de Petro de la Casa de Nariño, según Infobae.",
+      "por_que_importa": "La protección de líderes políticos es sensible en un clima de alta polarización y violencia.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Recoge el anuncio sobre la UNP y la respuesta a Petro."
+        },
+        {
+          "medio": "El Espectador",
+          "enfoque": "Destaca la cifra de deportaciones."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Recoge la crítica de Cepeda sobre el cuadro de Petro."
+        }
+      ],
+      "coincidencias": "Hay un nuevo frente de tensión entre el Gobierno y Petro.",
+      "diferencias": "Petro denuncia una reducción de su protección; el Gobierno la niega.",
+      "analisis": "Para el Gobierno, se trata de racionalizar costos y criterios. Para la oposición, de un mensaje político hacia el expresidente. La versión de cada parte no ha sido verificada de forma independiente.",
+      "implicaciones": "La polarización puede complicar los acuerdos legislativos de esta semana.",
+      "que_vigilar": "Posibles acciones judiciales sobre los esquemas de protección.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Gobierno seguirá desmontando esquemas de seguridad de la UNP y ordenó aumentar al 45% la participación de veteranos",
+          "url": "https://www.infobae.com/colombia/2026/11/29/gobierno-seguira-desmontando-esquemas-de-seguridad-de-la-unp-y-ordeno-aumentar-al-45-la-participacion-de-veteranos/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Vocero del Gobierno De la Espriella negó que a Petro le retiraron los carros blindados asignados a su esquema de seguridad",
+          "url": "https://www.infobae.com/colombia/2026/11/29/vocero-del-gobierno-de-la-espriella-nego-que-a-petro-le-retiraron-los-carros-blindados-asignados-a-su-esquema-de-seguridad-esta-mintiendo/"
+        },
+        {
+          "medio": "El Espectador",
+          "titulo": "Gobierno De la Espriella llevó a cabo nuevas deportaciones: ya suman más de 1.000",
+          "url": "https://www.elespectador.com/politica/gobierno-de-la-espriella-ejecuto-nuevas-deportaciones-ya-suman-mas-de-1-000/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Iván Cepeda rechazó la decisión del gobierno de retirar el cuadro presidencial de Petro de la Casa de Nariño",
+          "url": "https://www.infobae.com/colombia/2026/11/28/ivan-cepeda-rechazo-la-decision-del-gobierno-de-abelardo-de-la-espriella-de-retirar-el-cuadro-presidencial-de-petro-de-la-casa-de-narino-no-podra-borrar-su-legado/"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "Wall Street cierra su mejor semana desde 2025: el S&P 500 sube 1,6 % el viernes y 5,6 % en la semana",
-      "categoria": "Mercados",
-      "importancia": 5,
-      "resumen": "En la sesión corta del viernes 27, el S&P 500 subió 1,60 % a 7.297,49, el Dow 1,18 % a 50.774,94 y el Nasdaq 2,31 % a 24.129,50, según Yahoo Finance. Los 11 sectores del S&P 500 cerraron al alza, impulsados por IA y chips. En la semana, el S&P 500 ganó cerca de 5,6 %, su mejor desde abril de 2025, y el Dow cerca de 5,5 %, el mayor avance desde octubre de 2022, según los mismos reportes.",
-      "por_que_importa": "La recuperación tras la corrección mejora el apetito por riesgo global, lo que suele favorecer a monedas emergentes como el peso.",
-      "perspectivas": [
-        {
-          "medio": "Yahoo Finance",
-          "enfoque": "Datos de cierre y balance semanal."
-        },
-        {
-          "medio": "Business Upturn",
-          "enfoque": "Destaca el liderazgo del Nasdaq."
-        },
-        {
-          "medio": "Hargreaves Lansdown",
-          "enfoque": "Mirada británica: los índices terminan la semana en alto pese a un noviembre difícil."
-        }
-      ],
-      "coincidencias": "Fuerte rebote semanal liderado por tecnología.",
-      "diferencias": "Las cifras de cierre varían levemente entre fuentes.",
-      "analisis": "El mercado recuperó parte de la corrección, pero noviembre fue volátil y la Fed sigue inclinada a subir tasas.",
-      "implicaciones": "Un mejor tono externo ayudó al peso el viernes.",
-      "que_vigilar": "Datos de empleo de EE. UU. y la Fed del 9 de diciembre.",
-      "fuentes": [
-        {
-          "medio": "Yahoo Finance",
-          "titulo": "How major US stock indexes fared Friday 11/27/2026",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html"
-        },
-        {
-          "medio": "Business Upturn",
-          "titulo": "US Stocks Rally to Close Out the Week as Nasdaq Leads Friday Surge",
-          "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-rally-to-close-out-the-week-as-nasdaq-leads-friday-surge/"
-        },
-        {
-          "medio": "Hargreaves Lansdown",
-          "titulo": "US close: major indices end week on a high, November slide snaps streaks",
-          "url": "https://www.hl.co.uk/shares/stock-market-news/market-reports/archive/us-close-major-indices-end-week-on-a-high,-november-slide-snaps-streaks"
-        }
-      ]
-    },
-    {
-      "titulo": "El petróleo logra su primera ganancia semanal de noviembre; la OPEP+ decide este domingo",
+      "titulo": "La OPEP+ se reúne hoy para fijar la producción de 2027; se espera que mantenga las metas del primer trimestre",
       "categoria": "Energía",
-      "importancia": 4,
-      "resumen": "El Brent cerró el viernes en US$95,44 (−1,2 %) y el WTI en US$83,08 (−0,7 %), según reportes basados en Reuters. En la semana, el Brent ganó cerca de 3 %, su primera subida semanal de noviembre tras tres caídas, por ataques a tanqueros cerca de Ormuz y a infraestructura saudí. Según tres fuentes citadas por la prensa, la OPEP+ mantendría sin cambios sus metas de producción del primer trimestre de 2027 en su reunión del domingo 29.",
-      "por_que_importa": "Mantener las cuotas sostendría precios cerca de US$95, lo que favorece los ingresos de Ecopetrol y de la Nación.",
+      "importancia": 5,
+      "resumen": "Los ministros de la OPEP+ se reúnen este domingo 29. Según fuentes citadas por la prensa, hay un acuerdo de principio para mantener sin cambios las metas del primer trimestre de 2027, aunque no hay decisión final, según JBizNews. Las cuotas de 2027 dependen de una revisión de capacidad: Irak rechaza un estimado preliminar de 4,9 millones de barriles diarios y Kazajistán pide uno mayor, según House of Saud. Jorge León, de Rystad, la calificó como 'una de las reuniones más complicadas en años'. La guerra con Irán complica las líneas base.",
+      "por_que_importa": "La decisión fijará el piso del precio del crudo en 2027, determinante para los ingresos de Ecopetrol y de la Nación.",
       "perspectivas": [
         {
-          "medio": "Rigzone",
-          "enfoque": "Pone el foco en los ataques en Oriente Medio."
+          "medio": "JBizNews",
+          "enfoque": "Recoge el acuerdo de principio según fuentes."
         },
         {
-          "medio": "IBTimes Australia",
-          "enfoque": "Destaca la primera ganancia semanal del mes."
+          "medio": "House of Saud",
+          "enfoque": "Detalla las disputas por la capacidad de producción."
         },
         {
-          "medio": "Middle East Monitor",
-          "enfoque": "Mirada regional sobre la reunión de la OPEP+."
+          "medio": "Wisevoter",
+          "enfoque": "Resume la agenda de la reunión."
         }
       ],
-      "coincidencias": "Los riesgos de oferta en el Golfo sostuvieron la semana.",
-      "diferencias": "La variación semanal del WTI difiere entre fuentes (−0,9 % a −1,1 %).",
-      "analisis": "El mercado oscila entre riesgo geopolítico y superávit esperado por la IEA. La OPEP+ es el próximo factor.",
-      "implicaciones": "Un Brent estable cerca de US$95 da algo de alivio fiscal frente a la caída de inicios de noviembre.",
-      "que_vigilar": "Comunicado de la OPEP+ del domingo.",
+      "coincidencias": "Se espera continuidad en el corto plazo y un debate difícil sobre 2027.",
+      "diferencias": "Unos reportes hablan de mantener metas; otros, de aplazar el marco anual completo.",
+      "analisis": "Mantener cuotas sostendría el Brent cerca de US$95. Un desacuerdo sobre capacidades podría abrir la puerta a más producción y menores precios.",
+      "implicaciones": "El resultado afectará las proyecciones de ingresos petroleros en el debate fiscal colombiano.",
+      "que_vigilar": "Comunicado oficial de la OPEP+ y reacción del Brent el lunes.",
       "fuentes": [
         {
-          "medio": "Rigzone",
-          "titulo": "Oil Swings with Rising ME Attacks in Focus",
-          "url": "https://www.rigzone.com/news/wire/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article/"
+          "medio": "JBizNews",
+          "titulo": "OPEC+ set to keep Q1 2027 output targets unchanged at Sunday meeting, sources say",
+          "url": "https://jbiznews.com/opec-set-to-keep-q1-2027-output-targets-unchanged-at-sunday-meeting-sources-say/"
         },
         {
-          "medio": "IBTimes Australia",
-          "titulo": "Oil Prices Today: Brent Slips To $95 On Friday But Snaps Losing Streak With First Weekly Gain Of November",
-          "url": "https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508"
+          "medio": "House of Saud",
+          "titulo": "OPEC+ Meets Nov 29 to Set 2027 Oil Quotas",
+          "url": "https://houseofsaud.com/opec-nov29-2027-quotas/"
         },
         {
-          "medio": "Middle East Monitor",
-          "titulo": "Oil, gas prices fall as Brent trims weekly gains ahead of OPEC+ meeting",
-          "url": "https://www.middleeastmonitor.com/20261127-oil-gas-prices-fall-as-brent-trims-weekly-gains-ahead-of-opec-meeting/"
+          "medio": "Wisevoter",
+          "titulo": "OPEC+ Ministers Meet to Set 2027 Oil Output",
+          "url": "https://wisevoter.com/world/2026/11/29/opec-ministers-meet-2027-oil-production-plans"
         }
       ]
     },
     {
-      "titulo": "China rechaza los aranceles de la Sección 301 y se reserva el derecho a responder",
-      "categoria": "Comercio",
+      "titulo": "El rial iraní toca mínimos récord cerca de 3 millones por dólar; EE. UU. inhabilita un buque que intentó romper el bloqueo",
+      "categoria": "Geopolítica",
       "importancia": 4,
-      "resumen": "El portavoz de la cancillería china, Guo Jiakun, calificó la 'sobrecapacidad' de premisa falsa y dijo que las guerras comerciales no sirven a ningún país. El Ministerio de Comercio calificó la investigación de unilateral, contraria a las reglas de la OMC, y se reservó el derecho a tomar medidas, según MLex y Demócrata. El Consejo Chino para el Fomento del Comercio Internacional pidió el 27 retirar las medidas. Según los reportes, EE. UU. excluyó los productos de un acuerdo de reducción arancelaria de US$30.000 millones, y la tregua comercial se extendió hasta el 10 de enero de 2027. No se ha anunciado una represalia concreta.",
-      "por_que_importa": "Una nueva escalada entre EE. UU. y China afectaría el comercio global y los precios de materias primas.",
+      "resumen": "El dólar se vendía el sábado en cerca de 2,99 millones de riales en el mercado libre, frente a 2,938 millones el viernes, según Investing.com y Arab News, que lo atribuyen a las sanciones y al bloqueo naval. JFeed reporta que el domingo el rial superó por primera vez los 3 millones. El Comando Central de EE. UU. dijo el viernes que inhabilitó la propulsión de un buque comercial que intentó romper el bloqueo, sin heridos en la tripulación, según The Times of Israel. Irán advirtió a Irak que no sea 'herramienta' de los esfuerzos de bloqueo.",
+      "por_que_importa": "La presión económica sobre Irán puede forzar una negociación o aumentar el riesgo de escalada, con efecto sobre el petróleo.",
       "perspectivas": [
         {
-          "medio": "MLex",
-          "enfoque": "Recoge la posición oficial china."
+          "medio": "Arab News",
+          "enfoque": "Mirada regional sobre el colapso de la moneda."
         },
         {
-          "medio": "Demócrata (España)",
-          "enfoque": "Destaca el calificativo de 'falacia'."
+          "medio": "The Times of Israel",
+          "enfoque": "Pone el foco en la aplicación del bloqueo."
         },
         {
-          "medio": "GSM Global News",
-          "enfoque": "Recoge la oposición del sector empresarial chino."
+          "medio": "Gulf News",
+          "enfoque": "Pregunta si cunde el pánico en Teherán por el 'asedio económico'."
         }
       ],
-      "coincidencias": "China rechaza la medida pero no ha anunciado represalias.",
-      "diferencias": "Las tasas propuestas para China difieren entre medios.",
-      "analisis": "Beijing combina rechazo verbal con espacio para negociar dentro de la tregua.",
-      "implicaciones": "Exportadores colombianos pueden beneficiarse de una reorientación del comercio, pero también enfrentar menor demanda global.",
-      "que_vigilar": "Respuesta formal de China antes del 10 de enero.",
+      "coincidencias": "La economía iraní está bajo fuerte presión por el bloqueo y las sanciones.",
+      "diferencias": "Las fuentes difieren sobre si el rial cruzó los 3 millones el sábado o el domingo.",
+      "analisis": "Washington apuesta a que el costo económico fuerce concesiones. El riesgo es que Teherán responda con más ataques en el Golfo.",
+      "implicaciones": "Volatilidad del crudo y del transporte marítimo.",
+      "que_vigilar": "Nuevos intentos de romper el bloqueo y mediación de Catar.",
       "fuentes": [
         {
-          "medio": "MLex",
-          "titulo": "China rejects overcapacity allegations amid proposed US Section 301 tariffs",
-          "url": "https://www.mlex.com/mlex/trade/articles/2560036"
+          "medio": "Arab News",
+          "titulo": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+          "url": "https://www.arabnews.com/middle-east/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-3014407"
         },
         {
-          "medio": "Demócrata",
-          "titulo": "China rejects as a fallacy the accusation of US overcapacity",
-          "url": "https://www.democrata.es/en/economy/beijing-calls-the-overcapacity-argument-used-by-washington-for-new-tariffs-a-fallacy/"
+          "medio": "The Times of Israel",
+          "titulo": "Iran warns Iraq not to be 'tool' of US blockade efforts amid oil smuggling crackdown",
+          "url": "https://www.timesofisrael.com/iran-warns-iraq-not-to-be-tool-of-us-blockade-efforts-amid-oil-smuggling-crackdown/"
         },
         {
-          "medio": "GSM Global News",
-          "titulo": "China Business Community Firmly Opposes US Section 301 Tariff Proposal, Urges Withdrawal",
-          "url": "https://gsmglobalnews.com/article/d20261127-ccpit3011.html"
+          "medio": "Gulf News",
+          "titulo": "Is panic setting in? How Iran is feeling the heat of Trump's economic siege",
+          "url": "https://gulfnews.com/world/mena/is-panic-setting-in-how-iran-is-feeling-the-heat-of-trump-s-economic-siege-1.500759131"
         }
       ]
     },
     {
-      "titulo": "Los líderes de la UE eligen a Pablo Hernández de Cos para suceder a Lagarde en el BCE",
-      "categoria": "Europa",
+      "titulo": "Zelensky restringe la información sobre daños a la infraestructura crítica; Ucrania derriba por primera vez un dron con láser",
+      "categoria": "Geopolítica",
       "importancia": 3,
-      "resumen": "Los jefes de Estado de la UE respaldaron al español Pablo Hernández de Cos, actual gerente general del Banco de Pagos Internacionales y exgobernador del Banco de España, para presidir el Banco Central Europeo, según Gulf News y Traders Union. Según los reportes, contó con el apoyo de Francia y Alemania, y Países Bajos retiró el apoyo a Klaas Knot. Sería el primer español en dirigir el BCE. Los analistas lo describen como más flexible en tasas que Knot. Las fechas de transición difieren entre fuentes (febrero o marzo de 2027).",
-      "por_que_importa": "La política del BCE influye en el euro, el dólar y las tasas globales que afectan el financiamiento externo de Colombia.",
+      "resumen": "Zelensky firmó el 28 de noviembre un decreto que ordena al Gobierno tomar medidas urgentes contra la publicación de información sobre daños, tiempos de reparación y estructuras de protección en energía, combustibles y servicios públicos, según Kyiv Independent. Las autoridades dicen que busca impedir que Moscú mida la eficacia de sus ataques, según France 24. Brave1 informó que Ucrania usó por primera vez un arma láser para derribar un dron ruso de propulsión a chorro, una tecnología aún experimental.",
+      "por_que_importa": "Muestra la intensidad de los ataques rusos contra la energía antes del invierno y el riesgo de nuevas alzas en precios energéticos europeos.",
       "perspectivas": [
         {
-          "medio": "Gulf News",
-          "enfoque": "Destaca el relevo de Lagarde."
+          "medio": "Kyiv Independent",
+          "enfoque": "Detalla el alcance del decreto."
         },
         {
-          "medio": "Traders Union",
-          "enfoque": "Enfoque de mercado en la política monetaria."
+          "medio": "France 24",
+          "enfoque": "Combina el decreto con el uso del láser."
         },
         {
-          "medio": "NewsLooks",
-          "enfoque": "Recoge el respaldo de los líderes europeos."
+          "medio": "Tempo (Indonesia)",
+          "enfoque": "Mirada asiática centrada en la restricción informativa."
         }
       ],
-      "coincidencias": "Hernández de Cos es el candidato respaldado por los líderes.",
-      "diferencias": "Las fechas de inicio varían; la designación aún requiere pasos formales.",
-      "analisis": "Un perfil pragmático podría significar menos rigidez frente a la inflación por la guerra con Irán.",
-      "implicaciones": "Efecto indirecto en tasas y monedas globales.",
-      "que_vigilar": "Confirmación formal y primeras declaraciones.",
+      "coincidencias": "Ucrania endurece el control de información en plena ofensiva rusa contra la energía.",
+      "diferencias": "Unos medios lo presentan como prohibición; otros, como instrucción al Gobierno con aplicación incierta.",
+      "analisis": "La medida responde a razones de seguridad, pero plantea dudas sobre transparencia. La guerra sigue sin alto el fuego.",
+      "implicaciones": "Efecto indirecto en precios de energía y fertilizantes.",
+      "que_vigilar": "Nuevos ataques rusos a la red ucraniana y conversaciones de paz.",
       "fuentes": [
         {
-          "medio": "Gulf News",
-          "titulo": "European leaders choose Pablo Hernández de Cos to succeed Christine Lagarde as ECB president",
-          "url": "https://gulfnews.com/business/economy/european-leaders-choose-pablo-hern%C3%A1ndez-de-cos-to-succeed-christine-lagarde-as-ecb-president-1.500762345"
+          "medio": "Kyiv Independent",
+          "titulo": "Zelensky restricts media coverage of critical infrastructure targeted by Russian attacks",
+          "url": "https://kyivindependent.com/zelensky-restricts-media-coverage-of-critical-infrastructure-targeted-by-russian-attacks/"
         },
         {
-          "medio": "Traders Union",
-          "titulo": "EU leaders endorse Hernández de Cos for ECB presidency",
-          "url": "https://tradersunion.com/news/central-banks/show/4439485-eu-leaders-endorse-hernndez/"
+          "medio": "France 24",
+          "titulo": "Zelensky limits reporting on Russian strike damage to critical infrastructure",
+          "url": "https://www.france24.com/en/europe/20261128-live-ukraine-downs-russian-drone-with-laser-technology-as-moscow-intercepts-overnight-assault"
         },
         {
-          "medio": "NewsLooks",
-          "titulo": "EU Leaders Chose Pablo Hernández de Cos to Succeed Christine Lagarde as Next ECB President",
-          "url": "https://www.newslooks.com/eu-leaders-chose-pablo-hernandez-de-cos-to-succeed-christine-lagarde-as-next-ecb-president/"
+          "medio": "Tempo",
+          "titulo": "Amid Russian Strikes, Ukraine Restricts Reporting on Their Impact",
+          "url": "https://en.tempo.co/read/2124635/amid-russian-strikes-ukraine-restricts-reporting-on-their-impact"
         }
       ]
     }
   ],
-  "lectura_mercados": "La semana terminó con alivio: Wall Street recuperó con fuerza y el peso colombiano se fortaleció el viernes, aunque la TRM sigue en máximos de seis meses. El petróleo cerró la semana al alza por riesgos en el Golfo. Para Colombia, la semana próxima depende de la ponencia de la Ley de Rescate y de la decisión de la OPEP+.",
+  "lectura_mercados": "Fin de semana sin operaciones: los indicadores corresponden al cierre del viernes 27. La TRM vigente para el fin de semana baja a cerca de $3.498, reflejando la caída del dólar del viernes. La decisión de la OPEP+ de este domingo marcará la apertura del petróleo el lunes. En Colombia, la ponencia de la Ley de Rescate será el principal factor para el peso esta semana.",
   "agenda": [
-    "29 de noviembre: reunión de la OPEP+ sobre producción de 2027.",
-    "30 de noviembre: radicación prevista de la ponencia de la Ley de Rescate.",
-    "1–2 de diciembre: votación prevista en comisiones económicas conjuntas.",
+    "Hoy, 29 de noviembre: reunión de la OPEP+ sobre producción de 2027.",
+    "30 de noviembre: radicación prevista de la ponencia de la Ley de Rescate y anuncio del proyecto.",
+    "1–2 de diciembre: debate y votación prevista en comisiones económicas conjuntas.",
     "9 de diciembre: decisión de tasas de la Reserva Federal.",
     "16 de diciembre: fin del periodo ordinario del Congreso.",
     "18 de diciembre: decisión de tasas del Banco de la República.",
     "10 de enero de 2027: vence la tregua comercial entre EE. UU. y China."
   ],
-  "balance_cobertura": "Edición de sábado: los mercados son los cierres del viernes 27. No se verificó la TRM del fin de semana. El cierre del dólar del viernes ($3.488) proviene de El Comercio; otros sitios publicaron cifras de TRM inconsistentes. La cifra de Antioquia en el resumen de Colombia Hoy (113) no coincide con el desglose policial (64). La advertencia de recesión de Restrepo proviene de 360 Radio; la de impago, de una entrevista anterior. La posición de la OPEP+ proviene de fuentes anónimas. No se publicó aún el desempleo de octubre del DANE. La designación de Hernández de Cos no tiene aún confirmación oficial en las fuentes consultadas. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "balance_cobertura": "Edición de domingo. La TRM del fin de semana ($3.498,46) proviene de sitios de cotización y de un reporte atribuido a Portafolio que no se pudo abrir; Minuto30 había indicado que regiría $3.630,89, por lo que el dato debe confirmarse con la Superfinanciera. Los demás mercados son los cierres del viernes 27. El resultado de la OPEP+ no se conocía al cierre. La autoría del atentado eléctrico es preliminar. La versión sobre la protección de Petro es del Gobierno; la de Petro no fue verificada. El cruce de 3 millones de riales por dólar tiene fechas distintas según la fuente. La ponencia alternativa de la oposición fue reportada el 25 de noviembre. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
   "mercados": [
     {
       "id": "trm",
@@ -340,11 +307,11 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3630.89,
-      "variacion_pct": 0.0,
+      "valor": 3498.46,
+      "variacion_pct": -3.65,
       "variacion_mes_pct": null,
-      "vigencia": "27 nov (TRM de fin de semana no verificada)",
-      "fuente": "Superfinanciera (vía Minuto30)"
+      "vigencia": "28–30 nov (dato de sitios de cotización)",
+      "fuente": "Superfinanciera (vía DolarHoy / Dolar-Colombia.net)"
     },
     {
       "id": "usdcop",
@@ -534,90 +501,65 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 22,
+    "total_articulos": 21,
     "medios": [
       {
-        "medio": "Minuto30",
-        "articulos": 3,
+        "medio": "Infobae",
+        "articulos": 4,
         "ok": true
       },
       {
-        "medio": "El Comercio (Perú)",
+        "medio": "La República",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Noticias",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Semana",
+        "medio": "Cambio",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Blu Radio",
+        "medio": "KienyKe",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Colombia Hoy",
+        "medio": "El Espectador",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "CV Noticias",
+        "medio": "JBizNews",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "360 Radio",
+        "medio": "House of Saud",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Bloomberg Línea",
+        "medio": "Wisevoter",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Yahoo Finance",
+        "medio": "Arab News",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Business Upturn",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Hargreaves Lansdown",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Rigzone",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "IBTimes Australia",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Middle East Monitor",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "MLex",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Demócrata",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "GSM Global News",
+        "medio": "The Times of Israel",
         "articulos": 1,
         "ok": true
       },
@@ -627,12 +569,17 @@
         "ok": true
       },
       {
-        "medio": "Traders Union",
+        "medio": "Kyiv Independent",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "NewsLooks",
+        "medio": "France 24",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Tempo",
         "articulos": 1,
         "ok": true
       }
