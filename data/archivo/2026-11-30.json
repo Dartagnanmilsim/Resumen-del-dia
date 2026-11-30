@@ -1,0 +1,620 @@
+{
+  "fecha": "2026-11-30",
+  "generado": "2026-11-30T10:39:32.714205Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Se aplaza la ponencia de la Ley de Rescate por falta de acuerdo, los embalses caen a 75,98 % ante El Niño y la OPEP+ deja sin definir la producción de 2027; en España gana la derecha.",
+  "lo_esencial": [
+    "Ley de Rescate: la ponencia se aplaza; el borrador saldría el martes 1 y la votación empezaría el miércoles 2. La oposición presentó una alternativa de $18,1 billones.",
+    "Embalses en 75,98 %, por debajo de la meta de 80 %; noviembre tuvo el menor aporte de agua desde 1982 y el Gobierno pide ahorrar energía.",
+    "La Armada incautó 71 fusiles y más de 15.000 cartuchos frente a La Guajira.",
+    "La OPEP+ no acordó la producción de 2027 y aplazó la decisión a junio; mantiene las metas del primer trimestre.",
+    "El PP gana las elecciones en España y Sánchez reconoce la derrota; Vox podría entrar al Gobierno.",
+    "Ecuador cerró temporalmente su frontera con Colombia por elecciones seccionales."
+  ],
+  "colombia": [
+    {
+      "titulo": "Ley de Rescate: se aplaza la ponencia por falta de acuerdo con Hacienda; el borrador saldría el martes y la votación empezaría el miércoles",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "La ponencia que se esperaba para este lunes 30 se aplazó. Según El Nuevo Siglo y Criptoinforme, el presidente de la Comisión Tercera, Alfredo Ape Cuello, dijo que no hay acuerdos para presentarla; el borrador se publicaría el martes 1 de diciembre y la votación en comisiones conjuntas empezaría el miércoles 2. La oposición radicó una ponencia alternativa que busca recaudar $18,1 billones, con más carga sobre grandes patrimonios, entidades financieras y multinacionales extractivas, y sin tocar los recursos del SENA, el ICBF y las cajas de compensación, según Valora Analitik y La FM. El plazo de las sesiones ordinarias vence el 16 de diciembre.",
+      "por_que_importa": "Cada día de retraso reduce el margen para aprobar la ley antes del cierre de sesiones, lo que aumenta la incertidumbre fiscal y la presión sobre el peso.",
+      "perspectivas": [
+        {
+          "medio": "El Nuevo Siglo",
+          "enfoque": "Describe la ponencia como 'embolatada'."
+        },
+        {
+          "medio": "Valora Analitik",
+          "enfoque": "Detalla la ponencia alternativa de la oposición."
+        },
+        {
+          "medio": "La FM",
+          "enfoque": "Recoge la radicación de la alternativa y los 'reversazos' del Gobierno."
+        },
+        {
+          "medio": "Criptoinforme",
+          "enfoque": "Explica el nuevo calendario y el impuesto a criptoactivos."
+        }
+      ],
+      "coincidencias": "No hay texto acordado y el calendario se aprieta.",
+      "diferencias": "Las fuentes no coinciden sobre quién lideró la ponencia alternativa; algunos la atribuyen a Santiago Osorio (Alianza Verde) y otros a Catherine Juvinao.",
+      "analisis": "El aplazamiento muestra que el Gobierno aún no tiene votos asegurados. La alternativa de la oposición recauda mucho menos, lo que define el rango del debate.",
+      "implicaciones": "Sectores financiero y extractivo deben seguir ambas ponencias; la alternativa los gravaría más.",
+      "que_vigilar": "Publicación del borrador el martes 1 y votación desde el miércoles 2.",
+      "fuentes": [
+        {
+          "medio": "El Nuevo Siglo",
+          "titulo": "Ponencia para primer debate de proyecto de ley de ajuste fiscal continúa embolatada",
+          "url": "https://www.elnuevosiglo.com.co/politica/ponencia-para-primer-debate-de-proyecto-de-ley-de-ajuste-fiscal-continua-embolatada"
+        },
+        {
+          "medio": "Valora Analitik",
+          "titulo": "Oposición presenta ponencia alternativa a la ley de rescate económico",
+          "url": "https://www.valoraanalitik.com/oposicion-presenta-ponencia-alternativa-a-la-ley-de-rescate-economico/"
+        },
+        {
+          "medio": "La FM",
+          "titulo": "Oposición radica ponencia alternativa a Ley de Rescate Económico",
+          "url": "https://www.lafm.com.co/politica/bancadas-oposicion-radicacion-ponencia-alternativa-ley-rescate-economico-418306"
+        },
+        {
+          "medio": "Criptoinforme",
+          "titulo": "Ley de Rescate: votación el 2 de diciembre y el 5% cripto",
+          "url": "https://criptoinforme.com/legal/ley-rescate-colombia-5-cripto-votacion-2-diciembre/"
+        }
+      ]
+    },
+    {
+      "titulo": "Embalses bajan al 75,98 %: MinEnergía admite que no llegarán al 80 % y pide ahorrar energía ante El Niño",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "El nivel de los embalses bajó a 75,98 %, por debajo de la meta de 80 %, según Portafolio. Noviembre fue el mes con menor aporte de agua desde 1982, según Infobae; los aportes fueron menos de la mitad de lo esperado. La generación térmica subió de un promedio de 83 a más de 95 GWh diarios. La ministra María Nohemí Arboleda dijo que el objetivo es evitar un racionamiento, aunque reconoció el riesgo según la intensidad y duración de El Niño. Desde este lunes 30, el ministerio publicará un indicador diario de embalses y consumo; la meta de ahorro es de 3 % a 10 %.",
+      "por_que_importa": "Un riesgo de racionamiento afectaría la producción industrial y elevaría los precios de la energía en bolsa.",
+      "perspectivas": [
+        {
+          "medio": "Portafolio",
+          "enfoque": "Destaca las nuevas medidas de ahorro."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Subraya el aporte hídrico más bajo desde 1982."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Pone el foco en el seguimiento diario al consumo."
+        },
+        {
+          "medio": "El Universal",
+          "enfoque": "Enfatiza el riesgo de racionamiento."
+        }
+      ],
+      "coincidencias": "Embalses por debajo de la meta y llamado al ahorro.",
+      "diferencias": "Unos medios hablan abiertamente de riesgo de racionamiento; el Gobierno insiste en que hoy no lo hay.",
+      "analisis": "Con más generación térmica, los costos de la energía tienden a subir. El horizonte de manejo se extiende a mayo de 2027.",
+      "implicaciones": "Empresas intensivas en energía deben revisar contratos, planes de eficiencia y respaldo.",
+      "que_vigilar": "Indicador diario del ministerio y precios de energía en bolsa.",
+      "fuentes": [
+        {
+          "medio": "Portafolio",
+          "titulo": "Embalses en Colombia bajan al 75,98 %: Minminas anuncia nuevas medidas de ahorro de energía",
+          "url": "https://www.portafolio.co/economia/gobierno/embalses-en-colombia-bajan-al-75-98-minminas-anuncia-nuevas-medidas-de-ahorro-de-energia-507325"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Gobierno nacional alertó que embalses recibieron en noviembre de 2026 el menor aporte de agua desde 1982",
+          "url": "https://www.infobae.com/colombia/2026/11/28/gobierno-nacional-alerto-que-embalses-recibieron-en-noviembre-de-2026-el-menor-aporte-de-agua-desde-1982-cada-gesto-cuenta/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "MinMinas advierte que los embalses no llegarán al 80% y anuncia seguimiento diario al consumo de energía",
+          "url": "https://www.elheraldo.co/colombia/2026/11/28/minminas-advierte-que-los-embalses-no-llegaran-al-80-y-anuncia-seguimiento-diario-al-consumo-de-energia/"
+        },
+        {
+          "medio": "El Universal",
+          "titulo": "Colombia está en riesgo de racionamiento de energía: MinMinas anunció medida",
+          "url": "https://www.eluniversal.com.co/colombia/2026/11/29/colombia-esta-en-riesgo-de-racionamiento-de-energia-minminas-anuncio-medida/"
+        }
+      ]
+    },
+    {
+      "titulo": "La Armada incauta 71 fusiles y más de 15.000 cartuchos frente a La Guajira",
+      "categoria": "Seguridad",
+      "importancia": 3,
+      "resumen": "La Armada interceptó una lancha rápida frente a La Guajira con 71 fusiles tipo AR-15, 30 pistolas, tres lanzagranadas de 40 mm, dos ametralladoras y más de 15.000 cartuchos, según Radio Hoy e Infodefensa. Cinco personas fueron capturadas, según Guajira News. El armamento tendría como destino a las Autodefensas Conquistadoras de la Sierra Nevada, según los reportes. La operación contó con apoyo de inteligencia de la Fuerza de Tarea Conjunta Interagencial del Sur (JIATF-S).",
+      "por_que_importa": "Muestra el flujo de armas hacia grupos armados en el Caribe, una región clave para puertos, turismo y minería.",
+      "perspectivas": [
+        {
+          "medio": "Infodefensa",
+          "enfoque": "Enfoque técnico en el armamento incautado."
+        },
+        {
+          "medio": "Radio Hoy",
+          "enfoque": "Recoge el destino atribuido al arsenal."
+        },
+        {
+          "medio": "Guajira News",
+          "enfoque": "Mirada regional con detalles de las capturas."
+        }
+      ],
+      "coincidencias": "Es una de las mayores incautaciones de armas en el Caribe reciente.",
+      "diferencias": "Las cifras de munición varían levemente entre reportes, y no está claro si se relaciona con otra operación de inicios de noviembre.",
+      "analisis": "La cooperación con EE. UU. en inteligencia marítima es un factor en estos resultados, en línea con la política del Gobierno.",
+      "implicaciones": "Empresas en La Guajira y la Sierra Nevada operan en una zona de disputa armada.",
+      "que_vigilar": "Comunicado oficial de la Armada y avances judiciales.",
+      "fuentes": [
+        {
+          "medio": "Infodefensa",
+          "titulo": "Colombia decomisa 71 fusiles y más de 15.000 cartuchos en una operación marítima en el Caribe",
+          "url": "https://www.infodefensa.com/texto-diario/mostrar/6110764/colombia-decomisa-71-fusiles-15000-cartuchos-operacion-maritima-caribe"
+        },
+        {
+          "medio": "Radio Hoy",
+          "titulo": "Incautaron 71 fusiles y más de 15.000 cartuchos en una operación marítima",
+          "url": "https://www.radiohoy.com/2026/11/28/incautaron-71-fusiles-y-mas-de-15-000-cartuchos-en-una-operacion-maritima/837173/"
+        },
+        {
+          "medio": "Guajira News",
+          "titulo": "Armada de Colombia interceptó embarcación con arsenal de guerra frente a las costas de La Guajira: cinco capturados",
+          "url": "https://guajiranews.com/destacadas/armada-de-colombia-intercepto-embarcacion-con-arsenal-de-guerra-frente-a-las-costas-de-la-guajira-cinco-capturados"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "La OPEP+ no acuerda la producción de 2027 y aplaza la decisión a junio; mantiene las metas del primer trimestre",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "La OPEP+ no fijó los niveles de producción de 2027 en su reunión del domingo 29 y aplazó la decisión a la reunión ministerial del 6 de junio de 2027, o antes si el mercado lo permite, según Upstox y Archyde. Según fuentes citadas por la prensa, mantendrá sin cambios las metas del primer trimestre. Irak y Kazajistán rechazaron las capacidades asignadas en la auditoría técnica, con consultas hasta finales de marzo. El lunes, el Brent de enero subía 0,4 % a US$95,83 en la mañana, según CNBC, aunque el crudo va camino de caer cerca de 20 % en noviembre, su primera baja mensual desde junio.",
+      "por_que_importa": "Sin cuotas para 2027, aumenta la incertidumbre sobre la oferta y el precio del crudo, clave para los ingresos fiscales de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Destaca las fisuras dentro de la OPEP+ y el balance mensual."
+        },
+        {
+          "medio": "Upstox",
+          "enfoque": "Subraya el fracaso en acordar 2027."
+        },
+        {
+          "medio": "Archyde",
+          "enfoque": "Detalla la fecha límite de junio y la disputa sobre capacidades."
+        }
+      ],
+      "coincidencias": "La OPEP+ pospone la definición de 2027 por disputas internas.",
+      "diferencias": "Un reporte dice que la revisión de capacidad se aplaza a marzo; otros, que la decisión final es en junio.",
+      "analisis": "La falta de acuerdo muestra tensiones internas tras la salida de Emiratos de la OPEP+. El mercado sigue dominado por el riesgo en Ormuz y el superávit esperado.",
+      "implicaciones": "Mayor incertidumbre para el presupuesto petrolero de Colombia en 2027.",
+      "que_vigilar": "Precio del Brent con el cambio al contrato de febrero y nuevos incidentes en el Golfo.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+        },
+        {
+          "medio": "Upstox",
+          "titulo": "OPEC+ fails to agree on 2027 output levels, defers decision to June",
+          "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138/&gsessionid=TSUEEzKtdaExPxs2y5bhTZ1pnzfAqSk_GqiruVLi9SI24nxa3prd8w"
+        },
+        {
+          "medio": "Archyde",
+          "titulo": "OPEC+ Sets June 6, 2027 Deadline for 2027 Baselines After Capacity Review Stalls",
+          "url": "https://www.archyde.com/opec-sets-june-6-2027-deadline-for-2027-baselines-after-capacity-review-stalls/"
+        }
+      ]
+    },
+    {
+      "titulo": "España: el Partido Popular gana las elecciones y Sánchez reconoce la derrota; Vox podría entrar al Gobierno",
+      "categoria": "Política internacional",
+      "importancia": 4,
+      "resumen": "El Partido Popular de Alberto Núñez Feijóo ganó las elecciones generales anticipadas del domingo 29, con entre 132 y 134 escaños según el conteo, frente a 116 del PSOE y 52 de Vox, según Axios y CNBC. PP y Vox suman entre 184 y 186 escaños, por encima de los 176 de la mayoría absoluta. Pedro Sánchez reconoció la derrota tras ocho años de gobierno. Vox podría entrar al Gobierno por primera vez. Trump calificó el resultado de 'gran noticia', según CNBC.",
+      "por_que_importa": "España es el principal inversionista europeo en Colombia; un cambio de gobierno puede alterar prioridades de cooperación y política migratoria.",
+      "perspectivas": [
+        {
+          "medio": "Axios",
+          "enfoque": "Lo enmarca en el avance de la derecha radical en Europa."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Destaca las reacciones de Trump y Meloni."
+        },
+        {
+          "medio": "ABC (Australia)",
+          "enfoque": "Reporte de la declaración de victoria del PP."
+        }
+      ],
+      "coincidencias": "El PP gana y la derecha suma mayoría absoluta.",
+      "diferencias": "El número exacto de escaños varía según la etapa del conteo.",
+      "analisis": "Para sus votantes, el resultado es un cambio tras años de gobierno socialista; para sus críticos, preocupa la llegada de Vox al poder.",
+      "implicaciones": "Empresas con vínculos con España deben seguir la formación de gobierno y posibles cambios en política migratoria y fiscal.",
+      "que_vigilar": "Negociación entre PP y Vox para formar gobierno.",
+      "fuentes": [
+        {
+          "medio": "Axios",
+          "titulo": "Spain election results: Sánchez ousted as far right nears power",
+          "url": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+          "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html"
+        },
+        {
+          "medio": "ABC (Australia)",
+          "titulo": "Spain's People's Party declares victory in general election",
+          "url": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054"
+        }
+      ]
+    },
+    {
+      "titulo": "Ecuador cierra sus fronteras con Colombia y Perú por elecciones seccionales; participación superior a 80 %",
+      "categoria": "América Latina",
+      "importancia": 3,
+      "resumen": "Ecuador cerró sus fronteras terrestres con Colombia y Perú a extranjeros por las elecciones locales del domingo 29, mediante el Decreto Ejecutivo 539 del presidente Daniel Noboa, según Valora Analitik y Semana. El cierre se basó en un informe de inteligencia sobre posibles amenazas y contempló el despliegue militar en fronteras y puertos, según Extra. Las fuentes difieren sobre el fin del cierre: Semana dice el lunes 30 a las 23:59; Valora Analitik y Minuto60, el martes 1 de diciembre. Vistazo reporta una participación superior a 80 %.",
+      "por_que_importa": "El cierre afecta el comercio y el tránsito de personas por Rumichaca, principal paso con Ecuador.",
+      "perspectivas": [
+        {
+          "medio": "Valora Analitik",
+          "enfoque": "Enfoque en el impacto para Colombia."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Destaca las 'amenazas' invocadas por Ecuador."
+        },
+        {
+          "medio": "Extra (Ecuador)",
+          "enfoque": "Mirada local sobre el decreto y el despliegue militar."
+        }
+      ],
+      "coincidencias": "Cierre temporal por razones de seguridad electoral.",
+      "diferencias": "La fecha de reapertura varía entre fuentes.",
+      "analisis": "Es una medida ya usada en elecciones anteriores. Su impacto comercial es temporal pero relevante para Nariño.",
+      "implicaciones": "Transportadores y exportadores por Rumichaca deben confirmar la fecha de reapertura.",
+      "que_vigilar": "Reapertura de la frontera y resultados electorales.",
+      "fuentes": [
+        {
+          "medio": "Valora Analitik",
+          "titulo": "Ecuador cierra temporalmente sus fronteras terrestres con Colombia por elecciones",
+          "url": "https://www.valoraanalitik.com/ecuador-cierra-temporalmente-sus-fronteras-terrestres-con-colombia-por-elecciones/"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Ecuador anuncia el cierre de sus fronteras con Colombia y Perú por 'amenazas' al desarrollo de elecciones locales",
+          "url": "https://www.semana.com/mundo/articulo/ecuador-anuncia-el-cierre-de-sus-fronteras-con-colombia-y-peru-por-amenazas-al-desarrollo-de-elecciones-locales/202626/"
+        },
+        {
+          "medio": "Extra",
+          "titulo": "Ecuador ordena el cierre de las fronteras con Colombia y Perú: esto se sabe",
+          "url": "https://www.extra.ec/noticia/politica/ecuador-cierre-fronteras-colombia-peru-elecciones-noviembre-2026-169204.html"
+        },
+        {
+          "medio": "Vistazo",
+          "titulo": "Elecciones seccionales Ecuador: se cerraron las urnas con más del 80% de participación",
+          "url": "https://www.vistazo.com/politica/2026-11-29-en-vivo-elecciones-seccionales-ecuador-siga-minuto-minuto-jornada-electoral-domingo-29-noviembre-GH11340251"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Lunes de apertura con la decisión de la OPEP+ de aplazar las cuotas de 2027: el Brent sube levemente, pero noviembre cerraría con una caída cercana a 20 %. En Colombia, el aplazamiento de la ponencia y el riesgo energético por El Niño son factores de presión para el peso esta semana. Los demás indicadores corresponden al cierre del viernes 27.",
+  "agenda": [
+    "Hoy, 30 de noviembre: inicio del indicador diario de embalses y consumo de energía.",
+    "1 de diciembre: publicación prevista del borrador de ponencia de la Ley de Rescate.",
+    "2 de diciembre: inicio previsto de la votación en comisiones económicas conjuntas.",
+    "9 de diciembre: decisión de tasas de la Reserva Federal.",
+    "16 de diciembre: fin del periodo ordinario del Congreso.",
+    "18 de diciembre: decisión de tasas del Banco de la República.",
+    "6 de junio de 2027: reunión ministerial de la OPEP+ sobre las cuotas de 2027."
+  ],
+  "balance_cobertura": "Los indicadores de bolsa y divisas corresponden al cierre del viernes 27; el Brent es una cotización de la mañana del lunes en Asia y Europa. La TRM vigente ($3.498,46) proviene de sitios de cotización y no se verificó con la Superfinanciera. Los escaños de España varían según la etapa del conteo. La autoría de la ponencia alternativa de la oposición difiere entre medios. La fecha de reapertura de la frontera con Ecuador difiere entre fuentes. Las cifras de munición incautada varían levemente. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3498.46,
+      "variacion_pct": -3.65,
+      "variacion_mes_pct": null,
+      "vigencia": "28–30 nov (dato de sitios de cotización)",
+      "fuente": "Superfinanciera (vía DolarHoy / Dolar-Colombia.net)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3488.0,
+      "variacion_pct": -1.88,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "El Comercio"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 95.83,
+      "variacion_pct": 0.4,
+      "variacion_mes_pct": null,
+      "vigencia": "Mañana 30 nov (contrato ene.)",
+      "fuente": "CNBC"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI (ene.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 83.08,
+      "variacion_pct": -0.7,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Reuters (vía The Circuitry)"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7297.49,
+      "variacion_pct": 1.6,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24129.5,
+      "variacion_pct": 2.31,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Yahoo Finance"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50774.94,
+      "variacion_pct": 1.18,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 27 nov",
+      "fuente": "Yahoo Finance"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,30 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/amp/economia/sectores/inflacion-en-colombia-no-da-tregua-y-llego-al-6-30-en-octubre-los-detalles-que-revelo-el-dane-3599737",
+      "comentario": "Tercer mes al alza; mensual 0,20 %, año corrido 5,94 %; hogares vulnerables 6,39 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "3,75 %–4,00 %",
+      "fecha_dato": "Decisión del 28 oct 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
+      "comentario": "Próxima decisión el 9 de diciembre. Las minutas de octubre y el gobernador Waller apuntan a una posible alza; las probabilidades de mercado citadas varían según la fuente."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "CUT propone 38,5 %; escenarios técnicos entre 8 % y 10 %."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,1 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS (vía CNBC)",
+      "url": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html",
+      "comentario": "165.000 empleos nuevos, muy por encima de lo esperado."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "+0,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "comentario": "Subyacente +0,3 %; ambos por encima de lo esperado. Sin tasa anual oficial."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "75,98 %",
+      "fecha_dato": "28 nov 2026",
+      "fuente": "MinEnergía (vía Portafolio)",
+      "url": "https://www.portafolio.co/economia/gobierno/embalses-en-colombia-bajan-al-75-98-minminas-anuncia-nuevas-medidas-de-ahorro-de-energia-507325",
+      "comentario": "Por debajo de la meta de 80 %; noviembre tuvo el menor aporte hídrico desde 1982."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 21,
+    "medios": [
+      {
+        "medio": "Valora Analitik",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Nuevo Siglo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La FM",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Criptoinforme",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Infobae",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Universal",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Infodefensa",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Radio Hoy",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Guajira News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Upstox",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Archyde",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Axios",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "ABC (Australia)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Extra",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Vistazo",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
