@@ -1,0 +1,671 @@
+{
+  "fecha": "2026-12-02",
+  "generado": "2026-12-02T10:39:54.077123Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Ley de Rescate: Gobierno y Congreso pactan retirar IVA a canasta, internet y prepagada y subir un punto la renta de las 10.000 mayores empresas; el petróleo salta 5 % y crece la alerta por racionamiento.",
+  "lo_esencial": [
+    "Ley de Rescate: no habrá IVA a canasta, insumos agrícolas, internet de estratos 1–3 ni prepagada; las 10.000 mayores empresas pagarían un punto más de renta.",
+    "Hacienda dice que la meta de ajuste de $95 billones se mantiene; faltan $15 billones y el trámite iría a sesiones extraordinarias.",
+    "Embalses en 74,71 %; XM ve el periodo crítico entre diciembre y abril y el Gobierno pide ahorrar energía.",
+    "El dólar cerró cerca de $3.490 tras una jornada volátil; la TRM del 1 de diciembre fue $3.495,77.",
+    "El petróleo subió casi 5 % por nuevas minas contra tanqueros en Ormuz.",
+    "Trump estudia una participación estatal en Nvidia; Kim Jong Un realiza su primera visita de Estado a China."
+  ],
+  "colombia": [
+    {
+      "titulo": "Ley de Rescate: Gobierno y Congreso pactan sacar IVA a canasta, internet de estratos bajos y prepagada; las 10.000 mayores empresas pagarían un punto más de renta",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "Tras la reunión del presidente con congresistas, el senador Gustavo Moreno dijo que la ponencia se radicaría el martes 1 después de las 5 p. m., según El Heraldo; Portafolio recoge que el senador David Barguil habló del miércoles 2 y que el trámite iría a sesiones extraordinarias. Según El Colombiano y Minuto60, no se gravarán con IVA la canasta familiar, los insumos agrícolas, el internet de estratos 1, 2 y 3 ni la medicina prepagada; se descartó el impuesto al consumo de cerveza, no se reducirá la renta empresarial y las 10.000 empresas más grandes pagarían un punto adicional, para unos $7 billones, según Moreno. El ministro de Hacienda, Miguel Gómez, dijo que la ponencia no incluirá renta para personas con ingresos de $3,5 millones mensuales y negó que el Gobierno haya reducido su meta de ajuste de $95 billones; faltarían $15 billones por definir.",
+      "por_que_importa": "Las empresas grandes enfrentarían más impuesto de renta en lugar de la rebaja prometida; el faltante sin cubrir mantiene la incertidumbre fiscal.",
+      "perspectivas": [
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Detalla los cambios acordados para empresas."
+        },
+        {
+          "medio": "Portafolio",
+          "enfoque": "Destaca que la radicación se corre y que el trámite irá a extras."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Recoge el anuncio del senador Moreno."
+        },
+        {
+          "medio": "Minuto60",
+          "enfoque": "Resume lo que no se gravará."
+        }
+      ],
+      "coincidencias": "Se retiran los IVA más impopulares y sube la carga a las grandes empresas.",
+      "diferencias": "Moreno habla de recaudos más bajos; Gómez sostiene que la meta de $95 billones se mantiene. La fecha de radicación difiere (martes o miércoles).",
+      "analisis": "El paquete se desplaza de impuestos al consumo hacia las empresas. Para el Gobierno, protege a los hogares; para el sector empresarial, sube la carga en plena desaceleración. Excluir el IVA de canasta e insumos costaría entre $8 y $9,6 billones al año, según estimaciones oficiales citadas.",
+      "implicaciones": "Las grandes empresas deben recalcular su carga de renta para 2027; las de cerveza y prepagada salen beneficiadas frente al proyecto original.",
+      "que_vigilar": "Texto radicado, cómo se cubren los $15 billones faltantes y convocatoria a sesiones extraordinarias.",
+      "fuentes": [
+        {
+          "medio": "El Colombiano",
+          "titulo": "Ley de Rescate: Gobierno y Congreso logran acuerdos y radicarán ponencia este martes; estos serían los cambios",
+          "url": "https://www.elcolombiano.com/negocios/ley-de-rescate-ponencia-gobierno-congreso-impuestos-empresas-DK44281255"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Hasta este miércoles será radicada ponencia para discutir en primer debate la ley de rescate fiscal: irán a extras",
+          "url": "https://www.portafolio.co/economia/gobierno/hasta-este-miercoles-sera-radicada-ponencia-para-discutir-en-primer-debate-la-ley-de-rescate-fiscal-iran-a-extras-507463"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "Ponencia de Ley de Rescate será radicada este martes en el Congreso, según senador Gustavo Moreno",
+          "url": "https://www.elheraldo.co/colombia/2026/12/01/ponencia-de-ley-de-rescate-sera-radicada-este-martes-en-el-congreso-segun-senador-gustavo-moreno/"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Ley de Rescate Económico: qué sigue en la discusión tras descartarse el cobro de renta desde $3,5 millones al mes",
+          "url": "https://www.portafolio.co/economia/impuestos/ley-de-rescate-economico-que-sigue-en-la-discusion-tras-descartarse-el-cobro-de-renta-desde-3-5-millones-al-mes-507462"
+        },
+        {
+          "medio": "Minuto60",
+          "titulo": "Ni canasta familiar, ni internet: los acuerdos sobre la Ley de Rescate Fiscal",
+          "url": "https://www.minuto60.com/politica/ley-rescate-fiscal-los-acuerdos-entre-gobierno-congreso/19970"
+        }
+      ]
+    },
+    {
+      "titulo": "Embalses inician diciembre en 74,71 % y crece la alerta por racionamiento entre diciembre y abril",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "El nivel de los embalses fue 74,71 % el 30 de noviembre, 0,23 puntos menos que el día anterior, según Minuto60. El Colombiano advierte que, al no llegar a 80 %, hay mayor riesgo de apagón en 2027. Según Bloomberg Línea, la ministra María Nohemí Arboleda dice que el racionamiento se puede evitar si las térmicas generan al máximo y se ahorra energía. XM ubica el periodo de mayor estrés entre diciembre de 2026 y abril de 2027, según Cambio. Acolgen advierte riesgo incluso si se hubiera llegado a 80 %, según Diario del Huila. No hay racionamiento decretado.",
+      "por_que_importa": "Un racionamiento afectaría la producción industrial y el comercio en temporada alta; más generación térmica sube los precios de la energía.",
+      "perspectivas": [
+        {
+          "medio": "Minuto60",
+          "enfoque": "Reporta la cifra diaria de embalses."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Enfatiza el riesgo de apagón en 2027."
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "enfoque": "Recoge la postura de la ministra."
+        },
+        {
+          "medio": "Diario del Huila",
+          "enfoque": "Destaca la advertencia de Acolgen."
+        }
+      ],
+      "coincidencias": "El riesgo existe y la ventana crítica va de diciembre a abril.",
+      "diferencias": "El Gobierno insiste en que es evitable; el gremio de generadores es más pesimista. Las cifras de embalses varían según la fecha del reporte.",
+      "analisis": "El sistema depende ahora de las térmicas, que a su vez dependen del gas, caro y escaso. El ahorro voluntario será clave.",
+      "implicaciones": "Empresas intensivas en energía deben preparar planes de contingencia y revisar contratos de suministro.",
+      "que_vigilar": "Indicador diario del ministerio y precio de la energía en bolsa.",
+      "fuentes": [
+        {
+          "medio": "Minuto60",
+          "titulo": "Nivel de embalses inicia diciembre al 74,71 % y hay serias preocupaciones para Colombia",
+          "url": "https://www.minuto60.com/economia/nivel-embalses-colombia-hoy-1-diciembre-fenomeno-el-nino-xm/19976"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "Colombia no logró llenar los embalses al 80%, ahora hay mayor riesgo de apagón en 2027",
+          "url": "https://www.elcolombiano.com/negocios/nivel-embalses-colombia-riesgo-apagon-fenomeno-el-nino-NH44256975"
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "titulo": "Colombia entraría en racionamiento de energía: Gobierno da dato crítico que no se veía desde 1982",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/colombia-entraria-en-racionamiento-de-energia-gobierno-da-dato-critico-que-no-se-via-desde-1982/"
+        },
+        {
+          "medio": "Diario del Huila",
+          "titulo": "Acolgen advierte riesgo de racionamiento eléctrico en Colombia, incluso si los embalses llegan al 80 %",
+          "url": "https://diariodelhuila.com/acolgen-advierte-riesgo-de-racionamiento-electrico-en-colombia-incluso-si-los-embalses-llegan-al-80/"
+        }
+      ]
+    },
+    {
+      "titulo": "El dólar oscila entre $3.436 y $3.533 y cierra cerca de $3.490 a la espera de la ponencia",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El martes 1, el dólar abrió en $3.480, tocó un mínimo de $3.436,30 y un máximo de $3.533,50, y cerró con un promedio de $3.490,61, según Infobae, que lo vincula al nerviosismo por la Ley de Rescate. La TRM del 1 de diciembre fue $3.495,77, según Semana y Minuto30. Para el miércoles 2, Colombia.com reporta $3.490,60, aunque otros sitios publican otra cifra.",
+      "por_que_importa": "La volatilidad diaria sigue alta mientras se define la ponencia; el resultado fiscal será clave para el peso en diciembre.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Liga el movimiento al nerviosismo por la ley."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Reporta la TRM y precios en casas de cambio."
+        },
+        {
+          "medio": "Minuto30",
+          "enfoque": "Destaca que la TRM sigue a la baja."
+        }
+      ],
+      "coincidencias": "El dólar se mantiene por debajo de $3.500 con alta volatilidad.",
+      "diferencias": "La TRM del 2 de diciembre difiere entre sitios.",
+      "analisis": "El mercado espera el texto final: un ajuste creíble podría fortalecer el peso; uno débil, presionarlo.",
+      "implicaciones": "Conviene escalonar compras de divisas hasta conocer la ponencia.",
+      "que_vigilar": "Reacción a la radicación de la ponencia.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Precio del dólar en Colombia: así de caro se cerró el 1 de diciembre de 2026 ante una nueva subida ante el nerviosismo por la ley de rescate",
+          "url": "https://infobae.com/colombia/2026/12/01/dolar-hoy-en-colombia-cotizacion-de-cierre-del-1-de-diciembre"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Dólar en Colombia hoy, 1 de diciembre: así se cotiza en casas de cambio",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/dolar-en-colombia-hoy-1-de-diciembre-asi-se-cotiza-en-casas-de-cambio/202611/"
+        },
+        {
+          "medio": "Minuto30",
+          "titulo": "Dólar hoy en Colombia: la TRM sigue a la baja, así amaneció este martes 1 de diciembre",
+          "url": "https://www.minuto30.com/dolar-hoy-en-colombia-la-trm-sigue-a-la-baja-asi-amanecio-este-martes-1-de-diciembre/1736563/"
+        },
+        {
+          "medio": "Colombia.com",
+          "titulo": "Precio del dólar hoy en Colombia: cotización de este miércoles 2 de diciembre de 2026",
+          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-miercoles-2-de-diciembre-de-2026-615080"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Trump estudia que el Gobierno de EE. UU. tome una participación en Nvidia; Wall Street sube liderado por chips",
+      "categoria": "Mercados y tecnología",
+      "importancia": 4,
+      "resumen": "Según Semafor, citado por Bloomberg, Trump ha planteado en privado que el Gobierno tome una participación accionaria en Nvidia, un año después de hacerlo con Intel; no hay conversaciones con la empresa ni detalles de tamaño. El secretario del Tesoro, Scott Bessent, se opuso, según Townhall, argumentando que Nvidia no necesita ayuda. El martes 1, el S&P 500 subió 0,81 % a 7.404,20, el Nasdaq 1,31 % a 24.800,05 y el Dow 0,22 % a 50.935,33, según el resumen de cierre de AP citado por Cappnotes, con chips e IA al frente.",
+      "por_que_importa": "Una participación estatal en la mayor empresa de chips del mundo sería un cambio de política industrial con efectos en mercados globales.",
+      "perspectivas": [
+        {
+          "medio": "Bloomberg",
+          "enfoque": "Recoge el reporte de Semafor."
+        },
+        {
+          "medio": "Semafor",
+          "enfoque": "Fuente original: la Casa Blanca toma en serio la idea."
+        },
+        {
+          "medio": "Townhall",
+          "enfoque": "Medio conservador: destaca la oposición de Bessent."
+        },
+        {
+          "medio": "The Motley Fool",
+          "enfoque": "Enfoque de mercado: rebote tras un noviembre duro."
+        }
+      ],
+      "coincidencias": "La idea está en evaluación, sin decisión.",
+      "diferencias": "Algunos ven una herramienta de seguridad nacional; Bessent y analistas advierten sobre interferencia y dilución.",
+      "analisis": "La propuesta refleja la mezcla de política industrial y competencia con China. Su viabilidad es incierta.",
+      "implicaciones": "Volatilidad en acciones tecnológicas que influye en el apetito global por riesgo.",
+      "que_vigilar": "Postura oficial de la Casa Blanca y de Nvidia.",
+      "fuentes": [
+        {
+          "medio": "Bloomberg",
+          "titulo": "Trump Administration Weighs Nvidia Stake, Semafor Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake"
+        },
+        {
+          "medio": "Semafor",
+          "titulo": "Trump serious about Nvidia stake as White House monitors Huang",
+          "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+        },
+        {
+          "medio": "Townhall",
+          "titulo": "Trump Pushes Federal Stake in Nvidia As Cabinet Official Warns Against It",
+          "url": "https://townhall.com/news/jeff-charles/2026/12/01/trump-pushes-federal-stake-in-nvidia-as-bessent-warns-against-it-n2687300"
+        },
+        {
+          "medio": "Cappnotes",
+          "titulo": "Closing Look — Tuesday, December 1, 2026",
+          "url": "https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026"
+        },
+        {
+          "medio": "The Motley Fool",
+          "titulo": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+        }
+      ]
+    },
+    {
+      "titulo": "El petróleo salta casi 5 % por nuevas minas contra tanqueros en Ormuz",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "El WTI de enero subió 4,87 % a US$86,41 y el Brent de febrero 4,81 % a US$94,79 el martes 1, según mlq.ai y FX Broker Trust, tras la afirmación de la Guardia Revolucionaria iraní de que tres tanqueros chocaron con minas cerca de Ormuz. El alza recupera parte de la caída cercana a 20 % de noviembre. Según reportes, Catar, mediador, mantiene una disputa diplomática con Irán tras una declaración conjunta con Alemania que condenó los ataques iraníes.",
+      "por_que_importa": "La recuperación del crudo mejora los ingresos petroleros esperados de Colombia en medio del debate fiscal.",
+      "perspectivas": [
+        {
+          "medio": "mlq.ai",
+          "enfoque": "Datos de liquidación y vínculo con Ormuz."
+        },
+        {
+          "medio": "FX Broker Trust",
+          "enfoque": "Lo combina con otros movimientos de mercado."
+        },
+        {
+          "medio": "Wisevoter",
+          "enfoque": "Lo presenta como rebote tras pérdidas de noviembre."
+        }
+      ],
+      "coincidencias": "Fuerte alza por riesgo en Ormuz.",
+      "diferencias": "Las cifras varían por contrato; las afirmaciones iraníes no tienen verificación independiente.",
+      "analisis": "El mercado sigue oscilando según los incidentes en el Golfo. La volatilidad complica la planeación fiscal.",
+      "implicaciones": "Mejores ingresos de corto plazo para Ecopetrol; combustibles importados más caros.",
+      "que_vigilar": "Nuevos incidentes en Ormuz y mediación de Catar.",
+      "fuentes": [
+        {
+          "medio": "mlq.ai",
+          "titulo": "Oil jumps nearly 5% as WTI settles at $86.41 on Hormuz risk and demand",
+          "url": "https://mlq.ai/news/oil-heads-for-a-20-november-drop-as-iran-claims-new-hormuz-mine-strikes/"
+        },
+        {
+          "medio": "FX Broker Trust",
+          "titulo": "1 Dec Markets: Oil Jumps Nearly 5%, USD/JPY Breaks 160",
+          "url": "https://www.fxbrokertrust.com/insights/1-dec-markets-oil-jumps-nearly-5-usdjpy-breaks-160"
+        },
+        {
+          "medio": "Wisevoter",
+          "titulo": "Oil Prices Rise After Steep November Losses",
+          "url": "https://wisevoter.com/world/2026/12/01/oil-prices-rebound-after-november-decline"
+        }
+      ]
+    },
+    {
+      "titulo": "Kim Jong Un realiza su primera visita de Estado a China y acuerda con Xi ampliar la cooperación",
+      "categoria": "Asia",
+      "importancia": 3,
+      "resumen": "Kim Jong Un llegó a Beijing el 1 de diciembre para su primera visita de Estado a China, la primera de un líder norcoreano desde 1982, según Al Jazeera. Xi dijo que las conversaciones dejaron 'nuevos e importantes entendimientos' sobre contactos de alto nivel y cooperación práctica, según CNBC con información de Xinhua. Analistas citados por RFA creen que la visita podría preparar una futura cumbre entre Kim y Trump.",
+      "por_que_importa": "El acercamiento China–Corea del Norte reconfigura la seguridad en Asia, con efectos en la relación de Beijing con Washington.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Destaca los compromisos de cooperación."
+        },
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Subraya el carácter histórico de la visita."
+        },
+        {
+          "medio": "RFA",
+          "enfoque": "Mirada de analistas: posible antesala de una cumbre con Trump."
+        },
+        {
+          "medio": "NPR",
+          "enfoque": "Enfoque en el acercamiento estratégico."
+        }
+      ],
+      "coincidencias": "Visita histórica con promesas de más cooperación.",
+      "diferencias": "Unos medios enfatizan el desafío a EE. UU.; otros, la posibilidad de diálogo con Trump.",
+      "analisis": "China refuerza su papel como interlocutor clave en la península coreana.",
+      "implicaciones": "Efecto indirecto en la geopolítica y el comercio de Asia.",
+      "que_vigilar": "Visita de Xi a EE. UU. en diciembre y posibles contactos Kim–Trump.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "North Korea's Kim Jong Un holds talks with China's Xi in historic state visit",
+          "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "China's Xi hosts North Korea's Kim for talks in first state visit",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+        },
+        {
+          "medio": "RFA",
+          "titulo": "Kim's rare state visit to China raises prospects of renewed talks with Trump",
+          "url": "https://www.rfa.org/english/korea/2026/12/02/north-korea-china-xi-kim-jong-un-state-visit/"
+        },
+        {
+          "medio": "NPR",
+          "titulo": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "El petróleo recuperó casi 5 % por riesgos en Ormuz y Wall Street subió liderado por chips. El peso cerró estable cerca de $3.490 tras una jornada volátil. Para Colombia, la combinación de crudo al alza y una ponencia fiscal que ya tiene acuerdos puede dar soporte al peso, pero el faltante de $15 billones y el riesgo energético son focos de presión.",
+  "agenda": [
+    "Hoy, 2 de diciembre: posible radicación de la ponencia de la Ley de Rescate (si no ocurrió el martes).",
+    "Esta semana: inicio del primer debate en comisiones económicas conjuntas.",
+    "9 de diciembre: decisión de tasas de la Reserva Federal.",
+    "15 de diciembre: plazo para un acuerdo inicial sobre el salario mínimo 2027.",
+    "16 de diciembre: fin del periodo ordinario del Congreso; se prevén sesiones extraordinarias.",
+    "18 de diciembre: decisión de tasas del Banco de la República.",
+    "Diciembre 2026–abril 2027: periodo de mayor estrés del sistema eléctrico, según XM."
+  ],
+  "balance_cobertura": "No se confirmó al cierre si la ponencia se radicó el martes 1 o se radicará el miércoles 2. Las cifras de recaudo difieren entre el senador Moreno y el ministro Gómez. La TRM del 2 de diciembre difiere entre sitios. Las afirmaciones iraníes sobre minas no tienen verificación independiente. La participación estatal en Nvidia se basa en un reporte con fuentes anónimas (Semafor). Las cifras de embalses varían según la fecha del reporte. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3495.77,
+      "variacion_pct": -0.08,
+      "variacion_mes_pct": null,
+      "vigencia": "1 dic (TRM del 2 no confirmada)",
+      "fuente": "Superfinanciera (vía Semana / Minuto30)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3490.61,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Promedio 1 dic",
+      "fuente": "Infobae"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 94.79,
+      "variacion_pct": 4.81,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 1 dic",
+      "fuente": "mlq.ai / FX Broker Trust"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 86.41,
+      "variacion_pct": 4.87,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 1 dic",
+      "fuente": "mlq.ai"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7404.2,
+      "variacion_pct": 0.81,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 1 dic",
+      "fuente": "AP (vía Cappnotes)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24800.05,
+      "variacion_pct": 1.31,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 1 dic",
+      "fuente": "AP (vía Cappnotes)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50935.33,
+      "variacion_pct": 0.22,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 1 dic",
+      "fuente": "AP (vía Cappnotes)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,30 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/amp/economia/sectores/inflacion-en-colombia-no-da-tregua-y-llego-al-6-30-en-octubre-los-detalles-que-revelo-el-dane-3599737",
+      "comentario": "Tercer mes al alza; mensual 0,20 %, año corrido 5,94 %; hogares vulnerables 6,39 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "3,75 %–4,00 %",
+      "fecha_dato": "Decisión del 28 oct 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
+      "comentario": "Próxima decisión el 9 de diciembre. Las minutas de octubre y el gobernador Waller apuntan a una posible alza; las probabilidades de mercado citadas varían según la fuente."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "CUT propone 38,5 %; escenarios técnicos entre 8 % y 10 %."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,1 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS (vía CNBC)",
+      "url": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html",
+      "comentario": "165.000 empleos nuevos, muy por encima de lo esperado."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "+0,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "comentario": "Subyacente +0,3 %; ambos por encima de lo esperado. Sin tasa anual oficial."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,71 %",
+      "fecha_dato": "30 nov 2026",
+      "fuente": "XM (vía Minuto60)",
+      "url": "https://www.minuto60.com/economia/nivel-embalses-colombia-hoy-1-diciembre-fenomeno-el-nino-xm/19976",
+      "comentario": "Por debajo de la meta de 80 %; XM ve estrés del sistema entre diciembre y abril."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 25,
+    "medios": [
+      {
+        "medio": "El Colombiano",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Minuto60",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg Línea",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Diario del Huila",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Infobae",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Minuto30",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Colombia.com",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semafor",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Townhall",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Cappnotes",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Motley Fool",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "mlq.ai",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "FX Broker Trust",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Wisevoter",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "RFA",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NPR",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
