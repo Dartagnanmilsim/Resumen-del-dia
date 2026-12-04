@@ -1,0 +1,638 @@
+{
+  "fecha": "2026-12-04",
+  "generado": "2026-12-04T10:39:13.052491Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "La Ley de Rescate supera el primer debate con 55 votos contra 14 y 132 de 152 artículos aprobados; Colombia baja el voltaje de sus redes para evitar racionamiento y el petróleo cae cerca de 3 %.",
+  "lo_esencial": [
+    "Ley de Rescate: comisiones aprobaron la ponencia 55-14 y 132 de 152 artículos tras casi 19 horas; pasa a plenarias.",
+    "El texto incluye una sobretasa de renta para empresas y facultades para fusionar entidades, según Infobae.",
+    "Colombia entra en 'modo ahorro': se reduce el voltaje de las redes; embalses en 73,73 %. El Gobierno insiste en que no es racionamiento.",
+    "El dólar repuntó y cerró en $3.517,66; la TRM del jueves fue $3.468,37.",
+    "Senadores cuestionan a Jensen Huang por chips contrabandeados a China; Wall Street cierra mixta.",
+    "El petróleo cae cerca de 3 % por inventarios; Rusia daña la embajada alemana y la Ópera en Kiev."
+  ],
+  "colombia": [
+    {
+      "titulo": "Ley de Rescate supera el primer debate: comisiones aprueban la ponencia 55-14 y 132 de 152 artículos tras casi 19 horas",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "Las comisiones económicas conjuntas aprobaron la ponencia mayoritaria de la Ley de Rescate por 55 votos contra 14, según El Heraldo. Tras una sesión que se extendió hasta la madrugada del viernes 4, de casi 19 horas, quedaron aprobados 132 de los 152 artículos, según Cwmas; El Heraldo reportó en otro momento un avance de 80 %. Según Infobae, el texto avanza con una sobretasa de renta para empresas y facultades para fusionar entidades del Estado. El proyecto pasa ahora a las plenarias de Cámara y Senado; el segundo debate sería a mediados de diciembre y las sesiones ordinarias terminan el 16.",
+      "por_que_importa": "Es la principal señal fiscal del año: aprobar la ley reduce el riesgo de crisis que advirtió el Gobierno, aunque su tamaño final aún se define.",
+      "perspectivas": [
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Sigue la votación artículo por artículo."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Destaca la sobretasa empresarial y las facultades para fusionar entidades."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Subraya que el debate avanza contrarreloj."
+        },
+        {
+          "medio": "El País (Cali)",
+          "enfoque": "Reporta la extensión del debate."
+        }
+      ],
+      "coincidencias": "Amplia mayoría a favor de la ponencia; faltan artículos y las plenarias.",
+      "diferencias": "Las cifras de avance varían según la hora de cada reporte; quedan artículos con proposiciones por votar.",
+      "analisis": "La votación de 55-14 muestra que el Gobierno consolidó una coalición. El reto ahora es el calendario en plenarias y el monto final de recaudo.",
+      "implicaciones": "Empresas con mayores utilidades deben prever la sobretasa en su planeación de 2027; entidades públicas, posibles fusiones.",
+      "que_vigilar": "Votación de los artículos pendientes y fecha de las plenarias.",
+      "fuentes": [
+        {
+          "medio": "El Heraldo",
+          "titulo": "Comisiones Económicas aprueban en primer debate la ponencia mayoritaria de la Ley de Rescate del Gobierno",
+          "url": "https://www.elheraldo.co/politica/2026/12/03/comisiones-economicas-aprueban-en-primer-debate-la-ponencia-mayoritaria-de-la-ley-de-rescate-del-gobierno/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "Comisiones Económicas Conjuntas han aprobado el 80 % de la Ley de Rescate",
+          "url": "https://www.elheraldo.co/politica/2026/12/04/comisiones-economicas-conjuntas-han-aprobado-el-80-de-la-ley-de-rescate/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Ley de Rescate Fiscal avanza con sobretasa empresarial y facultades para fusionar entidades",
+          "url": "https://www.infobae.com/colombia/2026/12/04/ley-de-rescate-fiscal-avanza-con-sobretasa-empresarial-y-facultades-para-fusionar-entidades/"
+        },
+        {
+          "medio": "Cwmas",
+          "titulo": "Ley de Rescate Fiscal supera su primer debate en el Congreso",
+          "url": "https://cwmas.com.co/poder/2026/12/04/ley-rescate-fiscal-primer-debate/"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "Se inicia debate de Ley de Rescate, avanza contrarreloj",
+          "url": "https://www.elcolombiano.com/negocios/inicia-debate-reforma-tributaria-congreso-2026-NF44414559"
+        }
+      ]
+    },
+    {
+      "titulo": "Colombia entra en 'modo ahorro' de energía: bajan el voltaje de las redes para evitar racionamiento; embalses en 73,73 %",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "Desde el jueves 3 empezó una reducción preventiva del voltaje en las redes eléctricas para gestionar la demanda ante El Niño, según El Tiempo y Portafolio. El Ministerio de Minas y Energía dijo: 'Esto no es un racionamiento y nadie será desconectado'. Los embalses están en 73,73 %, y diciembre y enero se perfilan como los meses más críticos. Las distribuidoras tienen plazo hasta el 22 de diciembre para ajustar la tensión. Según XM, desde 2027 el país podría entrar en zona de riesgo si no se acelera la entrada de nuevos proyectos de generación.",
+      "por_que_importa": "Equipos industriales sensibles pueden verse afectados por menor voltaje, y el riesgo de racionamiento persiste hasta abril.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Lo presenta como 'modo ahorro'."
+        },
+        {
+          "medio": "Portafolio",
+          "enfoque": "Lo describe como 'racionamiento por tensión'."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Explica cómo afectaría a los hogares."
+        },
+        {
+          "medio": "Noticias Caracol",
+          "enfoque": "Resume qué significa la medida."
+        }
+      ],
+      "coincidencias": "Se reduce el voltaje para bajar la demanda ante El Niño.",
+      "diferencias": "El Gobierno insiste en que no es racionamiento; algunos medios lo llaman 'racionamiento por tensión'.",
+      "analisis": "Es una medida intermedia para evitar cortes. Su eficacia dependerá de la respuesta de la demanda y de las lluvias.",
+      "implicaciones": "Empresas con equipos sensibles deben revisar reguladores de voltaje y planes de contingencia.",
+      "que_vigilar": "Nivel diario de embalses y ajustes de las distribuidoras antes del 22 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Colombia inicia desde hoy 'modo ahorro' de energía por tensión: bajarán el voltaje para gestionar la demanda",
+          "url": "https://www.eltiempo.com/economia/sectores/colombia-inicia-desde-hoy-modo-ahorro-de-energia-por-tension-bajaran-el-voltaje-para-gestionar-la-demanda-3606622"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Colombia inicia racionamiento eléctrico por tensión, bajando voltaje, medida que busca evitar apagón en 2027",
+          "url": "https://www.portafolio.co/energia/colombia-inicia-racionamiento-electrico-por-tension-bajando-voltaje-medida-que-busca-evitar-apagon-en-507643"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Colombia tendrá racionamiento de energía por fenómeno de El Niño: así afectaría a los hogares",
+          "url": "https://www.infobae.com/colombia/2026/12/03/colombia-tendra-racionamiento-de-energia-por-fenomeno-de-el-nino-asi-afectaria-a-los-hogares-del-pais-segun-el-centro-nacional-de-operaciones-del-sector-energetico/"
+        },
+        {
+          "medio": "Noticias Caracol",
+          "titulo": "Sistema eléctrico en Colombia entra en modo ahorro por el fenómeno de El Niño",
+          "url": "https://www.noticiascaracol.com/colombia/para-prevenir-un-racionamiento-sistema-electrico-entra-en-modo-ahorro-que-significa-rg10"
+        }
+      ]
+    },
+    {
+      "titulo": "El dólar repunta y cierra en $3.517 tras tocar mínimos de más de una semana",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "La TRM del jueves 3 fue $3.468,37, $22,23 menos (−0,64 %) que la del miércoles, según Portafolio y Noticias Caracol. En el mercado, el dólar repuntó y cerró en $3.517,66, $49,29 por encima de la TRM, según Noticias RCN; Semana reporta un máximo de $3.547 y un mínimo de $3.485. La caída del petróleo pesó sobre el peso.",
+      "por_que_importa": "La volatilidad sigue alta pese al avance de la Ley de Rescate; el petróleo y la Fed siguen marcando la tendencia.",
+      "perspectivas": [
+        {
+          "medio": "Noticias RCN",
+          "enfoque": "Destaca el repunte al cierre."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Describe el alza como un 'disparo' al cierre."
+        },
+        {
+          "medio": "Portafolio",
+          "enfoque": "Reporta la baja de la TRM."
+        }
+      ],
+      "coincidencias": "El dólar subió al cierre tras abrir más bajo.",
+      "diferencias": "Portafolio publicó un cierre distinto que parece referirse a otra sesión.",
+      "analisis": "El mercado aún no descuenta del todo la aprobación de la ley; el petróleo a la baja y la cautela previa a la Fed pesan más.",
+      "implicaciones": "Conviene escalonar operaciones de cambio en diciembre.",
+      "que_vigilar": "Reacción a la aprobación en primer debate y datos de empleo de EE. UU.",
+      "fuentes": [
+        {
+          "medio": "Noticias RCN",
+          "titulo": "Dólar en Colombia repuntó al cierre de este 3 de diciembre: así terminó la jornada",
+          "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-3-de-diciembre-1088364"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Precio del dólar se dispara al cierre de la jornada este jueves 3 de diciembre",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-se-dispara-al-cierre-de-la-jornada-este-jueves-3-de-diciembre/202632/"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Precio del dólar en Colombia hoy 3 de diciembre: TRM baja a $3,468.37",
+          "url": "https://www.portafolio.co/economia/precio-del-dolar-en-colombia-hoy-3-de-diciembre-trm-baja-a-3-468-507632"
+        },
+        {
+          "medio": "Noticias Caracol",
+          "titulo": "Precio del dólar en Colombia hoy, 3 de diciembre: así se cotiza la TRM y cuánto bajó",
+          "url": "https://www.noticiascaracol.com/economia/precio-del-dolar-en-colombia-hoy-3-de-diciembre-asi-se-cotiza-la-trm-y-cuanto-bajo-so35"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Senadores de ambos partidos cuestionan a Jensen Huang por chips de Nvidia contrabandeados a China; Wall Street cierra mixta",
+      "categoria": "Tecnología y mercados",
+      "importancia": 4,
+      "resumen": "En una audiencia en el Senado de EE. UU., legisladores de ambos partidos presionaron a Jensen Huang sobre si los chips de IA de Nvidia fueron contrabandeados a China y sobre sus vínculos con Alice Huang, exejecutiva de Megaspeed señalada por inteligencia de EE. UU. como activo chino, según CNBC con información de Reuters. Huang sostuvo que la empresa no vendió a sabiendas a compañías que desviaran chips. El jueves 3, el Nasdaq subió 0,34 % a 24.773,02, el S&P 500 0,06 % a 7.405,98 y el Dow bajó 0,20 % a 51.156,87, cortando siete alzas seguidas, según NBC Palm Springs; las acciones de ciberseguridad saltaron por una advertencia de la NSA sobre cifrado, según The Motley Fool.",
+      "por_que_importa": "La presión sobre Nvidia puede traducirse en controles de exportación más estrictos que afecten al sector tecnológico global.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Recoge la audiencia minuto a minuto."
+        },
+        {
+          "medio": "The Motley Fool",
+          "enfoque": "Pone el foco en el mercado y la ciberseguridad."
+        },
+        {
+          "medio": "NBC Palm Springs",
+          "enfoque": "Datos de cierre."
+        }
+      ],
+      "coincidencias": "Presión bipartidista sobre Nvidia.",
+      "diferencias": "Huang insiste en que cumplió las reglas; legisladores lo cuestionan. Un reporte dice que un abogado de la empresa contradijo partes de su versión.",
+      "analisis": "El caso mezcla seguridad nacional y competencia con China, en paralelo con la idea de una participación estatal.",
+      "implicaciones": "Volatilidad en tecnología con efecto en el apetito global por riesgo.",
+      "que_vigilar": "Transcripción de las audiencias y posibles medidas del Departamento de Comercio.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "Nvidia CEO Jensen Huang Senate testimony recap",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "medio": "The Motley Fool",
+          "titulo": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+        },
+        {
+          "medio": "NBC Palm Springs",
+          "titulo": "Wall Street Closes Mixed as Dow Falls 100 Points, Nasdaq Gains",
+          "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains"
+        }
+      ]
+    },
+    {
+      "titulo": "El petróleo cae cerca de 3 % por inventarios en EE. UU. pese a nuevos incidentes en Ormuz",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "El WTI cerró el jueves 3 en US$84,36, con una caída de US$2,63, y el Brent cerca de US$92,9 (−2,5 %), según Newsquawk y CMB News. Los aumentos de inventarios de crudo y combustibles en EE. UU. y la expectativa de superávit global pesaron más que las tensiones en Ormuz, donde la Guardia Revolucionaria dijo que otro tanquero explotó tras chocar con una mina. El viernes temprano, el Brent bajaba a cerca de US$92,10, según Reuters vía LB.ua.",
+      "por_que_importa": "La caída del crudo resta soporte al peso y a los ingresos petroleros proyectados.",
+      "perspectivas": [
+        {
+          "medio": "Newsquawk",
+          "enfoque": "Destaca las expectativas de superávit."
+        },
+        {
+          "medio": "CMB News",
+          "enfoque": "Explica la reducción del backwardation por inventarios."
+        },
+        {
+          "medio": "Invezz",
+          "enfoque": "Subraya que el mercado ignora los riesgos en Ormuz."
+        }
+      ],
+      "coincidencias": "Los inventarios pesaron más que la geopolítica.",
+      "diferencias": "El cierre exacto del Brent varía levemente entre fuentes.",
+      "analisis": "El mercado se enfoca en la oferta abundante; los incidentes en el Golfo generan solo alzas breves.",
+      "implicaciones": "Menor soporte para el peso y para las cuentas fiscales.",
+      "que_vigilar": "Datos de inventarios y nuevos incidentes en Ormuz.",
+      "fuentes": [
+        {
+          "medio": "Newsquawk",
+          "titulo": "Oil prices are subdued after slumping yesterday amid ongoing supply glut expectations",
+          "url": "https://www.newsquawk.com/headlines/market-analysis-oil-prices-are-subdued-after-slumping-yesterday-amid-ongoing-supply-glut-expectations-and-despite-simmering-middle-east-tensions"
+        },
+        {
+          "medio": "CMB News",
+          "titulo": "Crude Oil Prices 4 Dec 2026: Backwardation Softens After Stock Build",
+          "url": "https://commodity-board.com/oil-curve-softens-as-inventories-build-and-geopolitics-collide"
+        },
+        {
+          "medio": "Invezz",
+          "titulo": "Oil price today: Brent slips below $94 as traders shrug off Hormuz risks",
+          "url": "https://invezz.com/news/2026/12/03/oil-price-today-brent-falls-below-94-hormuz-tanker-claims/"
+        },
+        {
+          "medio": "LB.ua (Reuters)",
+          "titulo": "Reuters: Oil Prices Extend Losses as Brent Falls to 92 a Barrel",
+          "url": "https://en.lb.ua/news/2026/12/04/52758_reuters_oil_prices_extend_losses.html"
+        }
+      ]
+    },
+    {
+      "titulo": "Rusia golpea el centro de Kiev: daña la embajada de Alemania y la Ópera Nacional; Berlín cita al embajador ruso",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Un ataque con drones el miércoles 2 impactó junto a la entrada de la embajada de Alemania en Kiev, frente a la Ópera Nacional de Ucrania, que suspendió sus funciones, según ABC (Australia). Los ataques rusos en Ucrania dejaron entre 21 y 25 muertos, según el recuento de cada medio. Alemania citó al embajador ruso en Berlín. El jueves 3, otro ataque alcanzó un centro comercial en Kiev, según RTÉ. El secretario de Estado de EE. UU., Marco Rubio, advirtió en una reunión de la OTAN sobre los peligros 'inimaginables' de que la guerra se extienda.",
+      "por_que_importa": "La escalada aleja un alto el fuego y mantiene alto el riesgo para la energía y los alimentos en Europa.",
+      "perspectivas": [
+        {
+          "medio": "ABC (Australia)",
+          "enfoque": "Describe el ataque al centro histórico de Kiev."
+        },
+        {
+          "medio": "RTÉ (Irlanda)",
+          "enfoque": "Reporta el ataque al centro comercial."
+        },
+        {
+          "medio": "The Korea Times",
+          "enfoque": "Pone el foco en el balance de víctimas."
+        }
+      ],
+      "coincidencias": "Ataques rusos con daño a sedes diplomáticas y culturales.",
+      "diferencias": "El número de muertos varía entre 21 y 25 según la fuente.",
+      "analisis": "Los ataques a zonas diplomáticas elevan la tensión con Europa y dificultan las negociaciones.",
+      "implicaciones": "Efecto indirecto en precios de energía y fertilizantes.",
+      "que_vigilar": "Respuesta europea y nuevas sanciones.",
+      "fuentes": [
+        {
+          "medio": "ABC (Australia)",
+          "titulo": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
+          "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308"
+        },
+        {
+          "medio": "RTÉ",
+          "titulo": "Kyiv shopping centre hit after days of deadly strikes",
+          "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
+        },
+        {
+          "medio": "The Korea Times",
+          "titulo": "German embassy damaged as Russia pounds Ukraine, killing at least 21",
+          "url": "https://www.koreatimes.co.kr/world/20261203/german-embassy-damaged-as-russia-pounds-ukraine-killing-at-least-21"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "El avance de la Ley de Rescate no bastó para sostener al peso: el dólar repuntó a $3.517 por la caída del petróleo. Wall Street cerró mixta, con la tecnología bajo presión por las audiencias de Nvidia. El riesgo energético en Colombia suma un factor de incertidumbre para la actividad en diciembre.",
+  "agenda": [
+    "Hoy, 4 de diciembre: continúa la votación de los artículos pendientes de la Ley de Rescate; datos de empleo de EE. UU.",
+    "9 de diciembre: decisión de tasas de la Reserva Federal.",
+    "Mediados de diciembre: segundo debate de la Ley de Rescate en plenarias.",
+    "15 de diciembre: plazo para un acuerdo inicial sobre el salario mínimo 2027.",
+    "16 de diciembre: fin del periodo ordinario del Congreso.",
+    "18 de diciembre: decisión de tasas del Banco de la República.",
+    "22 de diciembre: plazo para que las distribuidoras ajusten la tensión de sus redes."
+  ],
+  "balance_cobertura": "Las cifras de avance de la Ley de Rescate cambian según la hora de cada reporte; no se verificó el texto aprobado ni el monto de la sobretasa. No se verificó la TRM del 4 de diciembre. El cierre del Brent varía levemente entre fuentes. Las afirmaciones iraníes sobre minas no tienen verificación independiente. El número de víctimas en Ucrania varía entre medios. La publicación de datos de empleo de EE. UU. el 4 de diciembre es la fecha habitual y no se confirmó. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3468.37,
+      "variacion_pct": -0.64,
+      "variacion_mes_pct": null,
+      "vigencia": "3 dic (TRM del 4 no verificada)",
+      "fuente": "Superfinanciera (vía Portafolio / Noticias Caracol)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3517.66,
+      "variacion_pct": 1.42,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 3 dic",
+      "fuente": "Noticias RCN"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 92.94,
+      "variacion_pct": -2.5,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 3 dic",
+      "fuente": "Newsquawk / CMB News"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 84.36,
+      "variacion_pct": -3.02,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 3 dic",
+      "fuente": "Newsquawk / CMB News"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7405.98,
+      "variacion_pct": 0.06,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 3 dic",
+      "fuente": "AP (vía NBC Palm Springs)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24773.02,
+      "variacion_pct": 0.34,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 3 dic",
+      "fuente": "AP (vía NBC Palm Springs)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 51156.87,
+      "variacion_pct": -0.2,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 3 dic",
+      "fuente": "AP (vía NBC Palm Springs)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,30 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/amp/economia/sectores/inflacion-en-colombia-no-da-tregua-y-llego-al-6-30-en-octubre-los-detalles-que-revelo-el-dane-3599737",
+      "comentario": "Tercer mes al alza; mensual 0,20 %, año corrido 5,94 %; hogares vulnerables 6,39 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "3,75 %–4,00 %",
+      "fecha_dato": "Decisión del 28 oct 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
+      "comentario": "Próxima decisión el 9 de diciembre. Las minutas de octubre y el gobernador Waller apuntan a una posible alza; las probabilidades de mercado citadas varían según la fuente."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "CUT propone 38,5 %; escenarios técnicos entre 8 % y 10 %."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,1 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS (vía CNBC)",
+      "url": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html",
+      "comentario": "165.000 empleos nuevos, muy por encima de lo esperado."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "+0,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "comentario": "Subyacente +0,3 %; ambos por encima de lo esperado. Sin tasa anual oficial."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "73,73 %",
+      "fecha_dato": "3 dic 2026",
+      "fuente": "MinEnergía (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/colombia-inicia-desde-hoy-modo-ahorro-de-energia-por-tension-bajaran-el-voltaje-para-gestionar-la-demanda-3606622",
+      "comentario": "Desde el 3 de diciembre se reduce el voltaje de las redes para gestionar la demanda; diciembre y enero, meses más críticos."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 23,
+    "medios": [
+      {
+        "medio": "El Heraldo",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Infobae",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Noticias Caracol",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Cwmas",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Colombiano",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Noticias RCN",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Motley Fool",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC Palm Springs",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Newsquawk",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CMB News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Invezz",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "LB.ua (Reuters)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "ABC (Australia)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "RTÉ",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Korea Times",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
