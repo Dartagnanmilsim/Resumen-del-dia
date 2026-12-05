@@ -1,323 +1,308 @@
 {
-  "fecha": "2026-12-04",
-  "generado": "2026-12-04T10:39:13.052491Z",
+  "fecha": "2026-12-05",
+  "generado": "2026-12-05T10:39:02.563444Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "La Ley de Rescate supera el primer debate con 55 votos contra 14 y 132 de 152 artículos aprobados; Colombia baja el voltaje de sus redes para evitar racionamiento y el petróleo cae cerca de 3 %.",
+  "titular_del_dia": "La Ley de Rescate supera el primer debate y se caen los impuestos a remesas y CDT; EE. UU. pierde empleos en noviembre y Nvidia se hunde 8 % por el retraso de un informe a la SEC.",
   "lo_esencial": [
-    "Ley de Rescate: comisiones aprobaron la ponencia 55-14 y 132 de 152 artículos tras casi 19 horas; pasa a plenarias.",
-    "El texto incluye una sobretasa de renta para empresas y facultades para fusionar entidades, según Infobae.",
-    "Colombia entra en 'modo ahorro': se reduce el voltaje de las redes; embalses en 73,73 %. El Gobierno insiste en que no es racionamiento.",
-    "El dólar repuntó y cerró en $3.517,66; la TRM del jueves fue $3.468,37.",
-    "Senadores cuestionan a Jensen Huang por chips contrabandeados a China; Wall Street cierra mixta.",
-    "El petróleo cae cerca de 3 % por inventarios; Rusia daña la embajada alemana y la Ópera en Kiev."
+    "La Ley de Rescate pasó el primer debate; se cayeron el impuesto a remesas, el gravamen a los CDT y el alza a premios de loterías.",
+    "Arranca la negociación del salario mínimo 2027; el presidente propone un 'salario solidario' para informales.",
+    "El dólar cerró la semana cerca de $3.500; la TRM del viernes fue $3.517,43.",
+    "EE. UU. perdió 6.000 empleos en noviembre; el desempleo bajó a 4,0 % por menor fuerza laboral.",
+    "Nvidia cayó cerca de 8 % por el retraso de su 10-Q y dudas sobre los ingresos de OpenAI; el Nasdaq perdió 2,4 %.",
+    "El Brent cerró la semana en US$91,63, con una caída cercana a 4 %."
   ],
   "colombia": [
     {
-      "titulo": "Ley de Rescate supera el primer debate: comisiones aprueban la ponencia 55-14 y 132 de 152 artículos tras casi 19 horas",
+      "titulo": "La Ley de Rescate pasa el primer debate tras casi 19 horas; se caen el impuesto a remesas y el gravamen a los CDT",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "Las comisiones económicas conjuntas aprobaron la ponencia mayoritaria de la Ley de Rescate por 55 votos contra 14, según El Heraldo. Tras una sesión que se extendió hasta la madrugada del viernes 4, de casi 19 horas, quedaron aprobados 132 de los 152 artículos, según Cwmas; El Heraldo reportó en otro momento un avance de 80 %. Según Infobae, el texto avanza con una sobretasa de renta para empresas y facultades para fusionar entidades del Estado. El proyecto pasa ahora a las plenarias de Cámara y Senado; el segundo debate sería a mediados de diciembre y las sesiones ordinarias terminan el 16.",
-      "por_que_importa": "Es la principal señal fiscal del año: aprobar la ley reduce el riesgo de crisis que advirtió el Gobierno, aunque su tamaño final aún se define.",
+      "resumen": "Las comisiones económicas conjuntas aprobaron en la madrugada del viernes 4 la ponencia mayoritaria de la Ley de Rescate, tras unas 19 horas de sesión, según El Tiempo y Citytv. Las cifras de artículos aprobados difieren: unas fuentes hablan de cerca de 132 de 152 y otras de 148 de 152 (128 sin cambios y 20 modificados). Se hundieron el impuesto de 3 % a las remesas, el gravamen al componente inflacionario de los CDT y el aumento tributario a premios de loterías, rifas y apuestas, según los reportes. El ministro de Hacienda agradeció el 'primer paso'. Según La Silla Vacía, la tributaria pasó con una coalición alineada y un recorte pequeño. El proyecto va ahora a las plenarias, donde puede volver a cambiar.",
+      "por_que_importa": "Superar el primer debate reduce el riesgo fiscal que inquietaba a los mercados; las plenarias definirán la versión final para 2027.",
       "perspectivas": [
         {
-          "medio": "El Heraldo",
-          "enfoque": "Sigue la votación artículo por artículo."
+          "medio": "El Tiempo",
+          "enfoque": "Recoge la aprobación y la reacción del ministro."
         },
         {
-          "medio": "Infobae",
-          "enfoque": "Destaca la sobretasa empresarial y las facultades para fusionar entidades."
+          "medio": "La Silla Vacía",
+          "enfoque": "Analiza la coalición que respaldó el proyecto."
         },
         {
-          "medio": "El Colombiano",
-          "enfoque": "Subraya que el debate avanza contrarreloj."
+          "medio": "Semana",
+          "enfoque": "Explica si las plenarias pueden 'podar o engordar' la ley."
         },
         {
-          "medio": "El País (Cali)",
-          "enfoque": "Reporta la extensión del debate."
+          "medio": "El Expreso",
+          "enfoque": "Subraya que queda abierto un pulso tributario."
         }
       ],
-      "coincidencias": "Amplia mayoría a favor de la ponencia; faltan artículos y las plenarias.",
-      "diferencias": "Las cifras de avance varían según la hora de cada reporte; quedan artículos con proposiciones por votar.",
-      "analisis": "La votación de 55-14 muestra que el Gobierno consolidó una coalición. El reto ahora es el calendario en plenarias y el monto final de recaudo.",
-      "implicaciones": "Empresas con mayores utilidades deben prever la sobretasa en su planeación de 2027; entidades públicas, posibles fusiones.",
-      "que_vigilar": "Votación de los artículos pendientes y fecha de las plenarias.",
+      "coincidencias": "El primer debate se superó y quedan las plenarias.",
+      "diferencias": "El conteo de artículos aprobados difiere entre fuentes.",
+      "analisis": "Para el Gobierno, es la prueba de que tiene mayorías. Para sus críticos, el texto aún depende de impuestos a empresas y de recortes por definir. La caída de los impuestos a remesas y CDT reduce el recaudo.",
+      "implicaciones": "Hogares que reciben remesas y ahorradores en CDT evitan nuevos impuestos; las grandes empresas siguen expuestas a la sobretasa.",
+      "que_vigilar": "Calendario de plenarias y nuevas modificaciones.",
       "fuentes": [
         {
-          "medio": "El Heraldo",
-          "titulo": "Comisiones Económicas aprueban en primer debate la ponencia mayoritaria de la Ley de Rescate del Gobierno",
-          "url": "https://www.elheraldo.co/politica/2026/12/03/comisiones-economicas-aprueban-en-primer-debate-la-ponencia-mayoritaria-de-la-ley-de-rescate-del-gobierno/"
+          "medio": "El Tiempo",
+          "titulo": "Comisiones Económicas aprueban en primer debate Ley de Rescate Fiscal tras discusión: ministro de Hacienda se pronunció",
+          "url": "https://www.eltiempo.com/politica/congreso/reforma-tributaria-sigue-en-discusion-en-el-congreso-durante-la-madrugada-de-este-viernes-asi-avanza-el-debate-de-la-ley-de-rescate-economico-3606866"
         },
         {
-          "medio": "El Heraldo",
-          "titulo": "Comisiones Económicas Conjuntas han aprobado el 80 % de la Ley de Rescate",
-          "url": "https://www.elheraldo.co/politica/2026/12/04/comisiones-economicas-conjuntas-han-aprobado-el-80-de-la-ley-de-rescate/"
+          "medio": "La Silla Vacía",
+          "titulo": "Tributaria de Abelardo pasa primer debate con una coalición en Congreso alineada",
+          "url": "https://www.lasillavacia.com/silla-nacional/debate-de-la-tributaria-a-las-carreras-coalicion-alineada-y-pequeno-recorte/"
         },
         {
-          "medio": "Infobae",
-          "titulo": "Ley de Rescate Fiscal avanza con sobretasa empresarial y facultades para fusionar entidades",
-          "url": "https://www.infobae.com/colombia/2026/12/04/ley-de-rescate-fiscal-avanza-con-sobretasa-empresarial-y-facultades-para-fusionar-entidades/"
+          "medio": "Semana",
+          "titulo": "¿Plenarias del Congreso podrán seguir podando o engordando ley de rescate?",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/plenarias-del-congreso-podran-seguir-podando-o-engordando-ley-de-rescate-ponente-del-proyecto-cuenta-lo-que-paso-y-lo-que-viene/202609/"
         },
         {
-          "medio": "Cwmas",
-          "titulo": "Ley de Rescate Fiscal supera su primer debate en el Congreso",
-          "url": "https://cwmas.com.co/poder/2026/12/04/ley-rescate-fiscal-primer-debate/"
+          "medio": "El Expreso",
+          "titulo": "Ley de Rescate Fiscal pasa su primer debate tras casi 20 horas y deja un pulso tributario abierto",
+          "url": "https://elexpreso.co/hoy/ley-de-rescate-fiscal-pasa-su-primer-debate-tras-casi-20-horas-y-deja-un-pulso-tributario-abierto/"
         },
         {
-          "medio": "El Colombiano",
-          "titulo": "Se inicia debate de Ley de Rescate, avanza contrarreloj",
-          "url": "https://www.elcolombiano.com/negocios/inicia-debate-reforma-tributaria-congreso-2026-NF44414559"
+          "medio": "Citytv",
+          "titulo": "Tras casi 19 horas de debate, aprueban en primer debate la ley de rescate fiscal",
+          "url": "https://citytv.eltiempo.com/programas/citynoticias-del-mediodia/tras-casi-19-horas-de-debate-aprueban-en-primer-debate-la-ley-de-rescate-fiscal_97954"
         }
       ]
     },
     {
-      "titulo": "Colombia entra en 'modo ahorro' de energía: bajan el voltaje de las redes para evitar racionamiento; embalses en 73,73 %",
-      "categoria": "Energía",
-      "importancia": 5,
-      "resumen": "Desde el jueves 3 empezó una reducción preventiva del voltaje en las redes eléctricas para gestionar la demanda ante El Niño, según El Tiempo y Portafolio. El Ministerio de Minas y Energía dijo: 'Esto no es un racionamiento y nadie será desconectado'. Los embalses están en 73,73 %, y diciembre y enero se perfilan como los meses más críticos. Las distribuidoras tienen plazo hasta el 22 de diciembre para ajustar la tensión. Según XM, desde 2027 el país podría entrar en zona de riesgo si no se acelera la entrada de nuevos proyectos de generación.",
-      "por_que_importa": "Equipos industriales sensibles pueden verse afectados por menor voltaje, y el riesgo de racionamiento persiste hasta abril.",
+      "titulo": "Salario mínimo 2027: arranca la negociación; el presidente propone un 'salario solidario' para informales",
+      "categoria": "Laboral",
+      "importancia": 4,
+      "resumen": "Gobierno, empresarios y centrales obreras iniciaron la negociación del salario mínimo de 2027, con plazo hasta el 15 de diciembre. El presidente De la Espriella propuso destinar una fracción aún no definida del incremento a un mecanismo de protección social para trabajadores informales, el 'salario solidario', según Infobae. La consultora BDO Colombia planteó dos escenarios preliminares de aumento entre 7,9 % y 9,9 %, que no son proyecciones oficiales. La ministra del Trabajo puso nuevas condiciones y recordó que 'la plata pública es sagrada', según Infobae.",
+      "por_que_importa": "El salario mínimo define costos laborales de 2027 y llega en medio de un desempleo que subió a 8,4 % en octubre.",
       "perspectivas": [
         {
-          "medio": "El Tiempo",
-          "enfoque": "Lo presenta como 'modo ahorro'."
+          "medio": "Infobae",
+          "enfoque": "Explica la propuesta del salario solidario y los escenarios de BDO."
         },
         {
-          "medio": "Portafolio",
-          "enfoque": "Lo describe como 'racionamiento por tensión'."
+          "medio": "Red+",
+          "enfoque": "Sigue la negociación en vivo y las advertencias de las partes."
         },
         {
           "medio": "Infobae",
-          "enfoque": "Explica cómo afectaría a los hogares."
-        },
-        {
-          "medio": "Noticias Caracol",
-          "enfoque": "Resume qué significa la medida."
+          "enfoque": "Recoge las condiciones de la ministra del Trabajo."
         }
       ],
-      "coincidencias": "Se reduce el voltaje para bajar la demanda ante El Niño.",
-      "diferencias": "El Gobierno insiste en que no es racionamiento; algunos medios lo llaman 'racionamiento por tensión'.",
-      "analisis": "Es una medida intermedia para evitar cortes. Su eficacia dependerá de la respuesta de la demanda y de las lluvias.",
-      "implicaciones": "Empresas con equipos sensibles deben revisar reguladores de voltaje y planes de contingencia.",
-      "que_vigilar": "Nivel diario de embalses y ajustes de las distribuidoras antes del 22 de diciembre.",
+      "coincidencias": "La negociación está abierta y el plazo es el 15 de diciembre.",
+      "diferencias": "El salario solidario no tiene montos ni mecanismo definidos; las centrales obreras y los empresarios no han revelado cifras comunes.",
+      "analisis": "Con inflación cerca de 6 % y empleo en caída, el Gobierno busca un aumento que no frene la contratación. Los sindicatos buscarán proteger el poder adquisitivo.",
+      "implicaciones": "Las empresas deben presupuestar escenarios de aumento entre 8 % y 10 % mientras se conoce la cifra.",
+      "que_vigilar": "Propuestas formales de cada parte y la cifra final antes del 15 de diciembre.",
       "fuentes": [
         {
-          "medio": "El Tiempo",
-          "titulo": "Colombia inicia desde hoy 'modo ahorro' de energía por tensión: bajarán el voltaje para gestionar la demanda",
-          "url": "https://www.eltiempo.com/economia/sectores/colombia-inicia-desde-hoy-modo-ahorro-de-energia-por-tension-bajaran-el-voltaje-para-gestionar-la-demanda-3606622"
-        },
-        {
-          "medio": "Portafolio",
-          "titulo": "Colombia inicia racionamiento eléctrico por tensión, bajando voltaje, medida que busca evitar apagón en 2027",
-          "url": "https://www.portafolio.co/energia/colombia-inicia-racionamiento-electrico-por-tension-bajando-voltaje-medida-que-busca-evitar-apagon-en-507643"
+          "medio": "Infobae",
+          "titulo": "Así funcionaría el salario solidario propuesto por el presidente Abelardo de la Espriella para los trabajadores informales",
+          "url": "https://www.infobae.com/colombia/2026/12/04/asi-funcionaria-el-salario-solidario-propuesto-por-el-presidente-abelardo-de-la-espriella-para-trabajadores-informales/"
         },
         {
           "medio": "Infobae",
-          "titulo": "Colombia tendrá racionamiento de energía por fenómeno de El Niño: así afectaría a los hogares",
-          "url": "https://www.infobae.com/colombia/2026/12/03/colombia-tendra-racionamiento-de-energia-por-fenomeno-de-el-nino-asi-afectaria-a-los-hogares-del-pais-segun-el-centro-nacional-de-operaciones-del-sector-energetico/"
+          "titulo": "Aumento del salario mínimo de 2027 sería menor del 10% para evitar una reducción en la generación de empleo",
+          "url": "https://www.infobae.com/colombia/2026/12/04/aumento-del-salario-minimo-de-2027-seria-menor-del-10-para-evitar-una-reduccion-en-la-generacion-de-empleo-consultora-hizo-cuentas-y-dijo-en-cuanto-quedaria/"
         },
         {
-          "medio": "Noticias Caracol",
-          "titulo": "Sistema eléctrico en Colombia entra en modo ahorro por el fenómeno de El Niño",
-          "url": "https://www.noticiascaracol.com/colombia/para-prevenir-un-racionamiento-sistema-electrico-entra-en-modo-ahorro-que-significa-rg10"
+          "medio": "Infobae",
+          "titulo": "Salario mínimo de 2027: la ministra del Trabajo puso nuevas condiciones para el aumento",
+          "url": "https://www.infobae.com/colombia/2026/12/03/salario-minimo-de-2027-la-ministra-del-trabajo-puso-nuevas-condiciones-para-el-aumento-y-recordo-que-la-plata-publica-es-sagrada/"
+        },
+        {
+          "medio": "Red+",
+          "titulo": "Aumento del salario mínimo 2027 EN VIVO hoy",
+          "url": "https://redmas.com.co/aumento-del-salario-minimo-2027-en-vivo-hoy--dura-advertencia-sacude-la-negociacion-y-deja-frios-a-empresarios-y-trabajadores-lb202612040002.html"
         }
       ]
     },
     {
-      "titulo": "El dólar repunta y cierra en $3.517 tras tocar mínimos de más de una semana",
+      "titulo": "El dólar cierra la semana cerca de $3.500; la TRM sube a $3.517,43",
       "categoria": "Mercados",
       "importancia": 4,
-      "resumen": "La TRM del jueves 3 fue $3.468,37, $22,23 menos (−0,64 %) que la del miércoles, según Portafolio y Noticias Caracol. En el mercado, el dólar repuntó y cerró en $3.517,66, $49,29 por encima de la TRM, según Noticias RCN; Semana reporta un máximo de $3.547 y un mínimo de $3.485. La caída del petróleo pesó sobre el peso.",
-      "por_que_importa": "La volatilidad sigue alta pese al avance de la Ley de Rescate; el petróleo y la Fed siguen marcando la tendencia.",
+      "resumen": "La TRM del viernes 4 fue $3.517,43, $49,06 más que la del jueves, según Noticias Caracol. En el mercado, el dólar cerró la semana justo en $3.500 tras tocar $3.560, según Valora Analitik, con un alza de $12 frente al viernes anterior; RCN reporta un cierre spot de $3.523,08. Valora Analitik relaciona el retroceso del viernes con la aprobación en primer debate de la reforma.",
+      "por_que_importa": "La aprobación de la ley ayudó a contener al dólar, pero el mal dato de empleo de EE. UU. y la caída de Wall Street mantienen la volatilidad.",
       "perspectivas": [
         {
-          "medio": "Noticias RCN",
-          "enfoque": "Destaca el repunte al cierre."
+          "medio": "Valora Analitik",
+          "enfoque": "Vincula el retroceso a la aprobación de la reforma."
         },
-        {
-          "medio": "Semana",
-          "enfoque": "Describe el alza como un 'disparo' al cierre."
-        },
-        {
-          "medio": "Portafolio",
-          "enfoque": "Reporta la baja de la TRM."
-        }
-      ],
-      "coincidencias": "El dólar subió al cierre tras abrir más bajo.",
-      "diferencias": "Portafolio publicó un cierre distinto que parece referirse a otra sesión.",
-      "analisis": "El mercado aún no descuenta del todo la aprobación de la ley; el petróleo a la baja y la cautela previa a la Fed pesan más.",
-      "implicaciones": "Conviene escalonar operaciones de cambio en diciembre.",
-      "que_vigilar": "Reacción a la aprobación en primer debate y datos de empleo de EE. UU.",
-      "fuentes": [
         {
           "medio": "Noticias RCN",
-          "titulo": "Dólar en Colombia repuntó al cierre de este 3 de diciembre: así terminó la jornada",
-          "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-3-de-diciembre-1088364"
-        },
-        {
-          "medio": "Semana",
-          "titulo": "Precio del dólar se dispara al cierre de la jornada este jueves 3 de diciembre",
-          "url": "https://www.semana.com/economia/macroeconomia/articulo/precio-del-dolar-se-dispara-al-cierre-de-la-jornada-este-jueves-3-de-diciembre/202632/"
-        },
-        {
-          "medio": "Portafolio",
-          "titulo": "Precio del dólar en Colombia hoy 3 de diciembre: TRM baja a $3,468.37",
-          "url": "https://www.portafolio.co/economia/precio-del-dolar-en-colombia-hoy-3-de-diciembre-trm-baja-a-3-468-507632"
+          "enfoque": "Reporta el repunte en el mercado spot."
         },
         {
           "medio": "Noticias Caracol",
-          "titulo": "Precio del dólar en Colombia hoy, 3 de diciembre: así se cotiza la TRM y cuánto bajó",
-          "url": "https://www.noticiascaracol.com/economia/precio-del-dolar-en-colombia-hoy-3-de-diciembre-asi-se-cotiza-la-trm-y-cuanto-bajo-so35"
+          "enfoque": "Destaca que la TRM volvió a superar $3.500."
+        }
+      ],
+      "coincidencias": "El dólar terminó la semana cerca de $3.500.",
+      "diferencias": "Los cierres difieren por metodología ($3.500 interbancario frente a $3.523 spot).",
+      "analisis": "El peso está atrapado entre el alivio fiscal local y la aversión al riesgo global.",
+      "implicaciones": "Volatilidad que conviene gestionar con coberturas.",
+      "que_vigilar": "Apertura del lunes y decisión de la Fed del 9 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Valora Analitik",
+          "titulo": "Dólar retrocede y cierra la semana justo en $3.500 tras aprobación en primer debate de la reforma tributaria",
+          "url": "https://www.valoraanalitik.com/dolar-retrocede-y-cierra-la-semana-justo-en-3-500-tras-aprobacion-en-primer-debate-de-la-reforma-tributaria/"
+        },
+        {
+          "medio": "Noticias RCN",
+          "titulo": "Dólar en Colombia repuntó este viernes 4 de diciembre: así cerró la semana",
+          "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-4-de-diciembre-1088769"
+        },
+        {
+          "medio": "Noticias Caracol",
+          "titulo": "Precio del dólar hoy en Colombia: TRM de este 4 de diciembre volvió a superar los $3.500",
+          "url": "https://www.noticiascaracol.com/economia/precio-del-dolar-hoy-en-colombia-trm-de-este-4-de-diciembre-volvio-a-superar-los-3-500-so35"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "Senadores de ambos partidos cuestionan a Jensen Huang por chips de Nvidia contrabandeados a China; Wall Street cierra mixta",
-      "categoria": "Tecnología y mercados",
-      "importancia": 4,
-      "resumen": "En una audiencia en el Senado de EE. UU., legisladores de ambos partidos presionaron a Jensen Huang sobre si los chips de IA de Nvidia fueron contrabandeados a China y sobre sus vínculos con Alice Huang, exejecutiva de Megaspeed señalada por inteligencia de EE. UU. como activo chino, según CNBC con información de Reuters. Huang sostuvo que la empresa no vendió a sabiendas a compañías que desviaran chips. El jueves 3, el Nasdaq subió 0,34 % a 24.773,02, el S&P 500 0,06 % a 7.405,98 y el Dow bajó 0,20 % a 51.156,87, cortando siete alzas seguidas, según NBC Palm Springs; las acciones de ciberseguridad saltaron por una advertencia de la NSA sobre cifrado, según The Motley Fool.",
-      "por_que_importa": "La presión sobre Nvidia puede traducirse en controles de exportación más estrictos que afecten al sector tecnológico global.",
+      "titulo": "EE. UU. pierde 6.000 empleos en noviembre; el desempleo baja a 4,0 % por una fuerza laboral más pequeña",
+      "categoria": "Economía",
+      "importancia": 5,
+      "resumen": "Las nóminas no agrícolas cayeron en 6.000 en noviembre, frente a una ganancia esperada cercana a 90.000, según el Departamento de Trabajo (BLS) y Babypips. Septiembre y octubre se revisaron a la baja en 78.000 empleos en total. La tasa de desempleo bajó a 4,0 % desde 4,1 %, pero analistas lo atribuyen a la reducción de la fuerza laboral. El salario por hora subió 0,2 % en el mes y 3,0 % anual. Salud sumó unos 17.000 empleos; transporte y almacenamiento perdió 13.000.",
+      "por_que_importa": "Un mercado laboral que se enfría reduce la presión para que la Fed suba tasas el 9 de diciembre, lo que puede aliviar al dólar global.",
       "perspectivas": [
         {
-          "medio": "CNBC",
-          "enfoque": "Recoge la audiencia minuto a minuto."
+          "medio": "BLS",
+          "enfoque": "Dato oficial."
         },
         {
-          "medio": "The Motley Fool",
-          "enfoque": "Pone el foco en el mercado y la ciberseguridad."
+          "medio": "Indeed Hiring Lab",
+          "enfoque": "Lo describe como estable para quienes tienen empleo y difícil para quienes buscan."
         },
         {
-          "medio": "NBC Palm Springs",
+          "medio": "Babypips",
+          "enfoque": "Enfoque en la sorpresa frente a las expectativas."
+        }
+      ],
+      "coincidencias": "El dato fue más débil de lo esperado.",
+      "diferencias": "Las fuentes difieren en la expectativa del consenso y en la revisión de octubre.",
+      "analisis": "La Fed enfrenta inflación alta y empleo débil a la vez; algunos analistas prevén más cautela con nuevas alzas.",
+      "implicaciones": "Si la Fed se modera, puede aliviarse la presión sobre el peso colombiano.",
+      "que_vigilar": "Decisión de la Fed del 9 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "BLS",
+          "titulo": "Employment Situation News Release - 2026 M11 Results",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "medio": "Babypips",
+          "titulo": "U.S. Jobs Report November 2026: Payrolls Fall 6,000, Missing Forecasts",
+          "url": "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed"
+        },
+        {
+          "medio": "Indeed Hiring Lab",
+          "titulo": "November 2026 Jobs Report: Stable for Workers, Stuck for Seekers",
+          "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/"
+        }
+      ]
+    },
+    {
+      "titulo": "Nvidia se hunde cerca de 8 % por el retraso de un informe a la SEC y dudas sobre los ingresos de OpenAI; el Nasdaq cae 2,4 %",
+      "categoria": "Mercados y tecnología",
+      "importancia": 5,
+      "resumen": "Nvidia cayó cerca de 7,8 % el viernes 4 después de que se reportara que retrasaría su informe trimestral 10-Q; la empresa confirmó luego que encontró 'debilidades materiales' en sus controles financieros internos y que lo presentará dentro de la prórroga permitida, según Yahoo Finance e IBTimes. El Wall Street Journal reportó que OpenAI terminó noviembre con unos US$50.000 millones en ingresos anualizados, cerca de 20 % por debajo de lo esperado. El S&P 500 cayó 1,47 % a 7.297,07, el Nasdaq 2,4 % a 24.186,78 y el Dow 0,8 % a 50.760,79, según AP vía WTOP.",
+      "por_que_importa": "Las dudas sobre la contabilidad de Nvidia y la demanda de IA golpean al sector que sostiene a Wall Street.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo Finance",
+          "enfoque": "Pone el foco en los ingresos de OpenAI."
+        },
+        {
+          "medio": "IBTimes",
+          "enfoque": "Destaca el retraso del informe."
+        },
+        {
+          "medio": "WTOP (AP)",
           "enfoque": "Datos de cierre."
         }
       ],
-      "coincidencias": "Presión bipartidista sobre Nvidia.",
-      "diferencias": "Huang insiste en que cumplió las reglas; legisladores lo cuestionan. Un reporte dice que un abogado de la empresa contradijo partes de su versión.",
-      "analisis": "El caso mezcla seguridad nacional y competencia con China, en paralelo con la idea de una participación estatal.",
-      "implicaciones": "Volatilidad en tecnología con efecto en el apetito global por riesgo.",
-      "que_vigilar": "Transcripción de las audiencias y posibles medidas del Departamento de Comercio.",
+      "coincidencias": "Venta fuerte en IA y chips.",
+      "diferencias": "La causa del retraso no está clara; algunos reportes hablan de temas de personal y otros no la precisan.",
+      "analisis": "Las 'debilidades materiales' en controles añaden riesgo regulatorio a Nvidia tras las audiencias en el Congreso.",
+      "implicaciones": "Más aversión al riesgo global, con posible presión sobre el peso.",
+      "que_vigilar": "Presentación del 10-Q de Nvidia y comentarios de la empresa.",
       "fuentes": [
         {
-          "medio": "CNBC",
-          "titulo": "Nvidia CEO Jensen Huang Senate testimony recap",
-          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+          "medio": "Yahoo Finance",
+          "titulo": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
         },
         {
-          "medio": "The Motley Fool",
-          "titulo": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+          "medio": "IBTimes",
+          "titulo": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+          "url": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540"
         },
         {
-          "medio": "NBC Palm Springs",
-          "titulo": "Wall Street Closes Mixed as Dow Falls 100 Points, Nasdaq Gains",
-          "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/03/wall-street-closes-mixed-as-dow-falls-100-points-nasdaq-gains"
+          "medio": "WTOP (AP)",
+          "titulo": "How major US stock indexes fared Friday 12/4/2026",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
         }
       ]
     },
     {
-      "titulo": "El petróleo cae cerca de 3 % por inventarios en EE. UU. pese a nuevos incidentes en Ormuz",
+      "titulo": "El petróleo cae por mal dato de empleo e inventarios; el Brent pierde cerca de 4 % en la semana",
       "categoria": "Energía",
       "importancia": 4,
-      "resumen": "El WTI cerró el jueves 3 en US$84,36, con una caída de US$2,63, y el Brent cerca de US$92,9 (−2,5 %), según Newsquawk y CMB News. Los aumentos de inventarios de crudo y combustibles en EE. UU. y la expectativa de superávit global pesaron más que las tensiones en Ormuz, donde la Guardia Revolucionaria dijo que otro tanquero explotó tras chocar con una mina. El viernes temprano, el Brent bajaba a cerca de US$92,10, según Reuters vía LB.ua.",
-      "por_que_importa": "La caída del crudo resta soporte al peso y a los ingresos petroleros proyectados.",
+      "resumen": "El WTI cerró el viernes 4 en US$83,15 (−1,43 %) y el Brent en US$91,63 (−1,41 %), según EnergyNow y Rigzone. El Brent perdió cerca de 4 % en la semana, aunque el cambio de contrato afecta la comparación; el WTI terminó casi plano. Macquarie se sumó a las firmas que prevén superávit el próximo año, con oferta que podría superar la demanda en unos 3 millones de barriles diarios. El dato de empleo de EE. UU. y el aumento de inventarios pesaron más que los ataques en el Golfo.",
+      "por_que_importa": "Un crudo cerca de US$90 reduce los ingresos fiscales esperados por Colombia para 2027.",
       "perspectivas": [
         {
-          "medio": "Newsquawk",
-          "enfoque": "Destaca las expectativas de superávit."
+          "medio": "EnergyNow",
+          "enfoque": "Vincula la caída al empleo y los inventarios."
         },
         {
-          "medio": "CMB News",
-          "enfoque": "Explica la reducción del backwardation por inventarios."
+          "medio": "Rigzone",
+          "enfoque": "Destaca el cierre semanal a la baja."
         },
         {
-          "medio": "Invezz",
-          "enfoque": "Subraya que el mercado ignora los riesgos en Ormuz."
+          "medio": "FXStreet",
+          "enfoque": "Subraya que los inventarios superan el riesgo en Ormuz."
         }
       ],
-      "coincidencias": "Los inventarios pesaron más que la geopolítica.",
-      "diferencias": "El cierre exacto del Brent varía levemente entre fuentes.",
-      "analisis": "El mercado se enfoca en la oferta abundante; los incidentes en el Golfo generan solo alzas breves.",
-      "implicaciones": "Menor soporte para el peso y para las cuentas fiscales.",
-      "que_vigilar": "Datos de inventarios y nuevos incidentes en Ormuz.",
+      "coincidencias": "Las señales de superávit dominan el precio.",
+      "diferencias": "Las cifras de cierre varían levemente entre fuentes.",
+      "analisis": "Los incidentes en el Golfo solo producen alzas breves; el mercado mira la oferta de 2027.",
+      "implicaciones": "Presión sobre ingresos de Ecopetrol y la Nación.",
+      "que_vigilar": "Nuevas proyecciones de oferta y demanda.",
       "fuentes": [
         {
-          "medio": "Newsquawk",
-          "titulo": "Oil prices are subdued after slumping yesterday amid ongoing supply glut expectations",
-          "url": "https://www.newsquawk.com/headlines/market-analysis-oil-prices-are-subdued-after-slumping-yesterday-amid-ongoing-supply-glut-expectations-and-despite-simmering-middle-east-tensions"
+          "medio": "EnergyNow",
+          "titulo": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns",
+          "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
         },
         {
-          "medio": "CMB News",
-          "titulo": "Crude Oil Prices 4 Dec 2026: Backwardation Softens After Stock Build",
-          "url": "https://commodity-board.com/oil-curve-softens-as-inventories-build-and-geopolitics-collide"
+          "medio": "Rigzone",
+          "titulo": "Oil Ends Week Lower Amid Market Slump",
+          "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
         },
         {
-          "medio": "Invezz",
-          "titulo": "Oil price today: Brent slips below $94 as traders shrug off Hormuz risks",
-          "url": "https://invezz.com/news/2026/12/03/oil-price-today-brent-falls-below-94-hormuz-tanker-claims/"
-        },
-        {
-          "medio": "LB.ua (Reuters)",
-          "titulo": "Reuters: Oil Prices Extend Losses as Brent Falls to 92 a Barrel",
-          "url": "https://en.lb.ua/news/2026/12/04/52758_reuters_oil_prices_extend_losses.html"
-        }
-      ]
-    },
-    {
-      "titulo": "Rusia golpea el centro de Kiev: daña la embajada de Alemania y la Ópera Nacional; Berlín cita al embajador ruso",
-      "categoria": "Geopolítica",
-      "importancia": 4,
-      "resumen": "Un ataque con drones el miércoles 2 impactó junto a la entrada de la embajada de Alemania en Kiev, frente a la Ópera Nacional de Ucrania, que suspendió sus funciones, según ABC (Australia). Los ataques rusos en Ucrania dejaron entre 21 y 25 muertos, según el recuento de cada medio. Alemania citó al embajador ruso en Berlín. El jueves 3, otro ataque alcanzó un centro comercial en Kiev, según RTÉ. El secretario de Estado de EE. UU., Marco Rubio, advirtió en una reunión de la OTAN sobre los peligros 'inimaginables' de que la guerra se extienda.",
-      "por_que_importa": "La escalada aleja un alto el fuego y mantiene alto el riesgo para la energía y los alimentos en Europa.",
-      "perspectivas": [
-        {
-          "medio": "ABC (Australia)",
-          "enfoque": "Describe el ataque al centro histórico de Kiev."
-        },
-        {
-          "medio": "RTÉ (Irlanda)",
-          "enfoque": "Reporta el ataque al centro comercial."
-        },
-        {
-          "medio": "The Korea Times",
-          "enfoque": "Pone el foco en el balance de víctimas."
-        }
-      ],
-      "coincidencias": "Ataques rusos con daño a sedes diplomáticas y culturales.",
-      "diferencias": "El número de muertos varía entre 21 y 25 según la fuente.",
-      "analisis": "Los ataques a zonas diplomáticas elevan la tensión con Europa y dificultan las negociaciones.",
-      "implicaciones": "Efecto indirecto en precios de energía y fertilizantes.",
-      "que_vigilar": "Respuesta europea y nuevas sanciones.",
-      "fuentes": [
-        {
-          "medio": "ABC (Australia)",
-          "titulo": "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
-          "url": "https://www.abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308"
-        },
-        {
-          "medio": "RTÉ",
-          "titulo": "Kyiv shopping centre hit after days of deadly strikes",
-          "url": "https://www.rte.ie/news/world/2026/1203/1601518-ukraine-russia-strike/"
-        },
-        {
-          "medio": "The Korea Times",
-          "titulo": "German embassy damaged as Russia pounds Ukraine, killing at least 21",
-          "url": "https://www.koreatimes.co.kr/world/20261203/german-embassy-damaged-as-russia-pounds-ukraine-killing-at-least-21"
+          "medio": "FXStreet",
+          "titulo": "WTI Oil sinks as inventory build drowns out Strait of Hormuz risks",
+          "url": "https://fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908"
         }
       ]
     }
   ],
-  "lectura_mercados": "El avance de la Ley de Rescate no bastó para sostener al peso: el dólar repuntó a $3.517 por la caída del petróleo. Wall Street cerró mixta, con la tecnología bajo presión por las audiencias de Nvidia. El riesgo energético en Colombia suma un factor de incertidumbre para la actividad en diciembre.",
+  "lectura_mercados": "Edición de sábado con cierres del viernes 4. La semana terminó con aversión al riesgo: el mal dato de empleo de EE. UU. y los problemas de Nvidia hundieron al Nasdaq, y el petróleo bajó por expectativas de superávit. En Colombia, la aprobación en primer debate de la Ley de Rescate contuvo al dólar cerca de $3.500. La Fed del 9 de diciembre será el siguiente factor clave.",
   "agenda": [
-    "Hoy, 4 de diciembre: continúa la votación de los artículos pendientes de la Ley de Rescate; datos de empleo de EE. UU.",
     "9 de diciembre: decisión de tasas de la Reserva Federal.",
-    "Mediados de diciembre: segundo debate de la Ley de Rescate en plenarias.",
-    "15 de diciembre: plazo para un acuerdo inicial sobre el salario mínimo 2027.",
+    "Mediados de diciembre: plenarias de la Ley de Rescate.",
+    "15 de diciembre: plazo para un acuerdo sobre el salario mínimo 2027.",
     "16 de diciembre: fin del periodo ordinario del Congreso.",
     "18 de diciembre: decisión de tasas del Banco de la República.",
     "22 de diciembre: plazo para que las distribuidoras ajusten la tensión de sus redes."
   ],
-  "balance_cobertura": "Las cifras de avance de la Ley de Rescate cambian según la hora de cada reporte; no se verificó el texto aprobado ni el monto de la sobretasa. No se verificó la TRM del 4 de diciembre. El cierre del Brent varía levemente entre fuentes. Las afirmaciones iraníes sobre minas no tienen verificación independiente. El número de víctimas en Ucrania varía entre medios. La publicación de datos de empleo de EE. UU. el 4 de diciembre es la fecha habitual y no se confirmó. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "balance_cobertura": "Edición de sábado: los mercados son los cierres del viernes 4; no se verificó la TRM del fin de semana. El número de artículos aprobados de la Ley de Rescate difiere entre fuentes. El cierre del dólar varía según la metodología ($3.500 interbancario frente a $3.523 spot). La causa del retraso del informe de Nvidia no está clara. La cifra de ingresos de OpenAI proviene de un reporte del Wall Street Journal citado por otros medios. Los escenarios de salario mínimo de BDO no son oficiales. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
   "mercados": [
     {
       "id": "trm",
@@ -325,11 +310,11 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3468.37,
-      "variacion_pct": -0.64,
+      "valor": 3517.43,
+      "variacion_pct": 1.41,
       "variacion_mes_pct": null,
-      "vigencia": "3 dic (TRM del 4 no verificada)",
-      "fuente": "Superfinanciera (vía Portafolio / Noticias Caracol)"
+      "vigencia": "4 dic (TRM de fin de semana no verificada)",
+      "fuente": "Superfinanciera (vía Noticias Caracol)"
     },
     {
       "id": "usdcop",
@@ -337,11 +322,11 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3517.66,
-      "variacion_pct": 1.42,
+      "valor": 3500.0,
+      "variacion_pct": null,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 3 dic",
-      "fuente": "Noticias RCN"
+      "vigencia": "Cierre 4 dic",
+      "fuente": "Valora Analitik"
     },
     {
       "id": "brent",
@@ -349,11 +334,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 92.94,
-      "variacion_pct": -2.5,
+      "valor": 91.63,
+      "variacion_pct": -1.41,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 3 dic",
-      "fuente": "Newsquawk / CMB News"
+      "vigencia": "Cierre 4 dic",
+      "fuente": "EnergyNow / Rigzone"
     },
     {
       "id": "wti",
@@ -361,11 +346,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 84.36,
-      "variacion_pct": -3.02,
+      "valor": 83.15,
+      "variacion_pct": -1.43,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 3 dic",
-      "fuente": "Newsquawk / CMB News"
+      "vigencia": "Cierre 4 dic",
+      "fuente": "EnergyNow / Rigzone"
     },
     {
       "id": "sp500",
@@ -373,11 +358,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 7405.98,
-      "variacion_pct": 0.06,
+      "valor": 7297.07,
+      "variacion_pct": -1.47,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 3 dic",
-      "fuente": "AP (vía NBC Palm Springs)"
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
     },
     {
       "id": "nasdaq",
@@ -385,11 +370,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 24773.02,
-      "variacion_pct": 0.34,
+      "valor": 24186.78,
+      "variacion_pct": -2.37,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 3 dic",
-      "fuente": "AP (vía NBC Palm Springs)"
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
     },
     {
       "id": "dow",
@@ -397,11 +382,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 51156.87,
-      "variacion_pct": -0.2,
+      "valor": 50760.79,
+      "variacion_pct": -0.77,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 3 dic",
-      "fuente": "AP (vía NBC Palm Springs)"
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
     }
   ],
   "macro": [
@@ -479,11 +464,11 @@
     },
     {
       "nombre": "Desempleo EE. UU.",
-      "valor": "4,1 %",
-      "fecha_dato": "Octubre 2026",
-      "fuente": "BLS (vía CNBC)",
-      "url": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html",
-      "comentario": "165.000 empleos nuevos, muy por encima de lo esperado."
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
     },
     {
       "nombre": "Tasa Banco de México",
@@ -535,36 +520,11 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 23,
+    "total_articulos": 21,
     "medios": [
       {
-        "medio": "El Heraldo",
-        "articulos": 2,
-        "ok": true
-      },
-      {
         "medio": "Infobae",
-        "articulos": 2,
-        "ok": true
-      },
-      {
-        "medio": "Portafolio",
-        "articulos": 2,
-        "ok": true
-      },
-      {
-        "medio": "Noticias Caracol",
-        "articulos": 2,
-        "ok": true
-      },
-      {
-        "medio": "Cwmas",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "El Colombiano",
-        "articulos": 1,
+        "articulos": 3,
         "ok": true
       },
       {
@@ -573,7 +533,7 @@
         "ok": true
       },
       {
-        "medio": "Noticias RCN",
+        "medio": "La Silla Vacía",
         "articulos": 1,
         "ok": true
       },
@@ -583,52 +543,77 @@
         "ok": true
       },
       {
-        "medio": "CNBC",
+        "medio": "El Expreso",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Motley Fool",
+        "medio": "Citytv",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "NBC Palm Springs",
+        "medio": "Red+",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Newsquawk",
+        "medio": "Valora Analitik",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "CMB News",
+        "medio": "Noticias RCN",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Invezz",
+        "medio": "Noticias Caracol",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "LB.ua (Reuters)",
+        "medio": "BLS",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "ABC (Australia)",
+        "medio": "Babypips",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "RTÉ",
+        "medio": "Indeed Hiring Lab",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Korea Times",
+        "medio": "Yahoo Finance",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "IBTimes",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "WTOP (AP)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "EnergyNow",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Rigzone",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "FXStreet",
         "articulos": 1,
         "ok": true
       }

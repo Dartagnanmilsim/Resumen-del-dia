@@ -1,0 +1,623 @@
+{
+  "fecha": "2026-12-05",
+  "generado": "2026-12-05T10:39:02.563444Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "La Ley de Rescate supera el primer debate y se caen los impuestos a remesas y CDT; EE. UU. pierde empleos en noviembre y Nvidia se hunde 8 % por el retraso de un informe a la SEC.",
+  "lo_esencial": [
+    "La Ley de Rescate pasó el primer debate; se cayeron el impuesto a remesas, el gravamen a los CDT y el alza a premios de loterías.",
+    "Arranca la negociación del salario mínimo 2027; el presidente propone un 'salario solidario' para informales.",
+    "El dólar cerró la semana cerca de $3.500; la TRM del viernes fue $3.517,43.",
+    "EE. UU. perdió 6.000 empleos en noviembre; el desempleo bajó a 4,0 % por menor fuerza laboral.",
+    "Nvidia cayó cerca de 8 % por el retraso de su 10-Q y dudas sobre los ingresos de OpenAI; el Nasdaq perdió 2,4 %.",
+    "El Brent cerró la semana en US$91,63, con una caída cercana a 4 %."
+  ],
+  "colombia": [
+    {
+      "titulo": "La Ley de Rescate pasa el primer debate tras casi 19 horas; se caen el impuesto a remesas y el gravamen a los CDT",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "Las comisiones económicas conjuntas aprobaron en la madrugada del viernes 4 la ponencia mayoritaria de la Ley de Rescate, tras unas 19 horas de sesión, según El Tiempo y Citytv. Las cifras de artículos aprobados difieren: unas fuentes hablan de cerca de 132 de 152 y otras de 148 de 152 (128 sin cambios y 20 modificados). Se hundieron el impuesto de 3 % a las remesas, el gravamen al componente inflacionario de los CDT y el aumento tributario a premios de loterías, rifas y apuestas, según los reportes. El ministro de Hacienda agradeció el 'primer paso'. Según La Silla Vacía, la tributaria pasó con una coalición alineada y un recorte pequeño. El proyecto va ahora a las plenarias, donde puede volver a cambiar.",
+      "por_que_importa": "Superar el primer debate reduce el riesgo fiscal que inquietaba a los mercados; las plenarias definirán la versión final para 2027.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Recoge la aprobación y la reacción del ministro."
+        },
+        {
+          "medio": "La Silla Vacía",
+          "enfoque": "Analiza la coalición que respaldó el proyecto."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Explica si las plenarias pueden 'podar o engordar' la ley."
+        },
+        {
+          "medio": "El Expreso",
+          "enfoque": "Subraya que queda abierto un pulso tributario."
+        }
+      ],
+      "coincidencias": "El primer debate se superó y quedan las plenarias.",
+      "diferencias": "El conteo de artículos aprobados difiere entre fuentes.",
+      "analisis": "Para el Gobierno, es la prueba de que tiene mayorías. Para sus críticos, el texto aún depende de impuestos a empresas y de recortes por definir. La caída de los impuestos a remesas y CDT reduce el recaudo.",
+      "implicaciones": "Hogares que reciben remesas y ahorradores en CDT evitan nuevos impuestos; las grandes empresas siguen expuestas a la sobretasa.",
+      "que_vigilar": "Calendario de plenarias y nuevas modificaciones.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Comisiones Económicas aprueban en primer debate Ley de Rescate Fiscal tras discusión: ministro de Hacienda se pronunció",
+          "url": "https://www.eltiempo.com/politica/congreso/reforma-tributaria-sigue-en-discusion-en-el-congreso-durante-la-madrugada-de-este-viernes-asi-avanza-el-debate-de-la-ley-de-rescate-economico-3606866"
+        },
+        {
+          "medio": "La Silla Vacía",
+          "titulo": "Tributaria de Abelardo pasa primer debate con una coalición en Congreso alineada",
+          "url": "https://www.lasillavacia.com/silla-nacional/debate-de-la-tributaria-a-las-carreras-coalicion-alineada-y-pequeno-recorte/"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "¿Plenarias del Congreso podrán seguir podando o engordando ley de rescate?",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/plenarias-del-congreso-podran-seguir-podando-o-engordando-ley-de-rescate-ponente-del-proyecto-cuenta-lo-que-paso-y-lo-que-viene/202609/"
+        },
+        {
+          "medio": "El Expreso",
+          "titulo": "Ley de Rescate Fiscal pasa su primer debate tras casi 20 horas y deja un pulso tributario abierto",
+          "url": "https://elexpreso.co/hoy/ley-de-rescate-fiscal-pasa-su-primer-debate-tras-casi-20-horas-y-deja-un-pulso-tributario-abierto/"
+        },
+        {
+          "medio": "Citytv",
+          "titulo": "Tras casi 19 horas de debate, aprueban en primer debate la ley de rescate fiscal",
+          "url": "https://citytv.eltiempo.com/programas/citynoticias-del-mediodia/tras-casi-19-horas-de-debate-aprueban-en-primer-debate-la-ley-de-rescate-fiscal_97954"
+        }
+      ]
+    },
+    {
+      "titulo": "Salario mínimo 2027: arranca la negociación; el presidente propone un 'salario solidario' para informales",
+      "categoria": "Laboral",
+      "importancia": 4,
+      "resumen": "Gobierno, empresarios y centrales obreras iniciaron la negociación del salario mínimo de 2027, con plazo hasta el 15 de diciembre. El presidente De la Espriella propuso destinar una fracción aún no definida del incremento a un mecanismo de protección social para trabajadores informales, el 'salario solidario', según Infobae. La consultora BDO Colombia planteó dos escenarios preliminares de aumento entre 7,9 % y 9,9 %, que no son proyecciones oficiales. La ministra del Trabajo puso nuevas condiciones y recordó que 'la plata pública es sagrada', según Infobae.",
+      "por_que_importa": "El salario mínimo define costos laborales de 2027 y llega en medio de un desempleo que subió a 8,4 % en octubre.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Explica la propuesta del salario solidario y los escenarios de BDO."
+        },
+        {
+          "medio": "Red+",
+          "enfoque": "Sigue la negociación en vivo y las advertencias de las partes."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Recoge las condiciones de la ministra del Trabajo."
+        }
+      ],
+      "coincidencias": "La negociación está abierta y el plazo es el 15 de diciembre.",
+      "diferencias": "El salario solidario no tiene montos ni mecanismo definidos; las centrales obreras y los empresarios no han revelado cifras comunes.",
+      "analisis": "Con inflación cerca de 6 % y empleo en caída, el Gobierno busca un aumento que no frene la contratación. Los sindicatos buscarán proteger el poder adquisitivo.",
+      "implicaciones": "Las empresas deben presupuestar escenarios de aumento entre 8 % y 10 % mientras se conoce la cifra.",
+      "que_vigilar": "Propuestas formales de cada parte y la cifra final antes del 15 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Así funcionaría el salario solidario propuesto por el presidente Abelardo de la Espriella para los trabajadores informales",
+          "url": "https://www.infobae.com/colombia/2026/12/04/asi-funcionaria-el-salario-solidario-propuesto-por-el-presidente-abelardo-de-la-espriella-para-trabajadores-informales/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Aumento del salario mínimo de 2027 sería menor del 10% para evitar una reducción en la generación de empleo",
+          "url": "https://www.infobae.com/colombia/2026/12/04/aumento-del-salario-minimo-de-2027-seria-menor-del-10-para-evitar-una-reduccion-en-la-generacion-de-empleo-consultora-hizo-cuentas-y-dijo-en-cuanto-quedaria/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Salario mínimo de 2027: la ministra del Trabajo puso nuevas condiciones para el aumento",
+          "url": "https://www.infobae.com/colombia/2026/12/03/salario-minimo-de-2027-la-ministra-del-trabajo-puso-nuevas-condiciones-para-el-aumento-y-recordo-que-la-plata-publica-es-sagrada/"
+        },
+        {
+          "medio": "Red+",
+          "titulo": "Aumento del salario mínimo 2027 EN VIVO hoy",
+          "url": "https://redmas.com.co/aumento-del-salario-minimo-2027-en-vivo-hoy--dura-advertencia-sacude-la-negociacion-y-deja-frios-a-empresarios-y-trabajadores-lb202612040002.html"
+        }
+      ]
+    },
+    {
+      "titulo": "El dólar cierra la semana cerca de $3.500; la TRM sube a $3.517,43",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "La TRM del viernes 4 fue $3.517,43, $49,06 más que la del jueves, según Noticias Caracol. En el mercado, el dólar cerró la semana justo en $3.500 tras tocar $3.560, según Valora Analitik, con un alza de $12 frente al viernes anterior; RCN reporta un cierre spot de $3.523,08. Valora Analitik relaciona el retroceso del viernes con la aprobación en primer debate de la reforma.",
+      "por_que_importa": "La aprobación de la ley ayudó a contener al dólar, pero el mal dato de empleo de EE. UU. y la caída de Wall Street mantienen la volatilidad.",
+      "perspectivas": [
+        {
+          "medio": "Valora Analitik",
+          "enfoque": "Vincula el retroceso a la aprobación de la reforma."
+        },
+        {
+          "medio": "Noticias RCN",
+          "enfoque": "Reporta el repunte en el mercado spot."
+        },
+        {
+          "medio": "Noticias Caracol",
+          "enfoque": "Destaca que la TRM volvió a superar $3.500."
+        }
+      ],
+      "coincidencias": "El dólar terminó la semana cerca de $3.500.",
+      "diferencias": "Los cierres difieren por metodología ($3.500 interbancario frente a $3.523 spot).",
+      "analisis": "El peso está atrapado entre el alivio fiscal local y la aversión al riesgo global.",
+      "implicaciones": "Volatilidad que conviene gestionar con coberturas.",
+      "que_vigilar": "Apertura del lunes y decisión de la Fed del 9 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Valora Analitik",
+          "titulo": "Dólar retrocede y cierra la semana justo en $3.500 tras aprobación en primer debate de la reforma tributaria",
+          "url": "https://www.valoraanalitik.com/dolar-retrocede-y-cierra-la-semana-justo-en-3-500-tras-aprobacion-en-primer-debate-de-la-reforma-tributaria/"
+        },
+        {
+          "medio": "Noticias RCN",
+          "titulo": "Dólar en Colombia repuntó este viernes 4 de diciembre: así cerró la semana",
+          "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-4-de-diciembre-1088769"
+        },
+        {
+          "medio": "Noticias Caracol",
+          "titulo": "Precio del dólar hoy en Colombia: TRM de este 4 de diciembre volvió a superar los $3.500",
+          "url": "https://www.noticiascaracol.com/economia/precio-del-dolar-hoy-en-colombia-trm-de-este-4-de-diciembre-volvio-a-superar-los-3-500-so35"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "EE. UU. pierde 6.000 empleos en noviembre; el desempleo baja a 4,0 % por una fuerza laboral más pequeña",
+      "categoria": "Economía",
+      "importancia": 5,
+      "resumen": "Las nóminas no agrícolas cayeron en 6.000 en noviembre, frente a una ganancia esperada cercana a 90.000, según el Departamento de Trabajo (BLS) y Babypips. Septiembre y octubre se revisaron a la baja en 78.000 empleos en total. La tasa de desempleo bajó a 4,0 % desde 4,1 %, pero analistas lo atribuyen a la reducción de la fuerza laboral. El salario por hora subió 0,2 % en el mes y 3,0 % anual. Salud sumó unos 17.000 empleos; transporte y almacenamiento perdió 13.000.",
+      "por_que_importa": "Un mercado laboral que se enfría reduce la presión para que la Fed suba tasas el 9 de diciembre, lo que puede aliviar al dólar global.",
+      "perspectivas": [
+        {
+          "medio": "BLS",
+          "enfoque": "Dato oficial."
+        },
+        {
+          "medio": "Indeed Hiring Lab",
+          "enfoque": "Lo describe como estable para quienes tienen empleo y difícil para quienes buscan."
+        },
+        {
+          "medio": "Babypips",
+          "enfoque": "Enfoque en la sorpresa frente a las expectativas."
+        }
+      ],
+      "coincidencias": "El dato fue más débil de lo esperado.",
+      "diferencias": "Las fuentes difieren en la expectativa del consenso y en la revisión de octubre.",
+      "analisis": "La Fed enfrenta inflación alta y empleo débil a la vez; algunos analistas prevén más cautela con nuevas alzas.",
+      "implicaciones": "Si la Fed se modera, puede aliviarse la presión sobre el peso colombiano.",
+      "que_vigilar": "Decisión de la Fed del 9 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "BLS",
+          "titulo": "Employment Situation News Release - 2026 M11 Results",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+        },
+        {
+          "medio": "Babypips",
+          "titulo": "U.S. Jobs Report November 2026: Payrolls Fall 6,000, Missing Forecasts",
+          "url": "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed"
+        },
+        {
+          "medio": "Indeed Hiring Lab",
+          "titulo": "November 2026 Jobs Report: Stable for Workers, Stuck for Seekers",
+          "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/"
+        }
+      ]
+    },
+    {
+      "titulo": "Nvidia se hunde cerca de 8 % por el retraso de un informe a la SEC y dudas sobre los ingresos de OpenAI; el Nasdaq cae 2,4 %",
+      "categoria": "Mercados y tecnología",
+      "importancia": 5,
+      "resumen": "Nvidia cayó cerca de 7,8 % el viernes 4 después de que se reportara que retrasaría su informe trimestral 10-Q; la empresa confirmó luego que encontró 'debilidades materiales' en sus controles financieros internos y que lo presentará dentro de la prórroga permitida, según Yahoo Finance e IBTimes. El Wall Street Journal reportó que OpenAI terminó noviembre con unos US$50.000 millones en ingresos anualizados, cerca de 20 % por debajo de lo esperado. El S&P 500 cayó 1,47 % a 7.297,07, el Nasdaq 2,4 % a 24.186,78 y el Dow 0,8 % a 50.760,79, según AP vía WTOP.",
+      "por_que_importa": "Las dudas sobre la contabilidad de Nvidia y la demanda de IA golpean al sector que sostiene a Wall Street.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo Finance",
+          "enfoque": "Pone el foco en los ingresos de OpenAI."
+        },
+        {
+          "medio": "IBTimes",
+          "enfoque": "Destaca el retraso del informe."
+        },
+        {
+          "medio": "WTOP (AP)",
+          "enfoque": "Datos de cierre."
+        }
+      ],
+      "coincidencias": "Venta fuerte en IA y chips.",
+      "diferencias": "La causa del retraso no está clara; algunos reportes hablan de temas de personal y otros no la precisan.",
+      "analisis": "Las 'debilidades materiales' en controles añaden riesgo regulatorio a Nvidia tras las audiencias en el Congreso.",
+      "implicaciones": "Más aversión al riesgo global, con posible presión sobre el peso.",
+      "que_vigilar": "Presentación del 10-Q de Nvidia y comentarios de la empresa.",
+      "fuentes": [
+        {
+          "medio": "Yahoo Finance",
+          "titulo": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
+        },
+        {
+          "medio": "IBTimes",
+          "titulo": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+          "url": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540"
+        },
+        {
+          "medio": "WTOP (AP)",
+          "titulo": "How major US stock indexes fared Friday 12/4/2026",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
+        }
+      ]
+    },
+    {
+      "titulo": "El petróleo cae por mal dato de empleo e inventarios; el Brent pierde cerca de 4 % en la semana",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "El WTI cerró el viernes 4 en US$83,15 (−1,43 %) y el Brent en US$91,63 (−1,41 %), según EnergyNow y Rigzone. El Brent perdió cerca de 4 % en la semana, aunque el cambio de contrato afecta la comparación; el WTI terminó casi plano. Macquarie se sumó a las firmas que prevén superávit el próximo año, con oferta que podría superar la demanda en unos 3 millones de barriles diarios. El dato de empleo de EE. UU. y el aumento de inventarios pesaron más que los ataques en el Golfo.",
+      "por_que_importa": "Un crudo cerca de US$90 reduce los ingresos fiscales esperados por Colombia para 2027.",
+      "perspectivas": [
+        {
+          "medio": "EnergyNow",
+          "enfoque": "Vincula la caída al empleo y los inventarios."
+        },
+        {
+          "medio": "Rigzone",
+          "enfoque": "Destaca el cierre semanal a la baja."
+        },
+        {
+          "medio": "FXStreet",
+          "enfoque": "Subraya que los inventarios superan el riesgo en Ormuz."
+        }
+      ],
+      "coincidencias": "Las señales de superávit dominan el precio.",
+      "diferencias": "Las cifras de cierre varían levemente entre fuentes.",
+      "analisis": "Los incidentes en el Golfo solo producen alzas breves; el mercado mira la oferta de 2027.",
+      "implicaciones": "Presión sobre ingresos de Ecopetrol y la Nación.",
+      "que_vigilar": "Nuevas proyecciones de oferta y demanda.",
+      "fuentes": [
+        {
+          "medio": "EnergyNow",
+          "titulo": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns",
+          "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+        },
+        {
+          "medio": "Rigzone",
+          "titulo": "Oil Ends Week Lower Amid Market Slump",
+          "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
+        },
+        {
+          "medio": "FXStreet",
+          "titulo": "WTI Oil sinks as inventory build drowns out Strait of Hormuz risks",
+          "url": "https://fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Edición de sábado con cierres del viernes 4. La semana terminó con aversión al riesgo: el mal dato de empleo de EE. UU. y los problemas de Nvidia hundieron al Nasdaq, y el petróleo bajó por expectativas de superávit. En Colombia, la aprobación en primer debate de la Ley de Rescate contuvo al dólar cerca de $3.500. La Fed del 9 de diciembre será el siguiente factor clave.",
+  "agenda": [
+    "9 de diciembre: decisión de tasas de la Reserva Federal.",
+    "Mediados de diciembre: plenarias de la Ley de Rescate.",
+    "15 de diciembre: plazo para un acuerdo sobre el salario mínimo 2027.",
+    "16 de diciembre: fin del periodo ordinario del Congreso.",
+    "18 de diciembre: decisión de tasas del Banco de la República.",
+    "22 de diciembre: plazo para que las distribuidoras ajusten la tensión de sus redes."
+  ],
+  "balance_cobertura": "Edición de sábado: los mercados son los cierres del viernes 4; no se verificó la TRM del fin de semana. El número de artículos aprobados de la Ley de Rescate difiere entre fuentes. El cierre del dólar varía según la metodología ($3.500 interbancario frente a $3.523 spot). La causa del retraso del informe de Nvidia no está clara. La cifra de ingresos de OpenAI proviene de un reporte del Wall Street Journal citado por otros medios. Los escenarios de salario mínimo de BDO no son oficiales. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3517.43,
+      "variacion_pct": 1.41,
+      "variacion_mes_pct": null,
+      "vigencia": "4 dic (TRM de fin de semana no verificada)",
+      "fuente": "Superfinanciera (vía Noticias Caracol)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3500.0,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "Valora Analitik"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 91.63,
+      "variacion_pct": -1.41,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "EnergyNow / Rigzone"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 83.15,
+      "variacion_pct": -1.43,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "EnergyNow / Rigzone"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7297.07,
+      "variacion_pct": -1.47,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24186.78,
+      "variacion_pct": -2.37,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50760.79,
+      "variacion_pct": -0.77,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,30 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/amp/economia/sectores/inflacion-en-colombia-no-da-tregua-y-llego-al-6-30-en-octubre-los-detalles-que-revelo-el-dane-3599737",
+      "comentario": "Tercer mes al alza; mensual 0,20 %, año corrido 5,94 %; hogares vulnerables 6,39 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "3,75 %–4,00 %",
+      "fecha_dato": "Decisión del 28 oct 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
+      "comentario": "Próxima decisión el 9 de diciembre. Las minutas de octubre y el gobernador Waller apuntan a una posible alza; las probabilidades de mercado citadas varían según la fuente."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "CUT propone 38,5 %; escenarios técnicos entre 8 % y 10 %."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "+0,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "comentario": "Subyacente +0,3 %; ambos por encima de lo esperado. Sin tasa anual oficial."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "73,73 %",
+      "fecha_dato": "3 dic 2026",
+      "fuente": "MinEnergía (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/colombia-inicia-desde-hoy-modo-ahorro-de-energia-por-tension-bajaran-el-voltaje-para-gestionar-la-demanda-3606622",
+      "comentario": "Desde el 3 de diciembre se reduce el voltaje de las redes para gestionar la demanda; diciembre y enero, meses más críticos."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 21,
+    "medios": [
+      {
+        "medio": "Infobae",
+        "articulos": 3,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La Silla Vacía",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Expreso",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Citytv",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Red+",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Valora Analitik",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Noticias RCN",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Noticias Caracol",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "BLS",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Babypips",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Indeed Hiring Lab",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Finance",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "IBTimes",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "WTOP (AP)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "EnergyNow",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Rigzone",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "FXStreet",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
