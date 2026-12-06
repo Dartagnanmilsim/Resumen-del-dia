@@ -1,308 +1,294 @@
 {
-  "fecha": "2026-12-05",
-  "generado": "2026-12-05T10:39:02.563444Z",
+  "fecha": "2026-12-06",
+  "generado": "2026-12-06T10:39:02.017044Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "La Ley de Rescate supera el primer debate y se caen los impuestos a remesas y CDT; EE. UU. pierde empleos en noviembre y Nvidia se hunde 8 % por el retraso de un informe a la SEC.",
+  "titular_del_dia": "La Ley de Rescate se definiría en plenarias el 14 de diciembre; cae un F-16 de EE. UU. cerca de Ormuz y la Fed llega al 9 de diciembre con un alza casi descontada.",
   "lo_esencial": [
-    "La Ley de Rescate pasó el primer debate; se cayeron el impuesto a remesas, el gravamen a los CDT y el alza a premios de loterías.",
-    "Arranca la negociación del salario mínimo 2027; el presidente propone un 'salario solidario' para informales.",
-    "El dólar cerró la semana cerca de $3.500; la TRM del viernes fue $3.517,43.",
-    "EE. UU. perdió 6.000 empleos en noviembre; el desempleo bajó a 4,0 % por menor fuerza laboral.",
-    "Nvidia cayó cerca de 8 % por el retraso de su 10-Q y dudas sobre los ingresos de OpenAI; el Nasdaq perdió 2,4 %.",
-    "El Brent cerró la semana en US$91,63, con una caída cercana a 4 %."
+    "Ley de Rescate: plenarias desde el lunes 14 de diciembre; el Gobierno busca cerca de $15 billones en recortes.",
+    "El presidente ordenó la salida de un subgerente de ENTerritorio por presunta corrupción; Cepeda advierte a cuatro ministros.",
+    "Más tropas del Ejército patrullarán Barranquilla.",
+    "Cae un F-16 de EE. UU. cerca de Ormuz; el piloto fue rescatado y la causa se investiga.",
+    "La Fed llega al 9 de diciembre con un alza de 25 puntos casi descontada.",
+    "Rusia ataca Kiev por quinto día; daños en una represa del Dnipro."
   ],
   "colombia": [
     {
-      "titulo": "La Ley de Rescate pasa el primer debate tras casi 19 horas; se caen el impuesto a remesas y el gravamen a los CDT",
+      "titulo": "Ley de Rescate: la definición en plenarias sería el lunes 14 de diciembre; el Gobierno busca $15 billones en recortes",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "Las comisiones económicas conjuntas aprobaron en la madrugada del viernes 4 la ponencia mayoritaria de la Ley de Rescate, tras unas 19 horas de sesión, según El Tiempo y Citytv. Las cifras de artículos aprobados difieren: unas fuentes hablan de cerca de 132 de 152 y otras de 148 de 152 (128 sin cambios y 20 modificados). Se hundieron el impuesto de 3 % a las remesas, el gravamen al componente inflacionario de los CDT y el aumento tributario a premios de loterías, rifas y apuestas, según los reportes. El ministro de Hacienda agradeció el 'primer paso'. Según La Silla Vacía, la tributaria pasó con una coalición alineada y un recorte pequeño. El proyecto va ahora a las plenarias, donde puede volver a cambiar.",
-      "por_que_importa": "Superar el primer debate reduce el riesgo fiscal que inquietaba a los mercados; las plenarias definirán la versión final para 2027.",
+      "resumen": "Tras superar el primer debate, la Ley de Rescate iniciaría su discusión definitiva en las plenarias de Senado y Cámara el lunes 14 de diciembre, según Infobae; un congresista citado por La FM estima que saldría entre el 14 y el 15, y que la semana del 14 al 18 quedaría reservada para estos proyectos. Según Prensa Latina, el Gobierno aún busca alternativas para completar cerca de $15 billones en recortes tras la caída de algunos impuestos; entre los cambios figuran reducir hasta en 50 % los contratos de prestación de servicios y en 20 % los gastos de personal. El Colombiano describe cómo el Gobierno llevó ministros al Capitolio y cambió el tono para sacar el primer debate.",
+      "por_que_importa": "La semana del 14 de diciembre define la reforma fiscal más importante del Gobierno y la señal para calificadoras y mercados.",
       "perspectivas": [
         {
-          "medio": "El Tiempo",
-          "enfoque": "Recoge la aprobación y la reacción del ministro."
+          "medio": "Infobae",
+          "enfoque": "Detalla el calendario de plenarias."
         },
         {
-          "medio": "La Silla Vacía",
-          "enfoque": "Analiza la coalición que respaldó el proyecto."
+          "medio": "La FM",
+          "enfoque": "Recoge los tiempos que estiman los congresistas."
         },
         {
-          "medio": "Semana",
-          "enfoque": "Explica si las plenarias pueden 'podar o engordar' la ley."
+          "medio": "El Colombiano",
+          "enfoque": "Explica la estrategia política del Gobierno."
         },
         {
-          "medio": "El Expreso",
-          "enfoque": "Subraya que queda abierto un pulso tributario."
+          "medio": "Prensa Latina (Cuba)",
+          "enfoque": "Mirada externa centrada en los recortes pendientes."
         }
       ],
-      "coincidencias": "El primer debate se superó y quedan las plenarias.",
-      "diferencias": "El conteo de artículos aprobados difiere entre fuentes.",
-      "analisis": "Para el Gobierno, es la prueba de que tiene mayorías. Para sus críticos, el texto aún depende de impuestos a empresas y de recortes por definir. La caída de los impuestos a remesas y CDT reduce el recaudo.",
-      "implicaciones": "Hogares que reciben remesas y ahorradores en CDT evitan nuevos impuestos; las grandes empresas siguen expuestas a la sobretasa.",
-      "que_vigilar": "Calendario de plenarias y nuevas modificaciones.",
+      "coincidencias": "Las plenarias serían la semana del 14 de diciembre.",
+      "diferencias": "Las fuentes difieren sobre si se necesitarán sesiones extraordinarias.",
+      "analisis": "Con la coalición alineada en comisiones, el Gobierno llega con ventaja a plenarias. El faltante de $15 billones sigue siendo el punto débil.",
+      "implicaciones": "Contratistas del Estado deben anticipar recortes en prestación de servicios.",
+      "que_vigilar": "Fecha final de plenarias y cómo se cubre el faltante.",
       "fuentes": [
         {
-          "medio": "El Tiempo",
-          "titulo": "Comisiones Económicas aprueban en primer debate Ley de Rescate Fiscal tras discusión: ministro de Hacienda se pronunció",
-          "url": "https://www.eltiempo.com/politica/congreso/reforma-tributaria-sigue-en-discusion-en-el-congreso-durante-la-madrugada-de-este-viernes-asi-avanza-el-debate-de-la-ley-de-rescate-economico-3606866"
+          "medio": "Infobae",
+          "titulo": "Ley de Rescate Fiscal se definiría el lunes 14 de diciembre en la plenaria del Congreso",
+          "url": "https://www.infobae.com/colombia/2026/12/05/ley-de-rescate-fiscal-se-definiria-el-lunes-14-de-diciembre-en-la-plenaria-del-congreso-no-veo-sesionando-mas-alla-del-18/"
         },
         {
-          "medio": "La Silla Vacía",
-          "titulo": "Tributaria de Abelardo pasa primer debate con una coalición en Congreso alineada",
-          "url": "https://www.lasillavacia.com/silla-nacional/debate-de-la-tributaria-a-las-carreras-coalicion-alineada-y-pequeno-recorte/"
+          "medio": "La FM",
+          "titulo": "Ley de Rescate entraría a último debate el 14 de diciembre: ¿qué tiempos le quedan a la reforma tributaria?",
+          "url": "https://www.lafm.com.co/politica/ley-de-rescate-economico-ultimo-debate-14-diciembre-congreso-tiempos-reforma-tributaria-419290"
         },
         {
-          "medio": "Semana",
-          "titulo": "¿Plenarias del Congreso podrán seguir podando o engordando ley de rescate?",
-          "url": "https://www.semana.com/economia/macroeconomia/articulo/plenarias-del-congreso-podran-seguir-podando-o-engordando-ley-de-rescate-ponente-del-proyecto-cuenta-lo-que-paso-y-lo-que-viene/202609/"
+          "medio": "El Colombiano",
+          "titulo": "Así empujó el Gobierno la Ley de Rescate en su primer debate: ministros en el Capitolio y cambio en el tono",
+          "url": "https://www.elcolombiano.com/colombia/politica/asi-empujo-el-gobierno-abelardo-de-la-espriella-ley-de-rescate-fiscal-BC44460753"
         },
         {
-          "medio": "El Expreso",
-          "titulo": "Ley de Rescate Fiscal pasa su primer debate tras casi 20 horas y deja un pulso tributario abierto",
-          "url": "https://elexpreso.co/hoy/ley-de-rescate-fiscal-pasa-su-primer-debate-tras-casi-20-horas-y-deja-un-pulso-tributario-abierto/"
-        },
-        {
-          "medio": "Citytv",
-          "titulo": "Tras casi 19 horas de debate, aprueban en primer debate la ley de rescate fiscal",
-          "url": "https://citytv.eltiempo.com/programas/citynoticias-del-mediodia/tras-casi-19-horas-de-debate-aprueban-en-primer-debate-la-ley-de-rescate-fiscal_97954"
+          "medio": "Prensa Latina",
+          "titulo": "Reforma fiscal pasa a debates de plenarias del Congreso de Colombia",
+          "url": "https://www.prensa-latina.cu/2026/12/04/reforma-fiscal-pasa-a-debates-de-plenarias-del-congreso-de-colombia/"
         }
       ]
     },
     {
-      "titulo": "Salario mínimo 2027: arranca la negociación; el presidente propone un 'salario solidario' para informales",
-      "categoria": "Laboral",
-      "importancia": 4,
-      "resumen": "Gobierno, empresarios y centrales obreras iniciaron la negociación del salario mínimo de 2027, con plazo hasta el 15 de diciembre. El presidente De la Espriella propuso destinar una fracción aún no definida del incremento a un mecanismo de protección social para trabajadores informales, el 'salario solidario', según Infobae. La consultora BDO Colombia planteó dos escenarios preliminares de aumento entre 7,9 % y 9,9 %, que no son proyecciones oficiales. La ministra del Trabajo puso nuevas condiciones y recordó que 'la plata pública es sagrada', según Infobae.",
-      "por_que_importa": "El salario mínimo define costos laborales de 2027 y llega en medio de un desempleo que subió a 8,4 % en octubre.",
+      "titulo": "El presidente ordena la salida de un subgerente de ENTerritorio por presunta corrupción; Cepeda advierte a ministros",
+      "categoria": "Gobierno",
+      "importancia": 3,
+      "resumen": "El 4 de diciembre, el presidente De la Espriella ordenó declarar insubsistente al subgerente administrativo de ENTerritorio, Leonardo Enrique Andrade Hoyos, tras recibir información sobre una presunta solicitud de dinero a un contratista, según Infobae y El Universal. Advirtió a los funcionarios que hay 'agentes encubiertos en todas las dependencias del Estado' y que 'no habrá contemplaciones'. Por separado, el senador Iván Cepeda advirtió a cuatro ministros que podrían enfrentar consecuencias penales si conocen presuntas actividades ilícitas relacionadas con el jefe de Estado y no las denuncian, según Infobae.",
+      "por_que_importa": "La contratación pública y la estabilidad política inciden en la ejecución de proyectos y en la confianza de inversionistas.",
       "perspectivas": [
         {
           "medio": "Infobae",
-          "enfoque": "Explica la propuesta del salario solidario y los escenarios de BDO."
+          "enfoque": "Recoge la orden presidencial y la advertencia."
         },
         {
-          "medio": "Red+",
-          "enfoque": "Sigue la negociación en vivo y las advertencias de las partes."
+          "medio": "El Universal",
+          "enfoque": "Enfoca la advertencia a funcionarios."
         },
         {
           "medio": "Infobae",
-          "enfoque": "Recoge las condiciones de la ministra del Trabajo."
+          "enfoque": "Reporta la advertencia de Cepeda."
         }
       ],
-      "coincidencias": "La negociación está abierta y el plazo es el 15 de diciembre.",
-      "diferencias": "El salario solidario no tiene montos ni mecanismo definidos; las centrales obreras y los empresarios no han revelado cifras comunes.",
-      "analisis": "Con inflación cerca de 6 % y empleo en caída, el Gobierno busca un aumento que no frene la contratación. Los sindicatos buscarán proteger el poder adquisitivo.",
-      "implicaciones": "Las empresas deben presupuestar escenarios de aumento entre 8 % y 10 % mientras se conoce la cifra.",
-      "que_vigilar": "Propuestas formales de cada parte y la cifra final antes del 15 de diciembre.",
+      "coincidencias": "El tema de la corrupción domina la agenda política de la semana.",
+      "diferencias": "El Gobierno presenta su acción como lucha anticorrupción; la oposición lanza señalamientos que el Gobierno no ha respondido en estas notas.",
+      "analisis": "La confrontación entre Gobierno y oposición se traslada al terreno de la corrupción, lo que puede tensionar la agenda legislativa.",
+      "implicaciones": "Contratistas de ENTerritorio y otras entidades pueden enfrentar revisiones adicionales.",
+      "que_vigilar": "Investigaciones de los organismos de control.",
       "fuentes": [
         {
           "medio": "Infobae",
-          "titulo": "Así funcionaría el salario solidario propuesto por el presidente Abelardo de la Espriella para los trabajadores informales",
-          "url": "https://www.infobae.com/colombia/2026/12/04/asi-funcionaria-el-salario-solidario-propuesto-por-el-presidente-abelardo-de-la-espriella-para-trabajadores-informales/"
+          "titulo": "Abelardo de la Espriella lanzó advertencia a todos sus funcionarios tras ordenar la salida del subgerente de ENTerritorio",
+          "url": "https://www.infobae.com/colombia/2026/12/05/abelardo-de-la-espriella-lanzo-advertencia-a-todos-sus-funcionarios-tras-ordenar-la-salida-del-subgerente-de-enterritorio-no-habra-contemplaciones/"
+        },
+        {
+          "medio": "El Universal",
+          "titulo": "De La Espriella lanza advertencia a funcionarios por posibles actos de corrupción",
+          "url": "https://www.eluniversal.com.co/colombia/2026/12/04/de-la-espriella-lanza-advertencia-a-funcionarios-por-posibles-actos-de-corrupcion/"
         },
         {
           "medio": "Infobae",
-          "titulo": "Aumento del salario mínimo de 2027 sería menor del 10% para evitar una reducción en la generación de empleo",
-          "url": "https://www.infobae.com/colombia/2026/12/04/aumento-del-salario-minimo-de-2027-seria-menor-del-10-para-evitar-una-reduccion-en-la-generacion-de-empleo-consultora-hizo-cuentas-y-dijo-en-cuanto-quedaria/"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Salario mínimo de 2027: la ministra del Trabajo puso nuevas condiciones para el aumento",
-          "url": "https://www.infobae.com/colombia/2026/12/03/salario-minimo-de-2027-la-ministra-del-trabajo-puso-nuevas-condiciones-para-el-aumento-y-recordo-que-la-plata-publica-es-sagrada/"
-        },
-        {
-          "medio": "Red+",
-          "titulo": "Aumento del salario mínimo 2027 EN VIVO hoy",
-          "url": "https://redmas.com.co/aumento-del-salario-minimo-2027-en-vivo-hoy--dura-advertencia-sacude-la-negociacion-y-deja-frios-a-empresarios-y-trabajadores-lb202612040002.html"
+          "titulo": "Iván Cepeda puso en alerta a los ministros de Abelardo de la Espriella",
+          "url": "https://www.infobae.com/colombia/2026/12/05/ivan-cepeda-puso-en-alerta-a-los-ministros-de-abelardo-de-la-espriella-advirtio-que-podrian-enfrentar-delitos-por-omitir-presuntos-nexos-criminales/"
         }
       ]
     },
     {
-      "titulo": "El dólar cierra la semana cerca de $3.500; la TRM sube a $3.517,43",
-      "categoria": "Mercados",
-      "importancia": 4,
-      "resumen": "La TRM del viernes 4 fue $3.517,43, $49,06 más que la del jueves, según Noticias Caracol. En el mercado, el dólar cerró la semana justo en $3.500 tras tocar $3.560, según Valora Analitik, con un alza de $12 frente al viernes anterior; RCN reporta un cierre spot de $3.523,08. Valora Analitik relaciona el retroceso del viernes con la aprobación en primer debate de la reforma.",
-      "por_que_importa": "La aprobación de la ley ayudó a contener al dólar, pero el mal dato de empleo de EE. UU. y la caída de Wall Street mantienen la volatilidad.",
+      "titulo": "Más tropas del Ejército patrullarán Barranquilla",
+      "categoria": "Seguridad",
+      "importancia": 3,
+      "resumen": "El presidente confirmó un mayor despliegue de tropas del Ejército en Barranquilla para patrullajes permanentes, puestos de control y operaciones de prevención, según Infobae; el alcalde Alejandro Char agradeció la medida. Según EFE, citada por Infobae, el Ejército informó del despliegue de 400 uniformados. EFE también resume que el Gobierno afronta dos decisiones económicas clave antes de fin de año: la Ley de Rescate y el salario mínimo.",
+      "por_que_importa": "Barranquilla es un centro portuario y comercial clave del Caribe; la seguridad urbana afecta el comercio en temporada alta.",
       "perspectivas": [
         {
-          "medio": "Valora Analitik",
-          "enfoque": "Vincula el retroceso a la aprobación de la reforma."
+          "medio": "Infobae",
+          "enfoque": "Recoge el anuncio y la reacción del alcalde."
         },
         {
-          "medio": "Noticias RCN",
-          "enfoque": "Reporta el repunte en el mercado spot."
-        },
-        {
-          "medio": "Noticias Caracol",
-          "enfoque": "Destaca que la TRM volvió a superar $3.500."
+          "medio": "EFE (vía Infobae)",
+          "enfoque": "Sitúa la medida en la agenda de fin de año del Gobierno."
         }
       ],
-      "coincidencias": "El dólar terminó la semana cerca de $3.500.",
-      "diferencias": "Los cierres difieren por metodología ($3.500 interbancario frente a $3.523 spot).",
-      "analisis": "El peso está atrapado entre el alivio fiscal local y la aversión al riesgo global.",
-      "implicaciones": "Volatilidad que conviene gestionar con coberturas.",
-      "que_vigilar": "Apertura del lunes y decisión de la Fed del 9 de diciembre.",
+      "coincidencias": "Refuerzo militar en Barranquilla.",
+      "diferencias": "No hay detalles públicos sobre la duración del despliegue.",
+      "analisis": "El uso del Ejército en ciudades responde a la presión por la seguridad urbana; sus críticos suelen cuestionar la militarización de la seguridad ciudadana.",
+      "implicaciones": "Comercio y logística en Barranquilla podrían beneficiarse de mayor presencia de seguridad en diciembre.",
+      "que_vigilar": "Resultados del despliegue en indicadores de seguridad.",
       "fuentes": [
         {
-          "medio": "Valora Analitik",
-          "titulo": "Dólar retrocede y cierra la semana justo en $3.500 tras aprobación en primer debate de la reforma tributaria",
-          "url": "https://www.valoraanalitik.com/dolar-retrocede-y-cierra-la-semana-justo-en-3-500-tras-aprobacion-en-primer-debate-de-la-reforma-tributaria/"
+          "medio": "Infobae",
+          "titulo": "De la Espriella confirmó mayor despliegue de tropas del Ejército en Barranquilla; harán patrullajes permanentes",
+          "url": "https://www.infobae.com/colombia/2026/12/05/de-la-espriella-confirmo-mayor-despliegue-de-tropas-del-ejercito-en-barranquilla-haran-patrullajes-permanentes-alcalde-char-agradecio-al-presidente/"
         },
         {
-          "medio": "Noticias RCN",
-          "titulo": "Dólar en Colombia repuntó este viernes 4 de diciembre: así cerró la semana",
-          "url": "https://www.noticiasrcn.com/economia/precio-dolar-en-colombia-hoy-4-de-diciembre-1088769"
-        },
-        {
-          "medio": "Noticias Caracol",
-          "titulo": "Precio del dólar hoy en Colombia: TRM de este 4 de diciembre volvió a superar los $3.500",
-          "url": "https://www.noticiascaracol.com/economia/precio-del-dolar-hoy-en-colombia-trm-de-este-4-de-diciembre-volvio-a-superar-los-3-500-so35"
+          "medio": "Infobae (EFE)",
+          "titulo": "De la Espriella se la juega con dos decisiones económicas clave antes de fin de año",
+          "url": "https://www.infobae.com/america/agencias/2026/12/05/de-la-espriella-se-la-juega-con-dos-decisiones-economicas-clave-antes-de-fin-de-ano/"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "EE. UU. pierde 6.000 empleos en noviembre; el desempleo baja a 4,0 % por una fuerza laboral más pequeña",
+      "titulo": "Cae un F-16 de EE. UU. cerca de Ormuz; el piloto es rescatado por un dron marino e Irán reclama más explosiones de tanqueros",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Un F-16 estadounidense cayó el viernes 4 cerca del estrecho de Ormuz; el piloto se eyectó y fue rescatado por un bote no tripulado, según Axios y ABC7. El Comando Central confirmó el rescate cerca de la costa de Omán. Irán dijo primero que su sistema antiaéreo atacó el avión y luego que fue derribado por 'fuego amigo'; funcionarios de EE. UU. investigan si fue derribado o tuvo fallas mecánicas, según ABC (Australia). Medios estatales iraníes afirmaron que cinco tanqueros explotaron al usar 'rutas no autorizadas', según The Times of Israel. Trump dijo que se necesita un acuerdo duradero o EE. UU. volverá a atacar.",
+      "por_que_importa": "Si se confirma un derribo iraní, podría haber represalias y una escalada que dispare el petróleo.",
+      "perspectivas": [
+        {
+          "medio": "Axios",
+          "enfoque": "Advierte del riesgo de escalada si Irán lo derribó."
+        },
+        {
+          "medio": "ABC (Australia)",
+          "enfoque": "Destaca la investigación sobre la causa."
+        },
+        {
+          "medio": "Fox News",
+          "enfoque": "Pone el foco en el rescate con dron."
+        },
+        {
+          "medio": "The Times of Israel",
+          "enfoque": "Recoge las afirmaciones iraníes sobre tanqueros."
+        }
+      ],
+      "coincidencias": "El piloto fue rescatado; la causa sigue en investigación.",
+      "diferencias": "Irán dio versiones contradictorias; EE. UU. no ha concluido.",
+      "analisis": "El incidente eleva el riesgo de una respuesta militar en un momento en que Trump descartó negociar.",
+      "implicaciones": "Volatilidad en el precio del crudo el lunes.",
+      "que_vigilar": "Conclusión de la investigación y posible respuesta de EE. UU.",
+      "fuentes": [
+        {
+          "medio": "Axios",
+          "titulo": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
+        },
+        {
+          "medio": "ABC (Australia)",
+          "titulo": "US officials investigating cause of F-16 crash over Strait of Hormuz",
+          "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512"
+        },
+        {
+          "medio": "Fox News",
+          "titulo": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
+          "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
+        },
+        {
+          "medio": "The Times of Israel",
+          "titulo": "Dec. 5: Iran claims 5 oil tankers have exploded trying to transit Strait of Hormuz",
+          "url": "https://www.timesofisrael.com/liveblog-december-05-2026/"
+        }
+      ]
+    },
+    {
+      "titulo": "La Fed llega al 9 de diciembre con un alza de tasas casi descontada pese al mal dato de empleo",
       "categoria": "Economía",
-      "importancia": 5,
-      "resumen": "Las nóminas no agrícolas cayeron en 6.000 en noviembre, frente a una ganancia esperada cercana a 90.000, según el Departamento de Trabajo (BLS) y Babypips. Septiembre y octubre se revisaron a la baja en 78.000 empleos en total. La tasa de desempleo bajó a 4,0 % desde 4,1 %, pero analistas lo atribuyen a la reducción de la fuerza laboral. El salario por hora subió 0,2 % en el mes y 3,0 % anual. Salud sumó unos 17.000 empleos; transporte y almacenamiento perdió 13.000.",
-      "por_que_importa": "Un mercado laboral que se enfría reduce la presión para que la Fed suba tasas el 9 de diciembre, lo que puede aliviar al dólar global.",
-      "perspectivas": [
-        {
-          "medio": "BLS",
-          "enfoque": "Dato oficial."
-        },
-        {
-          "medio": "Indeed Hiring Lab",
-          "enfoque": "Lo describe como estable para quienes tienen empleo y difícil para quienes buscan."
-        },
-        {
-          "medio": "Babypips",
-          "enfoque": "Enfoque en la sorpresa frente a las expectativas."
-        }
-      ],
-      "coincidencias": "El dato fue más débil de lo esperado.",
-      "diferencias": "Las fuentes difieren en la expectativa del consenso y en la revisión de octubre.",
-      "analisis": "La Fed enfrenta inflación alta y empleo débil a la vez; algunos analistas prevén más cautela con nuevas alzas.",
-      "implicaciones": "Si la Fed se modera, puede aliviarse la presión sobre el peso colombiano.",
-      "que_vigilar": "Decisión de la Fed del 9 de diciembre.",
-      "fuentes": [
-        {
-          "medio": "BLS",
-          "titulo": "Employment Situation News Release - 2026 M11 Results",
-          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
-        },
-        {
-          "medio": "Babypips",
-          "titulo": "U.S. Jobs Report November 2026: Payrolls Fall 6,000, Missing Forecasts",
-          "url": "https://www.babypips.com/news/headline-us-jobs-report-november-2026-payrolls-fall-6000-fed"
-        },
-        {
-          "medio": "Indeed Hiring Lab",
-          "titulo": "November 2026 Jobs Report: Stable for Workers, Stuck for Seekers",
-          "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/"
-        }
-      ]
-    },
-    {
-      "titulo": "Nvidia se hunde cerca de 8 % por el retraso de un informe a la SEC y dudas sobre los ingresos de OpenAI; el Nasdaq cae 2,4 %",
-      "categoria": "Mercados y tecnología",
-      "importancia": 5,
-      "resumen": "Nvidia cayó cerca de 7,8 % el viernes 4 después de que se reportara que retrasaría su informe trimestral 10-Q; la empresa confirmó luego que encontró 'debilidades materiales' en sus controles financieros internos y que lo presentará dentro de la prórroga permitida, según Yahoo Finance e IBTimes. El Wall Street Journal reportó que OpenAI terminó noviembre con unos US$50.000 millones en ingresos anualizados, cerca de 20 % por debajo de lo esperado. El S&P 500 cayó 1,47 % a 7.297,07, el Nasdaq 2,4 % a 24.186,78 y el Dow 0,8 % a 50.760,79, según AP vía WTOP.",
-      "por_que_importa": "Las dudas sobre la contabilidad de Nvidia y la demanda de IA golpean al sector que sostiene a Wall Street.",
-      "perspectivas": [
-        {
-          "medio": "Yahoo Finance",
-          "enfoque": "Pone el foco en los ingresos de OpenAI."
-        },
-        {
-          "medio": "IBTimes",
-          "enfoque": "Destaca el retraso del informe."
-        },
-        {
-          "medio": "WTOP (AP)",
-          "enfoque": "Datos de cierre."
-        }
-      ],
-      "coincidencias": "Venta fuerte en IA y chips.",
-      "diferencias": "La causa del retraso no está clara; algunos reportes hablan de temas de personal y otros no la precisan.",
-      "analisis": "Las 'debilidades materiales' en controles añaden riesgo regulatorio a Nvidia tras las audiencias en el Congreso.",
-      "implicaciones": "Más aversión al riesgo global, con posible presión sobre el peso.",
-      "que_vigilar": "Presentación del 10-Q de Nvidia y comentarios de la empresa.",
-      "fuentes": [
-        {
-          "medio": "Yahoo Finance",
-          "titulo": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
-        },
-        {
-          "medio": "IBTimes",
-          "titulo": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
-          "url": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540"
-        },
-        {
-          "medio": "WTOP (AP)",
-          "titulo": "How major US stock indexes fared Friday 12/4/2026",
-          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-friday-12-4-2026"
-        }
-      ]
-    },
-    {
-      "titulo": "El petróleo cae por mal dato de empleo e inventarios; el Brent pierde cerca de 4 % en la semana",
-      "categoria": "Energía",
       "importancia": 4,
-      "resumen": "El WTI cerró el viernes 4 en US$83,15 (−1,43 %) y el Brent en US$91,63 (−1,41 %), según EnergyNow y Rigzone. El Brent perdió cerca de 4 % en la semana, aunque el cambio de contrato afecta la comparación; el WTI terminó casi plano. Macquarie se sumó a las firmas que prevén superávit el próximo año, con oferta que podría superar la demanda en unos 3 millones de barriles diarios. El dato de empleo de EE. UU. y el aumento de inventarios pesaron más que los ataques en el Golfo.",
-      "por_que_importa": "Un crudo cerca de US$90 reduce los ingresos fiscales esperados por Colombia para 2027.",
+      "resumen": "Tras la caída de 6.000 empleos en noviembre, los mercados de futuros y de predicción siguen asignando probabilidades superiores a 95 % a un alza de 25 puntos básicos el 9 de diciembre, según TheStreet y un rastreador de mercados de predicción. Analistas citados por TheStreet consideran que el dato no frena el alza, aunque reduce la probabilidad de un movimiento de 50 puntos, con una inflación PCE cerca de 3,8 %. La tasa pasaría de 3,75 %–4,00 % a 4,00 %–4,25 %.",
+      "por_que_importa": "Tasas más altas en EE. UU. fortalecen el dólar global y encarecen el financiamiento externo de Colombia.",
       "perspectivas": [
         {
-          "medio": "EnergyNow",
-          "enfoque": "Vincula la caída al empleo y los inventarios."
+          "medio": "TheStreet",
+          "enfoque": "Analiza cómo el dato de empleo cambia las perspectivas de 2027."
         },
         {
-          "medio": "Rigzone",
-          "enfoque": "Destaca el cierre semanal a la baja."
-        },
-        {
-          "medio": "FXStreet",
-          "enfoque": "Subraya que los inventarios superan el riesgo en Ormuz."
+          "medio": "Kalkine",
+          "enfoque": "Vista previa de la reunión con datos de empleo débiles."
         }
       ],
-      "coincidencias": "Las señales de superávit dominan el precio.",
-      "diferencias": "Las cifras de cierre varían levemente entre fuentes.",
-      "analisis": "Los incidentes en el Golfo solo producen alzas breves; el mercado mira la oferta de 2027.",
-      "implicaciones": "Presión sobre ingresos de Ecopetrol y la Nación.",
-      "que_vigilar": "Nuevas proyecciones de oferta y demanda.",
+      "coincidencias": "Un alza de 25 puntos es el escenario dominante.",
+      "diferencias": "Las probabilidades varían levemente según el mercado.",
+      "analisis": "La Fed prioriza la inflación sobre un mercado laboral que se enfría. El tono de su comunicado será clave para 2027.",
+      "implicaciones": "Presión adicional sobre el peso y sobre la decisión del BanRep del 18 de diciembre.",
+      "que_vigilar": "Decisión y proyecciones de la Fed del 9 de diciembre e inflación de EE. UU. del 10.",
       "fuentes": [
         {
-          "medio": "EnergyNow",
-          "titulo": "Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns",
-          "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+          "medio": "TheStreet",
+          "titulo": "Fed rate hikes: November jobs report reshapes 2027 outlook",
+          "url": "https://www.thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs"
         },
         {
-          "medio": "Rigzone",
-          "titulo": "Oil Ends Week Lower Amid Market Slump",
-          "url": "https://www.rigzone.com/news/wire/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article/"
+          "medio": "Kalkine",
+          "titulo": "Fed December Preview: FOMC Weighs Rate Hike After Soft Jobs Data",
+          "url": "https://kalkine.com/news/general-news/fed-december-preview-warsh-led-fomc-weighs-rate-hike-after-soft-jobs-data"
         },
         {
-          "medio": "FXStreet",
-          "titulo": "WTI Oil sinks as inventory build drowns out Strait of Hormuz risks",
-          "url": "https://fxstreet.com/news/wti-oil-sinks-as-inventory-build-drowns-out-strait-of-hormuz-risks-202612041908"
+          "medio": "Prediction Markets Picks",
+          "titulo": "Fed Rate Odds December 2026",
+          "url": "https://predictionmarketspicks.com/articles/fed-rate-december-2026-odds-half-point-hike-dot-plot-kalshi-polymarket-futures"
+        }
+      ]
+    },
+    {
+      "titulo": "Rusia ataca Kiev con misiles balísticos por quinto día: dos muertos y daños en una represa del Dnipro",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "Un ataque ruso con misiles balísticos entre la noche del viernes y la mañana del sábado mató a dos personas y dejó al menos 17 heridos en Kiev, según AP (vía ClickOnDetroit). Los misiles también alcanzaron Kániv, en la región de Cherkasy, donde una represa clave sobre el río Dnipro resultó dañada y fue cerrada al tráfico. Rusia dijo haber atacado infraestructura militar-industrial y de transporte. El Kyiv Independent reportó siete muertos y 57 heridos en todo el país en el mismo día.",
+      "por_que_importa": "Los ataques a infraestructura crítica alejan un alto el fuego y sostienen el riesgo energético en Europa.",
+      "perspectivas": [
+        {
+          "medio": "AP (vía ClickOnDetroit)",
+          "enfoque": "Reporte de los hechos y la versión rusa."
+        },
+        {
+          "medio": "Kyiv Independent",
+          "enfoque": "Balance nacional de víctimas."
+        },
+        {
+          "medio": "h.ua",
+          "enfoque": "Mirada ucraniana sobre el ataque a Kiev."
+        }
+      ],
+      "coincidencias": "Ataques continuos con víctimas civiles.",
+      "diferencias": "Las cifras de víctimas difieren entre fuentes y alcances.",
+      "analisis": "Los ataques a represas e infraestructura elevan el costo humanitario y económico de la guerra.",
+      "implicaciones": "Efecto indirecto en precios de energía y granos.",
+      "que_vigilar": "Nuevos ataques y avances en conversaciones.",
+      "fuentes": [
+        {
+          "medio": "AP (vía ClickOnDetroit)",
+          "titulo": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
+          "url": "https://www.clickondetroit.com/news/world/2026/12/05/russia-pummels-kyiv-with-ballistic-missiles-killing-2-and-wounding-17/"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titulo": "Russian attacks kill 8, injure 59 across Ukraine over the past day as ballistic missiles target several oblasts",
+          "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
+        },
+        {
+          "medio": "h.ua",
+          "titulo": "Russian strikes on Kyiv kill at least two and injure 17",
+          "url": "https://en.h.ua/index.php/2026/12/05/russia-attacks-kyiv-ballistic-missiles-drones-december-5"
         }
       ]
     }
   ],
-  "lectura_mercados": "Edición de sábado con cierres del viernes 4. La semana terminó con aversión al riesgo: el mal dato de empleo de EE. UU. y los problemas de Nvidia hundieron al Nasdaq, y el petróleo bajó por expectativas de superávit. En Colombia, la aprobación en primer debate de la Ley de Rescate contuvo al dólar cerca de $3.500. La Fed del 9 de diciembre será el siguiente factor clave.",
+  "lectura_mercados": "Fin de semana sin operaciones: los indicadores son los cierres del viernes 4. La semana próxima está dominada por la Fed (9 de diciembre), el dato de inflación de EE. UU. (10) y la tensión en Ormuz tras la caída del F-16. En Colombia, el dólar cerró cerca de $3.500 y su rumbo dependerá de la Fed y de las plenarias de la Ley de Rescate.",
   "agenda": [
     "9 de diciembre: decisión de tasas de la Reserva Federal.",
-    "Mediados de diciembre: plenarias de la Ley de Rescate.",
+    "10 de diciembre: inflación de noviembre en EE. UU.",
+    "14 de diciembre: inicio previsto de las plenarias de la Ley de Rescate.",
     "15 de diciembre: plazo para un acuerdo sobre el salario mínimo 2027.",
     "16 de diciembre: fin del periodo ordinario del Congreso.",
-    "18 de diciembre: decisión de tasas del Banco de la República.",
-    "22 de diciembre: plazo para que las distribuidoras ajusten la tensión de sus redes."
+    "18 de diciembre: decisión de tasas del Banco de la República."
   ],
-  "balance_cobertura": "Edición de sábado: los mercados son los cierres del viernes 4; no se verificó la TRM del fin de semana. El número de artículos aprobados de la Ley de Rescate difiere entre fuentes. El cierre del dólar varía según la metodología ($3.500 interbancario frente a $3.523 spot). La causa del retraso del informe de Nvidia no está clara. La cifra de ingresos de OpenAI proviene de un reporte del Wall Street Journal citado por otros medios. Los escenarios de salario mínimo de BDO no son oficiales. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "balance_cobertura": "Edición de domingo: los mercados son los cierres del viernes 4 y no se verificó la TRM del fin de semana. La causa de la caída del F-16 no se ha confirmado y las afirmaciones iraníes sobre tanqueros no tienen verificación independiente. Las probabilidades de alza de la Fed provienen de mercados de predicción y futuros citados por la prensa. Los señalamientos de Cepeda no fueron respondidos en las notas consultadas. No se verificó un reporte de un agregador sobre un terremoto sin fecha clara. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
   "mercados": [
     {
       "id": "trm",
@@ -520,100 +506,85 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 21,
+    "total_articulos": 19,
     "medios": [
       {
         "medio": "Infobae",
-        "articulos": 3,
+        "articulos": 4,
         "ok": true
       },
       {
-        "medio": "El Tiempo",
+        "medio": "La FM",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "La Silla Vacía",
+        "medio": "El Colombiano",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Semana",
+        "medio": "Prensa Latina",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "El Expreso",
+        "medio": "El Universal",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Citytv",
+        "medio": "Infobae (EFE)",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Red+",
+        "medio": "Axios",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Valora Analitik",
+        "medio": "ABC (Australia)",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Noticias RCN",
+        "medio": "Fox News",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Noticias Caracol",
+        "medio": "The Times of Israel",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "BLS",
+        "medio": "TheStreet",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Babypips",
+        "medio": "Kalkine",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Indeed Hiring Lab",
+        "medio": "Prediction Markets Picks",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Yahoo Finance",
+        "medio": "AP (vía ClickOnDetroit)",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "IBTimes",
+        "medio": "Kyiv Independent",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "WTOP (AP)",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "EnergyNow",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Rigzone",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "FXStreet",
+        "medio": "h.ua",
         "articulos": 1,
         "ok": true
       }
