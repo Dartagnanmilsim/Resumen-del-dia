@@ -1,0 +1,610 @@
+{
+  "fecha": "2026-12-07",
+  "generado": "2026-12-07T10:39:04.190663Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Arranca la semana decisiva del salario mínimo, con el BanRep en contra de un alza como la de 2026; la Ley de Rescate deja renta de 40 % para grandes empresas y alza del diésel, y el ELN mata a dos soldados en Casanare.",
+  "lo_esencial": [
+    "Salario mínimo: la mesa retoma el 9 de diciembre; el BanRep no respalda un aumento como el de 2026.",
+    "Ley de Rescate: renta de 35 % más 5 puntos para grandes empresas, alza gradual del diésel desde marzo de 2027 y más aportes a salud para salarios altos.",
+    "El ELN asesinó a dos soldados en Hato Corozal (Casanare).",
+    "El F-16 caído en Ormuz fue 'atacado por error' por otro avión de EE. UU., según el Comando Central.",
+    "La UE rechaza negociar en Moscú y exige alto el fuego primero.",
+    "Futuros de EE. UU. bajan antes de la Fed del miércoles."
+  ],
+  "colombia": [
+    {
+      "titulo": "Salario mínimo 2027: la mesa retoma el 9 de diciembre; el BanRep no respalda un aumento como el de 2026",
+      "categoria": "Laboral",
+      "importancia": 5,
+      "resumen": "La mesa de concertación retoma sesiones el 9 de diciembre, presentará propuestas formales el 10 y buscará un primer acuerdo el 15; el decreto debe expedirse a más tardar el 30, según Red+. El salario mínimo de 2026 es $1.750.905 sin auxilio de transporte, tras un alza de 23 %. Según Infobae, el Banco de la República no respalda una subida como la de 2026 y advirtió sobre sus efectos en los precios. Un centro de análisis propuso un aumento de 7 %, según Red+.",
+      "por_que_importa": "El aumento define costos laborales de 2027 en un contexto de desempleo al alza (8,4 %) e inflación cercana a 6 %.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Destaca la postura del BanRep."
+        },
+        {
+          "medio": "Red+",
+          "enfoque": "Detalla el calendario y las propuestas."
+        },
+        {
+          "medio": "EFE (vía Mi Oriente)",
+          "enfoque": "Lo sitúa como una de las dos decisiones económicas clave del año."
+        }
+      ],
+      "coincidencias": "La negociación entra en fase decisiva con plazo el 15 de diciembre.",
+      "diferencias": "Algunas notas citan un salario actual distinto ($1.705.950), que no coincide con la mayoría.",
+      "analisis": "Tras un alza de 23 % en 2026, el BanRep y analistas advierten sobre inflación; las centrales obreras buscarán proteger el poder adquisitivo.",
+      "implicaciones": "Las empresas deben presupuestar escenarios de entre 7 % y 10 % mientras se conoce la cifra.",
+      "que_vigilar": "Propuestas formales del 10 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Salario mínimo de 2027: Banco de la República no respalda una subida como la de 2026",
+          "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-banco-de-la-republica-no-respalda-una-subida-como-la-de-2026-y-destapo-problemas-para-los-precios-de-los-productos-y-servicios/"
+        },
+        {
+          "medio": "Red+",
+          "titulo": "Salario mínimo 2027 entra en fase decisiva",
+          "url": "https://redmas.com.co/economia/salario-minimo-2027-entra-en-fase-decisiva-destaparan-cifra-que-cambiara-las-cuentas-de-millones-de-trabajadores-20261205-0006.html"
+        },
+        {
+          "medio": "Mi Oriente (EFE)",
+          "titulo": "De la Espriella se la juega con dos decisiones económicas clave antes de fin de año",
+          "url": "https://mioriente.com/nacionales/de-la-espriella-tributaria-salario-minimo/"
+        }
+      ]
+    },
+    {
+      "titulo": "Ley de Rescate: renta de 35 % más sobretasa de 5 puntos para grandes empresas, alza gradual del diésel y más aportes a salud para salarios altos",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "Según el resumen de Colombia Hoy, el texto aprobado en primer debate fija la renta empresarial en 35 % más una sobretasa de cinco puntos y prevé un aumento gradual del precio del diésel desde marzo de 2027. Al Poniente coincide en una sobretasa que lleva la renta de las grandes empresas a 40 % y en el desmonte del subsidio al diésel. Según El Tiempo, la ponencia propone subir los aportes a salud de trabajadores que ganan más de dos salarios mínimos, mientras quien gana un mínimo seguiría aportando $70.036 al mes. Las plenarias empezarían el 14 de diciembre.",
+      "por_que_importa": "Una tasa efectiva de 40 % para grandes empresas y el alza del diésel cambian costos de producción y transporte en 2027.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Explica el cambio en aportes a salud."
+        },
+        {
+          "medio": "Al Poniente",
+          "enfoque": "Resume la semana económica y el contenido de la ley."
+        },
+        {
+          "medio": "Colombia Hoy",
+          "enfoque": "Resume los cambios del texto aprobado."
+        }
+      ],
+      "coincidencias": "Más carga sobre grandes empresas y desmonte del subsidio al diésel.",
+      "diferencias": "Los detalles finales pueden cambiar en plenarias; la cifra de recaudo sigue en discusión.",
+      "analisis": "Para el Gobierno, el ajuste protege a los hogares de menores ingresos; para el sector empresarial, una tasa de 40 % resta competitividad.",
+      "implicaciones": "Transportadores y sectores intensivos en diésel deben prever mayores costos desde marzo de 2027.",
+      "que_vigilar": "Plenarias desde el 14 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Así quedarían los aportes a salud de los empleados con la nueva ponencia de la ley de rescate fiscal",
+          "url": "https://www.eltiempo.com/salud/asi-quedarian-los-aportes-a-salud-de-los-empleados-con-la-nueva-ponencia-de-la-ley-de-rescate-fiscal-3606417"
+        },
+        {
+          "medio": "Al Poniente",
+          "titulo": "Resumen Económico de la Semana del 30 de Noviembre al 04 de Diciembre de 2026",
+          "url": "https://alponiente.com/resumen-economico-de-la-semana-del-30-de-noviembre-al-04-de-diciembre-de-2026/"
+        },
+        {
+          "medio": "Colombia Hoy",
+          "titulo": "Colombia Hoy — domingo, 6 de diciembre de 2026",
+          "url": "https://colombiahoy.substack.com/p/colombia-hoy-domingo-6-de-diciembre"
+        }
+      ]
+    },
+    {
+      "titulo": "ELN asesina a dos soldados en una emboscada con explosivos en Casanare",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "Dos soldados del Grupo de Caballería Liviano n.º 7 murieron la noche del 5 de diciembre en Hato Corozal (Casanare) por la activación de un área con explosivos, según el Ejército, citado por Semana. La Décima Sexta Brigada atribuyó el ataque, de manera preliminar, al Frente de Guerra Oriental del ELN, según Diario La Libertad. El gobernador de Casanare, César Ortiz, rechazó el atentado. Según la Presidencia, el presidente condenó el ataque y prometió una respuesta contundente contra el ELN.",
+      "por_que_importa": "Casanare es zona petrolera clave; los ataques del ELN elevan el riesgo para operaciones de hidrocarburos.",
+      "perspectivas": [
+        {
+          "medio": "Semana",
+          "enfoque": "Recoge el comunicado del Ejército."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Detalla el lugar del ataque y la autoría atribuida."
+        },
+        {
+          "medio": "Noticias Caracol",
+          "enfoque": "Enfoca la modalidad de emboscada con explosivos."
+        }
+      ],
+      "coincidencias": "Ataque mortal atribuido preliminarmente al ELN.",
+      "diferencias": "La autoría es preliminar.",
+      "analisis": "El ELN mantiene capacidad ofensiva pese a la ofensiva del Gobierno; las zonas petroleras siguen expuestas.",
+      "implicaciones": "Empresas de hidrocarburos en Casanare y Arauca deben reforzar seguridad.",
+      "que_vigilar": "Respuesta militar y nuevos ataques.",
+      "fuentes": [
+        {
+          "medio": "Semana",
+          "titulo": "Asesinan a dos soldados del Ejército en ataque atribuido al ELN en Casanare",
+          "url": "https://www.semana.com/nacion/articulo/asesinan-a-dos-soldados-del-ejercito-en-ataque-atribuido-al-eln-en-casanare/202653/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "Dos soldados del Ejército fueron asesinados en Hato Corozal, Casanare",
+          "url": "https://elheraldo.co/colombia/2026/12/06/dos-soldados-del-ejercito-fueron-asesinados-en-hato-corozal-casanare-el-eln-estaria-detras-del-atentado"
+        },
+        {
+          "medio": "Noticias Caracol",
+          "titulo": "Dos militares asesinados con explosivos en una emboscada del Eln en Casanare",
+          "url": "https://www.noticiascaracol.com/colombia/dos-militares-asesinados-con-explosivos-en-una-emboscada-del-eln-en-casanare-cb20"
+        },
+        {
+          "medio": "Presidencia de la República",
+          "titulo": "Noticias Presidencia",
+          "url": "https://www.presidencia.gov.co/prensa/noticias"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "El F-16 caído en Ormuz fue 'atacado por error' por otro avión de EE. UU., según el Comando Central",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "El Comando Central de EE. UU. dijo el 6 de diciembre que, según una evaluación preliminar, el piloto del F-16 se eyectó el 4 cerca de Ormuz por un 'objetivo incorrecto' de otra aeronave estadounidense, según SCMP y Breitbart. No precisó qué avión estuvo involucrado ni si hubo disparo. El hecho ocurrió en medio de amenazas de drones y misiles de la Guardia Revolucionaria. El Pentágono dijo que reemplazará el término 'fuego amigo' por 'objetivo incorrecto'.",
+      "por_que_importa": "Descarta, por ahora, un derribo iraní que podría haber detonado represalias, pero muestra la intensidad de las operaciones en Ormuz.",
+      "perspectivas": [
+        {
+          "medio": "SCMP",
+          "enfoque": "Recoge el anuncio del Comando Central."
+        },
+        {
+          "medio": "Breitbart",
+          "enfoque": "Destaca el cambio de terminología del Pentágono."
+        },
+        {
+          "medio": "AeroTime",
+          "enfoque": "Enfoque técnico en la pérdida del avión."
+        }
+      ],
+      "coincidencias": "La causa preliminar es un error propio.",
+      "diferencias": "Irán atribuyó el derribo a otro F-16; EE. UU. no ha confirmado si hubo disparo.",
+      "analisis": "Reduce el riesgo inmediato de escalada, aunque la zona sigue muy activa.",
+      "implicaciones": "Menor prima de riesgo inmediata en el petróleo.",
+      "que_vigilar": "Conclusión de la investigación.",
+      "fuentes": [
+        {
+          "medio": "SCMP",
+          "titulo": "US says downed F-16 fighter jet 'incorrectly targeted' by own side",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side"
+        },
+        {
+          "medio": "Breitbart",
+          "titulo": "CENTCOM: F-16 Went Down After 'Incorrect Targeting' by U.S. Aircraft",
+          "url": "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/"
+        },
+        {
+          "medio": "AeroTime",
+          "titulo": "USAF F-16 lost off Oman due to targeting error by another US aircraft",
+          "url": "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran"
+        }
+      ]
+    },
+    {
+      "titulo": "La UE rechaza negociar en Moscú; Kallas pide terreno neutral y alto el fuego primero",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "La jefa de la diplomacia de la UE, Kaja Kallas, rechazó la invitación de Putin para que negociadores europeos viajen a Moscú y dijo que las conversaciones deben ser en terreno neutral, como Abu Dabi, según Yahoo News. Insistió en que Rusia acepte un alto el fuego antes de negociar, condición que Moscú rechaza. La primera ronda del nuevo formato, en Abu Dabi el 10 de noviembre, excluyó a los europeos. Según Euronews, la UE dijo que los recientes ataques rusos podrían constituir crímenes de guerra.",
+      "por_que_importa": "Las divisiones sobre el formato de las negociaciones alejan un acuerdo de paz.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo News",
+          "enfoque": "Recoge las declaraciones de Kallas."
+        },
+        {
+          "medio": "SL Guardian",
+          "enfoque": "Destaca las divisiones sobre las conversaciones."
+        },
+        {
+          "medio": "RT",
+          "enfoque": "Medio estatal ruso: presenta el rechazo de la UE."
+        }
+      ],
+      "coincidencias": "La UE rechaza Moscú como sede.",
+      "diferencias": "Moscú presenta la invitación como apertura; la UE, como intento de dividir a los aliados.",
+      "analisis": "Europa busca no quedar fuera de las negociaciones lideradas por EE. UU.",
+      "implicaciones": "Efecto indirecto en energía y granos.",
+      "que_vigilar": "Próxima ronda de conversaciones.",
+      "fuentes": [
+        {
+          "medio": "Yahoo News",
+          "titulo": "EU's Kallas rejects Russian invitation to send negotiators to Moscow",
+          "url": "https://www.yahoo.com/news/politics/articles/eus-kallas-rejects-russian-invitation-165116310.html"
+        },
+        {
+          "medio": "SL Guardian",
+          "titulo": "EU Rejects Putin's Moscow Invitation, Exposing Divisions Over Ukraine Peace Talks",
+          "url": "https://slguardian.org/eu-rejects-putins-moscow-invitation-exposing-divisions-over-ukraine-peace-talks/"
+        },
+        {
+          "medio": "RT",
+          "titulo": "EU's Kallas rejects Moscow's invitation for talks",
+          "url": "https://rt-english.com/news/649666-kallas-rejects-russia-talks/"
+        }
+      ]
+    },
+    {
+      "titulo": "Semana de la Fed: futuros de EE. UU. bajan y Asia cae por dudas sobre la IA",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El lunes temprano, los futuros del S&P 500 bajaban 0,25 % y los del Nasdaq 100 0,52 %, a la espera de la decisión de la Fed del miércoles, según CNBC. Las bolsas asiáticas iniciaron mixtas o a la baja por el sentimiento negativo hacia la IA, ligado a Nvidia; el Nikkei caía cerca de 0,3 %–0,5 %, según ABC (Australia). El petróleo se mantenía estable tras dos días de caídas, con el Brent cerca de US$91,6, según Investing.com.",
+      "por_que_importa": "La decisión de la Fed y la inflación de EE. UU. del jueves marcarán el rumbo del dólar y del peso.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Seguimiento de futuros."
+        },
+        {
+          "medio": "ABC (Australia)",
+          "enfoque": "Mirada desde la apertura asiática."
+        },
+        {
+          "medio": "Investing.com",
+          "enfoque": "Enfoque en el petróleo."
+        }
+      ],
+      "coincidencias": "Cautela antes de la Fed.",
+      "diferencias": "Las cifras asiáticas varían según la hora del reporte.",
+      "analisis": "El mercado combina miedo a la Fed y desconfianza en la IA tras el caso Nvidia.",
+      "implicaciones": "Volatilidad para el peso esta semana.",
+      "que_vigilar": "Fed (miércoles) e inflación de EE. UU.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "Stock market futures today live",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "medio": "ABC (Australia)",
+          "titulo": "ASX slips back — as it happened",
+          "url": "https://abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+        },
+        {
+          "medio": "Investing.com",
+          "titulo": "Oil prices steady after two-day decline as Gulf tensions persist",
+          "url": "https://investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "La semana arranca con cautela: futuros a la baja y Asia afectada por dudas sobre la IA, a la espera de la Fed. El petróleo se estabiliza cerca de US$91–92. En Colombia, el salario mínimo y las plenarias de la Ley de Rescate se suman a la Fed como factores para el peso. Los indicadores corresponden al cierre del viernes 4.",
+  "agenda": [
+    "8 de diciembre: festivo en Colombia (Inmaculada Concepción).",
+    "9 de diciembre: decisión de tasas de la Fed; reanuda la mesa del salario mínimo.",
+    "10 de diciembre: inflación de EE. UU.; propuestas formales de salario mínimo.",
+    "14 de diciembre: inicio previsto de plenarias de la Ley de Rescate.",
+    "15 de diciembre: plazo para un acuerdo sobre el salario mínimo.",
+    "18 de diciembre: decisión de tasas del BanRep.",
+    "30 de diciembre: plazo para el decreto del salario mínimo."
+  ],
+  "balance_cobertura": "Los indicadores corresponden al cierre del viernes 4; no se verificó la TRM del lunes 7. El contenido de la Ley de Rescate proviene de resúmenes de prensa (Colombia Hoy, Al Poniente) y no se verificó en el texto aprobado. La autoría del ataque en Casanare es preliminar. La causa del incidente del F-16 es preliminar. El festivo del 8 de diciembre es el calendario habitual en Colombia. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3517.43,
+      "variacion_pct": 1.41,
+      "variacion_mes_pct": null,
+      "vigencia": "4 dic (TRM de fin de semana no verificada)",
+      "fuente": "Superfinanciera (vía Noticias Caracol)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3500.0,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "Valora Analitik"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 91.63,
+      "variacion_pct": -1.41,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "EnergyNow / Rigzone"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 83.15,
+      "variacion_pct": -1.43,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "EnergyNow / Rigzone"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7297.07,
+      "variacion_pct": -1.47,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24186.78,
+      "variacion_pct": -2.37,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50760.79,
+      "variacion_pct": -0.77,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 4 dic",
+      "fuente": "AP (vía WTOP)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,30 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/amp/economia/sectores/inflacion-en-colombia-no-da-tregua-y-llego-al-6-30-en-octubre-los-detalles-que-revelo-el-dane-3599737",
+      "comentario": "Tercer mes al alza; mensual 0,20 %, año corrido 5,94 %; hogares vulnerables 6,39 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "3,75 %–4,00 %",
+      "fecha_dato": "Decisión del 28 oct 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
+      "comentario": "Próxima decisión el 9 de diciembre. Las minutas de octubre y el gobernador Waller apuntan a una posible alza; las probabilidades de mercado citadas varían según la fuente."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "CUT propone 38,5 %; escenarios técnicos entre 8 % y 10 %."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "+0,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "comentario": "Subyacente +0,3 %; ambos por encima de lo esperado. Sin tasa anual oficial."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "73,73 %",
+      "fecha_dato": "3 dic 2026",
+      "fuente": "MinEnergía (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/colombia-inicia-desde-hoy-modo-ahorro-de-energia-por-tension-bajaran-el-voltaje-para-gestionar-la-demanda-3606622",
+      "comentario": "Desde el 3 de diciembre se reduce el voltaje de las redes para gestionar la demanda; diciembre y enero, meses más críticos."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 19,
+    "medios": [
+      {
+        "medio": "Infobae",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Red+",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Mi Oriente (EFE)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Al Poniente",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Colombia Hoy",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Noticias Caracol",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Presidencia de la República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "SCMP",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Breitbart",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "AeroTime",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "SL Guardian",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "RT",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "ABC (Australia)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Investing.com",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}

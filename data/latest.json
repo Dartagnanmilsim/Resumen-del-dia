@@ -1,294 +1,295 @@
 {
-  "fecha": "2026-12-06",
-  "generado": "2026-12-06T10:39:02.017044Z",
+  "fecha": "2026-12-07",
+  "generado": "2026-12-07T10:39:04.190663Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "La Ley de Rescate se definiría en plenarias el 14 de diciembre; cae un F-16 de EE. UU. cerca de Ormuz y la Fed llega al 9 de diciembre con un alza casi descontada.",
+  "titular_del_dia": "Arranca la semana decisiva del salario mínimo, con el BanRep en contra de un alza como la de 2026; la Ley de Rescate deja renta de 40 % para grandes empresas y alza del diésel, y el ELN mata a dos soldados en Casanare.",
   "lo_esencial": [
-    "Ley de Rescate: plenarias desde el lunes 14 de diciembre; el Gobierno busca cerca de $15 billones en recortes.",
-    "El presidente ordenó la salida de un subgerente de ENTerritorio por presunta corrupción; Cepeda advierte a cuatro ministros.",
-    "Más tropas del Ejército patrullarán Barranquilla.",
-    "Cae un F-16 de EE. UU. cerca de Ormuz; el piloto fue rescatado y la causa se investiga.",
-    "La Fed llega al 9 de diciembre con un alza de 25 puntos casi descontada.",
-    "Rusia ataca Kiev por quinto día; daños en una represa del Dnipro."
+    "Salario mínimo: la mesa retoma el 9 de diciembre; el BanRep no respalda un aumento como el de 2026.",
+    "Ley de Rescate: renta de 35 % más 5 puntos para grandes empresas, alza gradual del diésel desde marzo de 2027 y más aportes a salud para salarios altos.",
+    "El ELN asesinó a dos soldados en Hato Corozal (Casanare).",
+    "El F-16 caído en Ormuz fue 'atacado por error' por otro avión de EE. UU., según el Comando Central.",
+    "La UE rechaza negociar en Moscú y exige alto el fuego primero.",
+    "Futuros de EE. UU. bajan antes de la Fed del miércoles."
   ],
   "colombia": [
     {
-      "titulo": "Ley de Rescate: la definición en plenarias sería el lunes 14 de diciembre; el Gobierno busca $15 billones en recortes",
+      "titulo": "Salario mínimo 2027: la mesa retoma el 9 de diciembre; el BanRep no respalda un aumento como el de 2026",
+      "categoria": "Laboral",
+      "importancia": 5,
+      "resumen": "La mesa de concertación retoma sesiones el 9 de diciembre, presentará propuestas formales el 10 y buscará un primer acuerdo el 15; el decreto debe expedirse a más tardar el 30, según Red+. El salario mínimo de 2026 es $1.750.905 sin auxilio de transporte, tras un alza de 23 %. Según Infobae, el Banco de la República no respalda una subida como la de 2026 y advirtió sobre sus efectos en los precios. Un centro de análisis propuso un aumento de 7 %, según Red+.",
+      "por_que_importa": "El aumento define costos laborales de 2027 en un contexto de desempleo al alza (8,4 %) e inflación cercana a 6 %.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Destaca la postura del BanRep."
+        },
+        {
+          "medio": "Red+",
+          "enfoque": "Detalla el calendario y las propuestas."
+        },
+        {
+          "medio": "EFE (vía Mi Oriente)",
+          "enfoque": "Lo sitúa como una de las dos decisiones económicas clave del año."
+        }
+      ],
+      "coincidencias": "La negociación entra en fase decisiva con plazo el 15 de diciembre.",
+      "diferencias": "Algunas notas citan un salario actual distinto ($1.705.950), que no coincide con la mayoría.",
+      "analisis": "Tras un alza de 23 % en 2026, el BanRep y analistas advierten sobre inflación; las centrales obreras buscarán proteger el poder adquisitivo.",
+      "implicaciones": "Las empresas deben presupuestar escenarios de entre 7 % y 10 % mientras se conoce la cifra.",
+      "que_vigilar": "Propuestas formales del 10 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Salario mínimo de 2027: Banco de la República no respalda una subida como la de 2026",
+          "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-banco-de-la-republica-no-respalda-una-subida-como-la-de-2026-y-destapo-problemas-para-los-precios-de-los-productos-y-servicios/"
+        },
+        {
+          "medio": "Red+",
+          "titulo": "Salario mínimo 2027 entra en fase decisiva",
+          "url": "https://redmas.com.co/economia/salario-minimo-2027-entra-en-fase-decisiva-destaparan-cifra-que-cambiara-las-cuentas-de-millones-de-trabajadores-20261205-0006.html"
+        },
+        {
+          "medio": "Mi Oriente (EFE)",
+          "titulo": "De la Espriella se la juega con dos decisiones económicas clave antes de fin de año",
+          "url": "https://mioriente.com/nacionales/de-la-espriella-tributaria-salario-minimo/"
+        }
+      ]
+    },
+    {
+      "titulo": "Ley de Rescate: renta de 35 % más sobretasa de 5 puntos para grandes empresas, alza gradual del diésel y más aportes a salud para salarios altos",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "Tras superar el primer debate, la Ley de Rescate iniciaría su discusión definitiva en las plenarias de Senado y Cámara el lunes 14 de diciembre, según Infobae; un congresista citado por La FM estima que saldría entre el 14 y el 15, y que la semana del 14 al 18 quedaría reservada para estos proyectos. Según Prensa Latina, el Gobierno aún busca alternativas para completar cerca de $15 billones en recortes tras la caída de algunos impuestos; entre los cambios figuran reducir hasta en 50 % los contratos de prestación de servicios y en 20 % los gastos de personal. El Colombiano describe cómo el Gobierno llevó ministros al Capitolio y cambió el tono para sacar el primer debate.",
-      "por_que_importa": "La semana del 14 de diciembre define la reforma fiscal más importante del Gobierno y la señal para calificadoras y mercados.",
+      "resumen": "Según el resumen de Colombia Hoy, el texto aprobado en primer debate fija la renta empresarial en 35 % más una sobretasa de cinco puntos y prevé un aumento gradual del precio del diésel desde marzo de 2027. Al Poniente coincide en una sobretasa que lleva la renta de las grandes empresas a 40 % y en el desmonte del subsidio al diésel. Según El Tiempo, la ponencia propone subir los aportes a salud de trabajadores que ganan más de dos salarios mínimos, mientras quien gana un mínimo seguiría aportando $70.036 al mes. Las plenarias empezarían el 14 de diciembre.",
+      "por_que_importa": "Una tasa efectiva de 40 % para grandes empresas y el alza del diésel cambian costos de producción y transporte en 2027.",
       "perspectivas": [
         {
-          "medio": "Infobae",
-          "enfoque": "Detalla el calendario de plenarias."
+          "medio": "El Tiempo",
+          "enfoque": "Explica el cambio en aportes a salud."
         },
         {
-          "medio": "La FM",
-          "enfoque": "Recoge los tiempos que estiman los congresistas."
+          "medio": "Al Poniente",
+          "enfoque": "Resume la semana económica y el contenido de la ley."
         },
         {
-          "medio": "El Colombiano",
-          "enfoque": "Explica la estrategia política del Gobierno."
-        },
-        {
-          "medio": "Prensa Latina (Cuba)",
-          "enfoque": "Mirada externa centrada en los recortes pendientes."
+          "medio": "Colombia Hoy",
+          "enfoque": "Resume los cambios del texto aprobado."
         }
       ],
-      "coincidencias": "Las plenarias serían la semana del 14 de diciembre.",
-      "diferencias": "Las fuentes difieren sobre si se necesitarán sesiones extraordinarias.",
-      "analisis": "Con la coalición alineada en comisiones, el Gobierno llega con ventaja a plenarias. El faltante de $15 billones sigue siendo el punto débil.",
-      "implicaciones": "Contratistas del Estado deben anticipar recortes en prestación de servicios.",
-      "que_vigilar": "Fecha final de plenarias y cómo se cubre el faltante.",
+      "coincidencias": "Más carga sobre grandes empresas y desmonte del subsidio al diésel.",
+      "diferencias": "Los detalles finales pueden cambiar en plenarias; la cifra de recaudo sigue en discusión.",
+      "analisis": "Para el Gobierno, el ajuste protege a los hogares de menores ingresos; para el sector empresarial, una tasa de 40 % resta competitividad.",
+      "implicaciones": "Transportadores y sectores intensivos en diésel deben prever mayores costos desde marzo de 2027.",
+      "que_vigilar": "Plenarias desde el 14 de diciembre.",
       "fuentes": [
         {
-          "medio": "Infobae",
-          "titulo": "Ley de Rescate Fiscal se definiría el lunes 14 de diciembre en la plenaria del Congreso",
-          "url": "https://www.infobae.com/colombia/2026/12/05/ley-de-rescate-fiscal-se-definiria-el-lunes-14-de-diciembre-en-la-plenaria-del-congreso-no-veo-sesionando-mas-alla-del-18/"
+          "medio": "El Tiempo",
+          "titulo": "Así quedarían los aportes a salud de los empleados con la nueva ponencia de la ley de rescate fiscal",
+          "url": "https://www.eltiempo.com/salud/asi-quedarian-los-aportes-a-salud-de-los-empleados-con-la-nueva-ponencia-de-la-ley-de-rescate-fiscal-3606417"
         },
         {
-          "medio": "La FM",
-          "titulo": "Ley de Rescate entraría a último debate el 14 de diciembre: ¿qué tiempos le quedan a la reforma tributaria?",
-          "url": "https://www.lafm.com.co/politica/ley-de-rescate-economico-ultimo-debate-14-diciembre-congreso-tiempos-reforma-tributaria-419290"
+          "medio": "Al Poniente",
+          "titulo": "Resumen Económico de la Semana del 30 de Noviembre al 04 de Diciembre de 2026",
+          "url": "https://alponiente.com/resumen-economico-de-la-semana-del-30-de-noviembre-al-04-de-diciembre-de-2026/"
         },
         {
-          "medio": "El Colombiano",
-          "titulo": "Así empujó el Gobierno la Ley de Rescate en su primer debate: ministros en el Capitolio y cambio en el tono",
-          "url": "https://www.elcolombiano.com/colombia/politica/asi-empujo-el-gobierno-abelardo-de-la-espriella-ley-de-rescate-fiscal-BC44460753"
-        },
-        {
-          "medio": "Prensa Latina",
-          "titulo": "Reforma fiscal pasa a debates de plenarias del Congreso de Colombia",
-          "url": "https://www.prensa-latina.cu/2026/12/04/reforma-fiscal-pasa-a-debates-de-plenarias-del-congreso-de-colombia/"
+          "medio": "Colombia Hoy",
+          "titulo": "Colombia Hoy — domingo, 6 de diciembre de 2026",
+          "url": "https://colombiahoy.substack.com/p/colombia-hoy-domingo-6-de-diciembre"
         }
       ]
     },
     {
-      "titulo": "El presidente ordena la salida de un subgerente de ENTerritorio por presunta corrupción; Cepeda advierte a ministros",
-      "categoria": "Gobierno",
-      "importancia": 3,
-      "resumen": "El 4 de diciembre, el presidente De la Espriella ordenó declarar insubsistente al subgerente administrativo de ENTerritorio, Leonardo Enrique Andrade Hoyos, tras recibir información sobre una presunta solicitud de dinero a un contratista, según Infobae y El Universal. Advirtió a los funcionarios que hay 'agentes encubiertos en todas las dependencias del Estado' y que 'no habrá contemplaciones'. Por separado, el senador Iván Cepeda advirtió a cuatro ministros que podrían enfrentar consecuencias penales si conocen presuntas actividades ilícitas relacionadas con el jefe de Estado y no las denuncian, según Infobae.",
-      "por_que_importa": "La contratación pública y la estabilidad política inciden en la ejecución de proyectos y en la confianza de inversionistas.",
+      "titulo": "ELN asesina a dos soldados en una emboscada con explosivos en Casanare",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "Dos soldados del Grupo de Caballería Liviano n.º 7 murieron la noche del 5 de diciembre en Hato Corozal (Casanare) por la activación de un área con explosivos, según el Ejército, citado por Semana. La Décima Sexta Brigada atribuyó el ataque, de manera preliminar, al Frente de Guerra Oriental del ELN, según Diario La Libertad. El gobernador de Casanare, César Ortiz, rechazó el atentado. Según la Presidencia, el presidente condenó el ataque y prometió una respuesta contundente contra el ELN.",
+      "por_que_importa": "Casanare es zona petrolera clave; los ataques del ELN elevan el riesgo para operaciones de hidrocarburos.",
       "perspectivas": [
         {
-          "medio": "Infobae",
-          "enfoque": "Recoge la orden presidencial y la advertencia."
+          "medio": "Semana",
+          "enfoque": "Recoge el comunicado del Ejército."
         },
         {
-          "medio": "El Universal",
-          "enfoque": "Enfoca la advertencia a funcionarios."
+          "medio": "El Heraldo",
+          "enfoque": "Detalla el lugar del ataque y la autoría atribuida."
         },
         {
-          "medio": "Infobae",
-          "enfoque": "Reporta la advertencia de Cepeda."
+          "medio": "Noticias Caracol",
+          "enfoque": "Enfoca la modalidad de emboscada con explosivos."
         }
       ],
-      "coincidencias": "El tema de la corrupción domina la agenda política de la semana.",
-      "diferencias": "El Gobierno presenta su acción como lucha anticorrupción; la oposición lanza señalamientos que el Gobierno no ha respondido en estas notas.",
-      "analisis": "La confrontación entre Gobierno y oposición se traslada al terreno de la corrupción, lo que puede tensionar la agenda legislativa.",
-      "implicaciones": "Contratistas de ENTerritorio y otras entidades pueden enfrentar revisiones adicionales.",
-      "que_vigilar": "Investigaciones de los organismos de control.",
+      "coincidencias": "Ataque mortal atribuido preliminarmente al ELN.",
+      "diferencias": "La autoría es preliminar.",
+      "analisis": "El ELN mantiene capacidad ofensiva pese a la ofensiva del Gobierno; las zonas petroleras siguen expuestas.",
+      "implicaciones": "Empresas de hidrocarburos en Casanare y Arauca deben reforzar seguridad.",
+      "que_vigilar": "Respuesta militar y nuevos ataques.",
       "fuentes": [
         {
-          "medio": "Infobae",
-          "titulo": "Abelardo de la Espriella lanzó advertencia a todos sus funcionarios tras ordenar la salida del subgerente de ENTerritorio",
-          "url": "https://www.infobae.com/colombia/2026/12/05/abelardo-de-la-espriella-lanzo-advertencia-a-todos-sus-funcionarios-tras-ordenar-la-salida-del-subgerente-de-enterritorio-no-habra-contemplaciones/"
+          "medio": "Semana",
+          "titulo": "Asesinan a dos soldados del Ejército en ataque atribuido al ELN en Casanare",
+          "url": "https://www.semana.com/nacion/articulo/asesinan-a-dos-soldados-del-ejercito-en-ataque-atribuido-al-eln-en-casanare/202653/"
         },
         {
-          "medio": "El Universal",
-          "titulo": "De La Espriella lanza advertencia a funcionarios por posibles actos de corrupción",
-          "url": "https://www.eluniversal.com.co/colombia/2026/12/04/de-la-espriella-lanza-advertencia-a-funcionarios-por-posibles-actos-de-corrupcion/"
+          "medio": "El Heraldo",
+          "titulo": "Dos soldados del Ejército fueron asesinados en Hato Corozal, Casanare",
+          "url": "https://elheraldo.co/colombia/2026/12/06/dos-soldados-del-ejercito-fueron-asesinados-en-hato-corozal-casanare-el-eln-estaria-detras-del-atentado"
         },
         {
-          "medio": "Infobae",
-          "titulo": "Iván Cepeda puso en alerta a los ministros de Abelardo de la Espriella",
-          "url": "https://www.infobae.com/colombia/2026/12/05/ivan-cepeda-puso-en-alerta-a-los-ministros-de-abelardo-de-la-espriella-advirtio-que-podrian-enfrentar-delitos-por-omitir-presuntos-nexos-criminales/"
-        }
-      ]
-    },
-    {
-      "titulo": "Más tropas del Ejército patrullarán Barranquilla",
-      "categoria": "Seguridad",
-      "importancia": 3,
-      "resumen": "El presidente confirmó un mayor despliegue de tropas del Ejército en Barranquilla para patrullajes permanentes, puestos de control y operaciones de prevención, según Infobae; el alcalde Alejandro Char agradeció la medida. Según EFE, citada por Infobae, el Ejército informó del despliegue de 400 uniformados. EFE también resume que el Gobierno afronta dos decisiones económicas clave antes de fin de año: la Ley de Rescate y el salario mínimo.",
-      "por_que_importa": "Barranquilla es un centro portuario y comercial clave del Caribe; la seguridad urbana afecta el comercio en temporada alta.",
-      "perspectivas": [
-        {
-          "medio": "Infobae",
-          "enfoque": "Recoge el anuncio y la reacción del alcalde."
+          "medio": "Noticias Caracol",
+          "titulo": "Dos militares asesinados con explosivos en una emboscada del Eln en Casanare",
+          "url": "https://www.noticiascaracol.com/colombia/dos-militares-asesinados-con-explosivos-en-una-emboscada-del-eln-en-casanare-cb20"
         },
         {
-          "medio": "EFE (vía Infobae)",
-          "enfoque": "Sitúa la medida en la agenda de fin de año del Gobierno."
-        }
-      ],
-      "coincidencias": "Refuerzo militar en Barranquilla.",
-      "diferencias": "No hay detalles públicos sobre la duración del despliegue.",
-      "analisis": "El uso del Ejército en ciudades responde a la presión por la seguridad urbana; sus críticos suelen cuestionar la militarización de la seguridad ciudadana.",
-      "implicaciones": "Comercio y logística en Barranquilla podrían beneficiarse de mayor presencia de seguridad en diciembre.",
-      "que_vigilar": "Resultados del despliegue en indicadores de seguridad.",
-      "fuentes": [
-        {
-          "medio": "Infobae",
-          "titulo": "De la Espriella confirmó mayor despliegue de tropas del Ejército en Barranquilla; harán patrullajes permanentes",
-          "url": "https://www.infobae.com/colombia/2026/12/05/de-la-espriella-confirmo-mayor-despliegue-de-tropas-del-ejercito-en-barranquilla-haran-patrullajes-permanentes-alcalde-char-agradecio-al-presidente/"
-        },
-        {
-          "medio": "Infobae (EFE)",
-          "titulo": "De la Espriella se la juega con dos decisiones económicas clave antes de fin de año",
-          "url": "https://www.infobae.com/america/agencias/2026/12/05/de-la-espriella-se-la-juega-con-dos-decisiones-economicas-clave-antes-de-fin-de-ano/"
+          "medio": "Presidencia de la República",
+          "titulo": "Noticias Presidencia",
+          "url": "https://www.presidencia.gov.co/prensa/noticias"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "Cae un F-16 de EE. UU. cerca de Ormuz; el piloto es rescatado por un dron marino e Irán reclama más explosiones de tanqueros",
+      "titulo": "El F-16 caído en Ormuz fue 'atacado por error' por otro avión de EE. UU., según el Comando Central",
       "categoria": "Geopolítica",
-      "importancia": 5,
-      "resumen": "Un F-16 estadounidense cayó el viernes 4 cerca del estrecho de Ormuz; el piloto se eyectó y fue rescatado por un bote no tripulado, según Axios y ABC7. El Comando Central confirmó el rescate cerca de la costa de Omán. Irán dijo primero que su sistema antiaéreo atacó el avión y luego que fue derribado por 'fuego amigo'; funcionarios de EE. UU. investigan si fue derribado o tuvo fallas mecánicas, según ABC (Australia). Medios estatales iraníes afirmaron que cinco tanqueros explotaron al usar 'rutas no autorizadas', según The Times of Israel. Trump dijo que se necesita un acuerdo duradero o EE. UU. volverá a atacar.",
-      "por_que_importa": "Si se confirma un derribo iraní, podría haber represalias y una escalada que dispare el petróleo.",
-      "perspectivas": [
-        {
-          "medio": "Axios",
-          "enfoque": "Advierte del riesgo de escalada si Irán lo derribó."
-        },
-        {
-          "medio": "ABC (Australia)",
-          "enfoque": "Destaca la investigación sobre la causa."
-        },
-        {
-          "medio": "Fox News",
-          "enfoque": "Pone el foco en el rescate con dron."
-        },
-        {
-          "medio": "The Times of Israel",
-          "enfoque": "Recoge las afirmaciones iraníes sobre tanqueros."
-        }
-      ],
-      "coincidencias": "El piloto fue rescatado; la causa sigue en investigación.",
-      "diferencias": "Irán dio versiones contradictorias; EE. UU. no ha concluido.",
-      "analisis": "El incidente eleva el riesgo de una respuesta militar en un momento en que Trump descartó negociar.",
-      "implicaciones": "Volatilidad en el precio del crudo el lunes.",
-      "que_vigilar": "Conclusión de la investigación y posible respuesta de EE. UU.",
-      "fuentes": [
-        {
-          "medio": "Axios",
-          "titulo": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
-          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
-        },
-        {
-          "medio": "ABC (Australia)",
-          "titulo": "US officials investigating cause of F-16 crash over Strait of Hormuz",
-          "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512"
-        },
-        {
-          "medio": "Fox News",
-          "titulo": "US F-16 fighter jet goes down near the Strait of Hormuz; pilot rescued by drone boat",
-          "url": "https://www.foxnews.com/world/us-f16-fighter-jet-goes-strait-hormuz-pilot-rescued-drone-boat"
-        },
-        {
-          "medio": "The Times of Israel",
-          "titulo": "Dec. 5: Iran claims 5 oil tankers have exploded trying to transit Strait of Hormuz",
-          "url": "https://www.timesofisrael.com/liveblog-december-05-2026/"
-        }
-      ]
-    },
-    {
-      "titulo": "La Fed llega al 9 de diciembre con un alza de tasas casi descontada pese al mal dato de empleo",
-      "categoria": "Economía",
       "importancia": 4,
-      "resumen": "Tras la caída de 6.000 empleos en noviembre, los mercados de futuros y de predicción siguen asignando probabilidades superiores a 95 % a un alza de 25 puntos básicos el 9 de diciembre, según TheStreet y un rastreador de mercados de predicción. Analistas citados por TheStreet consideran que el dato no frena el alza, aunque reduce la probabilidad de un movimiento de 50 puntos, con una inflación PCE cerca de 3,8 %. La tasa pasaría de 3,75 %–4,00 % a 4,00 %–4,25 %.",
-      "por_que_importa": "Tasas más altas en EE. UU. fortalecen el dólar global y encarecen el financiamiento externo de Colombia.",
+      "resumen": "El Comando Central de EE. UU. dijo el 6 de diciembre que, según una evaluación preliminar, el piloto del F-16 se eyectó el 4 cerca de Ormuz por un 'objetivo incorrecto' de otra aeronave estadounidense, según SCMP y Breitbart. No precisó qué avión estuvo involucrado ni si hubo disparo. El hecho ocurrió en medio de amenazas de drones y misiles de la Guardia Revolucionaria. El Pentágono dijo que reemplazará el término 'fuego amigo' por 'objetivo incorrecto'.",
+      "por_que_importa": "Descarta, por ahora, un derribo iraní que podría haber detonado represalias, pero muestra la intensidad de las operaciones en Ormuz.",
       "perspectivas": [
         {
-          "medio": "TheStreet",
-          "enfoque": "Analiza cómo el dato de empleo cambia las perspectivas de 2027."
+          "medio": "SCMP",
+          "enfoque": "Recoge el anuncio del Comando Central."
         },
         {
-          "medio": "Kalkine",
-          "enfoque": "Vista previa de la reunión con datos de empleo débiles."
+          "medio": "Breitbart",
+          "enfoque": "Destaca el cambio de terminología del Pentágono."
+        },
+        {
+          "medio": "AeroTime",
+          "enfoque": "Enfoque técnico en la pérdida del avión."
         }
       ],
-      "coincidencias": "Un alza de 25 puntos es el escenario dominante.",
-      "diferencias": "Las probabilidades varían levemente según el mercado.",
-      "analisis": "La Fed prioriza la inflación sobre un mercado laboral que se enfría. El tono de su comunicado será clave para 2027.",
-      "implicaciones": "Presión adicional sobre el peso y sobre la decisión del BanRep del 18 de diciembre.",
-      "que_vigilar": "Decisión y proyecciones de la Fed del 9 de diciembre e inflación de EE. UU. del 10.",
+      "coincidencias": "La causa preliminar es un error propio.",
+      "diferencias": "Irán atribuyó el derribo a otro F-16; EE. UU. no ha confirmado si hubo disparo.",
+      "analisis": "Reduce el riesgo inmediato de escalada, aunque la zona sigue muy activa.",
+      "implicaciones": "Menor prima de riesgo inmediata en el petróleo.",
+      "que_vigilar": "Conclusión de la investigación.",
       "fuentes": [
         {
-          "medio": "TheStreet",
-          "titulo": "Fed rate hikes: November jobs report reshapes 2027 outlook",
-          "url": "https://www.thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs"
+          "medio": "SCMP",
+          "titulo": "US says downed F-16 fighter jet 'incorrectly targeted' by own side",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side"
         },
         {
-          "medio": "Kalkine",
-          "titulo": "Fed December Preview: FOMC Weighs Rate Hike After Soft Jobs Data",
-          "url": "https://kalkine.com/news/general-news/fed-december-preview-warsh-led-fomc-weighs-rate-hike-after-soft-jobs-data"
+          "medio": "Breitbart",
+          "titulo": "CENTCOM: F-16 Went Down After 'Incorrect Targeting' by U.S. Aircraft",
+          "url": "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/"
         },
         {
-          "medio": "Prediction Markets Picks",
-          "titulo": "Fed Rate Odds December 2026",
-          "url": "https://predictionmarketspicks.com/articles/fed-rate-december-2026-odds-half-point-hike-dot-plot-kalshi-polymarket-futures"
+          "medio": "AeroTime",
+          "titulo": "USAF F-16 lost off Oman due to targeting error by another US aircraft",
+          "url": "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran"
         }
       ]
     },
     {
-      "titulo": "Rusia ataca Kiev con misiles balísticos por quinto día: dos muertos y daños en una represa del Dnipro",
+      "titulo": "La UE rechaza negociar en Moscú; Kallas pide terreno neutral y alto el fuego primero",
       "categoria": "Geopolítica",
       "importancia": 3,
-      "resumen": "Un ataque ruso con misiles balísticos entre la noche del viernes y la mañana del sábado mató a dos personas y dejó al menos 17 heridos en Kiev, según AP (vía ClickOnDetroit). Los misiles también alcanzaron Kániv, en la región de Cherkasy, donde una represa clave sobre el río Dnipro resultó dañada y fue cerrada al tráfico. Rusia dijo haber atacado infraestructura militar-industrial y de transporte. El Kyiv Independent reportó siete muertos y 57 heridos en todo el país en el mismo día.",
-      "por_que_importa": "Los ataques a infraestructura crítica alejan un alto el fuego y sostienen el riesgo energético en Europa.",
+      "resumen": "La jefa de la diplomacia de la UE, Kaja Kallas, rechazó la invitación de Putin para que negociadores europeos viajen a Moscú y dijo que las conversaciones deben ser en terreno neutral, como Abu Dabi, según Yahoo News. Insistió en que Rusia acepte un alto el fuego antes de negociar, condición que Moscú rechaza. La primera ronda del nuevo formato, en Abu Dabi el 10 de noviembre, excluyó a los europeos. Según Euronews, la UE dijo que los recientes ataques rusos podrían constituir crímenes de guerra.",
+      "por_que_importa": "Las divisiones sobre el formato de las negociaciones alejan un acuerdo de paz.",
       "perspectivas": [
         {
-          "medio": "AP (vía ClickOnDetroit)",
-          "enfoque": "Reporte de los hechos y la versión rusa."
+          "medio": "Yahoo News",
+          "enfoque": "Recoge las declaraciones de Kallas."
         },
         {
-          "medio": "Kyiv Independent",
-          "enfoque": "Balance nacional de víctimas."
+          "medio": "SL Guardian",
+          "enfoque": "Destaca las divisiones sobre las conversaciones."
         },
         {
-          "medio": "h.ua",
-          "enfoque": "Mirada ucraniana sobre el ataque a Kiev."
+          "medio": "RT",
+          "enfoque": "Medio estatal ruso: presenta el rechazo de la UE."
         }
       ],
-      "coincidencias": "Ataques continuos con víctimas civiles.",
-      "diferencias": "Las cifras de víctimas difieren entre fuentes y alcances.",
-      "analisis": "Los ataques a represas e infraestructura elevan el costo humanitario y económico de la guerra.",
-      "implicaciones": "Efecto indirecto en precios de energía y granos.",
-      "que_vigilar": "Nuevos ataques y avances en conversaciones.",
+      "coincidencias": "La UE rechaza Moscú como sede.",
+      "diferencias": "Moscú presenta la invitación como apertura; la UE, como intento de dividir a los aliados.",
+      "analisis": "Europa busca no quedar fuera de las negociaciones lideradas por EE. UU.",
+      "implicaciones": "Efecto indirecto en energía y granos.",
+      "que_vigilar": "Próxima ronda de conversaciones.",
       "fuentes": [
         {
-          "medio": "AP (vía ClickOnDetroit)",
-          "titulo": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17",
-          "url": "https://www.clickondetroit.com/news/world/2026/12/05/russia-pummels-kyiv-with-ballistic-missiles-killing-2-and-wounding-17/"
+          "medio": "Yahoo News",
+          "titulo": "EU's Kallas rejects Russian invitation to send negotiators to Moscow",
+          "url": "https://www.yahoo.com/news/politics/articles/eus-kallas-rejects-russian-invitation-165116310.html"
         },
         {
-          "medio": "Kyiv Independent",
-          "titulo": "Russian attacks kill 8, injure 59 across Ukraine over the past day as ballistic missiles target several oblasts",
-          "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/"
+          "medio": "SL Guardian",
+          "titulo": "EU Rejects Putin's Moscow Invitation, Exposing Divisions Over Ukraine Peace Talks",
+          "url": "https://slguardian.org/eu-rejects-putins-moscow-invitation-exposing-divisions-over-ukraine-peace-talks/"
         },
         {
-          "medio": "h.ua",
-          "titulo": "Russian strikes on Kyiv kill at least two and injure 17",
-          "url": "https://en.h.ua/index.php/2026/12/05/russia-attacks-kyiv-ballistic-missiles-drones-december-5"
+          "medio": "RT",
+          "titulo": "EU's Kallas rejects Moscow's invitation for talks",
+          "url": "https://rt-english.com/news/649666-kallas-rejects-russia-talks/"
+        }
+      ]
+    },
+    {
+      "titulo": "Semana de la Fed: futuros de EE. UU. bajan y Asia cae por dudas sobre la IA",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El lunes temprano, los futuros del S&P 500 bajaban 0,25 % y los del Nasdaq 100 0,52 %, a la espera de la decisión de la Fed del miércoles, según CNBC. Las bolsas asiáticas iniciaron mixtas o a la baja por el sentimiento negativo hacia la IA, ligado a Nvidia; el Nikkei caía cerca de 0,3 %–0,5 %, según ABC (Australia). El petróleo se mantenía estable tras dos días de caídas, con el Brent cerca de US$91,6, según Investing.com.",
+      "por_que_importa": "La decisión de la Fed y la inflación de EE. UU. del jueves marcarán el rumbo del dólar y del peso.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Seguimiento de futuros."
+        },
+        {
+          "medio": "ABC (Australia)",
+          "enfoque": "Mirada desde la apertura asiática."
+        },
+        {
+          "medio": "Investing.com",
+          "enfoque": "Enfoque en el petróleo."
+        }
+      ],
+      "coincidencias": "Cautela antes de la Fed.",
+      "diferencias": "Las cifras asiáticas varían según la hora del reporte.",
+      "analisis": "El mercado combina miedo a la Fed y desconfianza en la IA tras el caso Nvidia.",
+      "implicaciones": "Volatilidad para el peso esta semana.",
+      "que_vigilar": "Fed (miércoles) e inflación de EE. UU.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "Stock market futures today live",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "medio": "ABC (Australia)",
+          "titulo": "ASX slips back — as it happened",
+          "url": "https://abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+        },
+        {
+          "medio": "Investing.com",
+          "titulo": "Oil prices steady after two-day decline as Gulf tensions persist",
+          "url": "https://investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814"
         }
       ]
     }
   ],
-  "lectura_mercados": "Fin de semana sin operaciones: los indicadores son los cierres del viernes 4. La semana próxima está dominada por la Fed (9 de diciembre), el dato de inflación de EE. UU. (10) y la tensión en Ormuz tras la caída del F-16. En Colombia, el dólar cerró cerca de $3.500 y su rumbo dependerá de la Fed y de las plenarias de la Ley de Rescate.",
+  "lectura_mercados": "La semana arranca con cautela: futuros a la baja y Asia afectada por dudas sobre la IA, a la espera de la Fed. El petróleo se estabiliza cerca de US$91–92. En Colombia, el salario mínimo y las plenarias de la Ley de Rescate se suman a la Fed como factores para el peso. Los indicadores corresponden al cierre del viernes 4.",
   "agenda": [
-    "9 de diciembre: decisión de tasas de la Reserva Federal.",
-    "10 de diciembre: inflación de noviembre en EE. UU.",
-    "14 de diciembre: inicio previsto de las plenarias de la Ley de Rescate.",
-    "15 de diciembre: plazo para un acuerdo sobre el salario mínimo 2027.",
-    "16 de diciembre: fin del periodo ordinario del Congreso.",
-    "18 de diciembre: decisión de tasas del Banco de la República."
+    "8 de diciembre: festivo en Colombia (Inmaculada Concepción).",
+    "9 de diciembre: decisión de tasas de la Fed; reanuda la mesa del salario mínimo.",
+    "10 de diciembre: inflación de EE. UU.; propuestas formales de salario mínimo.",
+    "14 de diciembre: inicio previsto de plenarias de la Ley de Rescate.",
+    "15 de diciembre: plazo para un acuerdo sobre el salario mínimo.",
+    "18 de diciembre: decisión de tasas del BanRep.",
+    "30 de diciembre: plazo para el decreto del salario mínimo."
   ],
-  "balance_cobertura": "Edición de domingo: los mercados son los cierres del viernes 4 y no se verificó la TRM del fin de semana. La causa de la caída del F-16 no se ha confirmado y las afirmaciones iraníes sobre tanqueros no tienen verificación independiente. Las probabilidades de alza de la Fed provienen de mercados de predicción y futuros citados por la prensa. Los señalamientos de Cepeda no fueron respondidos en las notas consultadas. No se verificó un reporte de un agregador sobre un terremoto sin fecha clara. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "balance_cobertura": "Los indicadores corresponden al cierre del viernes 4; no se verificó la TRM del lunes 7. El contenido de la Ley de Rescate proviene de resúmenes de prensa (Colombia Hoy, Al Poniente) y no se verificó en el texto aprobado. La autoría del ataque en Casanare es preliminar. La causa del incidente del F-16 es preliminar. El festivo del 8 de diciembre es el calendario habitual en Colombia. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
   "mercados": [
     {
       "id": "trm",
@@ -510,36 +511,86 @@
     "medios": [
       {
         "medio": "Infobae",
-        "articulos": 4,
-        "ok": true
-      },
-      {
-        "medio": "La FM",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "El Colombiano",
+        "medio": "Red+",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Prensa Latina",
+        "medio": "Mi Oriente (EFE)",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "El Universal",
+        "medio": "El Tiempo",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Infobae (EFE)",
+        "medio": "Al Poniente",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Axios",
+        "medio": "Colombia Hoy",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Noticias Caracol",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Presidencia de la República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "SCMP",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Breitbart",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "AeroTime",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "SL Guardian",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "RT",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
         "articulos": 1,
         "ok": true
       },
@@ -549,42 +600,7 @@
         "ok": true
       },
       {
-        "medio": "Fox News",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "The Times of Israel",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "TheStreet",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Kalkine",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Prediction Markets Picks",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "AP (vía ClickOnDetroit)",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Kyiv Independent",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "h.ua",
+        "medio": "Investing.com",
         "articulos": 1,
         "ok": true
       }
