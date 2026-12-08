@@ -1,295 +1,303 @@
 {
-  "fecha": "2026-12-07",
-  "generado": "2026-12-07T10:39:04.190663Z",
+  "fecha": "2026-12-08",
+  "generado": "2026-12-08T10:38:57.989587Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "Arranca la semana decisiva del salario mínimo, con el BanRep en contra de un alza como la de 2026; la Ley de Rescate deja renta de 40 % para grandes empresas y alza del diésel, y el ELN mata a dos soldados en Casanare.",
+  "titular_del_dia": "El alza del diésel en la Ley de Rescate enfrenta a transportadores, Gobierno y Congreso; Tesla y SpaceX rompen su fusión, Wall Street cae y el Brent baja de US$90 antes de la Fed.",
   "lo_esencial": [
-    "Salario mínimo: la mesa retoma el 9 de diciembre; el BanRep no respalda un aumento como el de 2026.",
-    "Ley de Rescate: renta de 35 % más 5 puntos para grandes empresas, alza gradual del diésel desde marzo de 2027 y más aportes a salud para salarios altos.",
-    "El ELN asesinó a dos soldados en Hato Corozal (Casanare).",
-    "El F-16 caído en Ormuz fue 'atacado por error' por otro avión de EE. UU., según el Comando Central.",
-    "La UE rechaza negociar en Moscú y exige alto el fuego primero.",
-    "Futuros de EE. UU. bajan antes de la Fed del miércoles."
+    "Ley de Rescate: alza del diésel de $465 por galón al mes durante 18 meses desde marzo de 2027; Colfecar advierte efecto en alimentos y la ministra de Transporte se desmarca.",
+    "El recaudo esperado de la reforma habría caído a unos $55 billones tras el primer debate.",
+    "El dólar cerró cerca de $3.491 el lunes; hoy es festivo en Colombia.",
+    "Tesla y SpaceX rompen sus conversaciones de fusión; Tesla cae 10 % y el S&P 500 baja 1 %.",
+    "El Brent cae a US$89,89, tercera baja seguida.",
+    "Irán dice estar listo para dialogar con EE. UU.; Reuters reporta ayuda de ingenieros chinos a una fábrica militar iraní."
   ],
   "colombia": [
     {
-      "titulo": "Salario mínimo 2027: la mesa retoma el 9 de diciembre; el BanRep no respalda un aumento como el de 2026",
-      "categoria": "Laboral",
-      "importancia": 5,
-      "resumen": "La mesa de concertación retoma sesiones el 9 de diciembre, presentará propuestas formales el 10 y buscará un primer acuerdo el 15; el decreto debe expedirse a más tardar el 30, según Red+. El salario mínimo de 2026 es $1.750.905 sin auxilio de transporte, tras un alza de 23 %. Según Infobae, el Banco de la República no respalda una subida como la de 2026 y advirtió sobre sus efectos en los precios. Un centro de análisis propuso un aumento de 7 %, según Red+.",
-      "por_que_importa": "El aumento define costos laborales de 2027 en un contexto de desempleo al alza (8,4 %) e inflación cercana a 6 %.",
-      "perspectivas": [
-        {
-          "medio": "Infobae",
-          "enfoque": "Destaca la postura del BanRep."
-        },
-        {
-          "medio": "Red+",
-          "enfoque": "Detalla el calendario y las propuestas."
-        },
-        {
-          "medio": "EFE (vía Mi Oriente)",
-          "enfoque": "Lo sitúa como una de las dos decisiones económicas clave del año."
-        }
-      ],
-      "coincidencias": "La negociación entra en fase decisiva con plazo el 15 de diciembre.",
-      "diferencias": "Algunas notas citan un salario actual distinto ($1.705.950), que no coincide con la mayoría.",
-      "analisis": "Tras un alza de 23 % en 2026, el BanRep y analistas advierten sobre inflación; las centrales obreras buscarán proteger el poder adquisitivo.",
-      "implicaciones": "Las empresas deben presupuestar escenarios de entre 7 % y 10 % mientras se conoce la cifra.",
-      "que_vigilar": "Propuestas formales del 10 de diciembre.",
-      "fuentes": [
-        {
-          "medio": "Infobae",
-          "titulo": "Salario mínimo de 2027: Banco de la República no respalda una subida como la de 2026",
-          "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-banco-de-la-republica-no-respalda-una-subida-como-la-de-2026-y-destapo-problemas-para-los-precios-de-los-productos-y-servicios/"
-        },
-        {
-          "medio": "Red+",
-          "titulo": "Salario mínimo 2027 entra en fase decisiva",
-          "url": "https://redmas.com.co/economia/salario-minimo-2027-entra-en-fase-decisiva-destaparan-cifra-que-cambiara-las-cuentas-de-millones-de-trabajadores-20261205-0006.html"
-        },
-        {
-          "medio": "Mi Oriente (EFE)",
-          "titulo": "De la Espriella se la juega con dos decisiones económicas clave antes de fin de año",
-          "url": "https://mioriente.com/nacionales/de-la-espriella-tributaria-salario-minimo/"
-        }
-      ]
-    },
-    {
-      "titulo": "Ley de Rescate: renta de 35 % más sobretasa de 5 puntos para grandes empresas, alza gradual del diésel y más aportes a salud para salarios altos",
+      "titulo": "Alza del diésel en la Ley de Rescate enfrenta a transportadores, Gobierno y Congreso",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "Según el resumen de Colombia Hoy, el texto aprobado en primer debate fija la renta empresarial en 35 % más una sobretasa de cinco puntos y prevé un aumento gradual del precio del diésel desde marzo de 2027. Al Poniente coincide en una sobretasa que lleva la renta de las grandes empresas a 40 % y en el desmonte del subsidio al diésel. Según El Tiempo, la ponencia propone subir los aportes a salud de trabajadores que ganan más de dos salarios mínimos, mientras quien gana un mínimo seguiría aportando $70.036 al mes. Las plenarias empezarían el 14 de diciembre.",
-      "por_que_importa": "Una tasa efectiva de 40 % para grandes empresas y el alza del diésel cambian costos de producción y transporte en 2027.",
+      "resumen": "La Ley de Rescate aprobada en primer debate incluye aumentos mensuales de $465 por galón de diésel durante 18 meses, desde marzo de 2027, según Infobae. Semana calcula que el galón pasaría de unos $11.320 a cerca de $16.000 en diciembre de 2027, un alza de 40 % a 50 %. Colfecar, cuya presidenta Nidia Hernández dice que el combustible es cerca de 40 % de los costos del transporte de carga, advirtió que afectará la canasta familiar y envió una carta a los congresistas, según El Colombiano y Semana. La ministra de Transporte, Elsa Noguera, dijo que la medida 'no fue una propuesta presentada por el Gobierno' sino incluida en el Congreso, y se reunirá con los gremios, según IFM Noticias e Infobae. El Centro Democrático propuso mesas de diálogo.",
+      "por_que_importa": "El diésel mueve la carga del país; un alza de esa magnitud presiona fletes, alimentos e inflación, y tiene antecedentes de paros camioneros.",
       "perspectivas": [
         {
-          "medio": "El Tiempo",
-          "enfoque": "Explica el cambio en aportes a salud."
+          "medio": "El Colombiano",
+          "enfoque": "Destaca la cifra de hasta 41 % de alza y el efecto en la canasta."
         },
         {
-          "medio": "Al Poniente",
-          "enfoque": "Resume la semana económica y el contenido de la ley."
+          "medio": "Semana",
+          "enfoque": "Calcula el precio del galón a finales de 2027."
         },
         {
-          "medio": "Colombia Hoy",
-          "enfoque": "Resume los cambios del texto aprobado."
+          "medio": "IFM Noticias",
+          "enfoque": "Recoge que la ministra se desmarca de la medida."
+        },
+        {
+          "medio": "La República",
+          "enfoque": "Recuerda que una propuesta similar desató un paro en el gobierno anterior."
         }
       ],
-      "coincidencias": "Más carga sobre grandes empresas y desmonte del subsidio al diésel.",
-      "diferencias": "Los detalles finales pueden cambiar en plenarias; la cifra de recaudo sigue en discusión.",
-      "analisis": "Para el Gobierno, el ajuste protege a los hogares de menores ingresos; para el sector empresarial, una tasa de 40 % resta competitividad.",
-      "implicaciones": "Transportadores y sectores intensivos en diésel deben prever mayores costos desde marzo de 2027.",
-      "que_vigilar": "Plenarias desde el 14 de diciembre.",
+      "coincidencias": "El alza del diésel es el punto más polémico antes de plenarias.",
+      "diferencias": "El Gobierno dice que la medida vino del Congreso; las cifras de alza varían entre 40 % y 50 % según el cálculo.",
+      "analisis": "Desmontar el subsidio reduce el gasto fiscal, pero traslada costos a la economía real. Las plenarias pueden ajustar el ritmo del alza.",
+      "implicaciones": "Empresas de transporte, logística y alimentos deben estimar el impacto en costos desde marzo de 2027.",
+      "que_vigilar": "Reunión de la ministra con gremios y cambios en plenarias; posibles anuncios de paro.",
       "fuentes": [
         {
-          "medio": "El Tiempo",
-          "titulo": "Así quedarían los aportes a salud de los empleados con la nueva ponencia de la ley de rescate fiscal",
-          "url": "https://www.eltiempo.com/salud/asi-quedarian-los-aportes-a-salud-de-los-empleados-con-la-nueva-ponencia-de-la-ley-de-rescate-fiscal-3606417"
+          "medio": "El Colombiano",
+          "titulo": "Colfecar alerta por alza de hasta 41% del diésel a 2027 por Ley de Rescate Fiscal",
+          "url": "https://www.elcolombiano.com/negocios/precio-diesel-2027-aumento-acpm-impacto-alimentos-AE44515775"
         },
         {
-          "medio": "Al Poniente",
-          "titulo": "Resumen Económico de la Semana del 30 de Noviembre al 04 de Diciembre de 2026",
-          "url": "https://alponiente.com/resumen-economico-de-la-semana-del-30-de-noviembre-al-04-de-diciembre-de-2026/"
+          "medio": "Semana",
+          "titulo": "Empieza la resistencia al alza en precio del diésel por medida en Ley de Rescate",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/empieza-la-resistencia-al-alza-en-precio-del-diesel-por-medida-en-ley-de-rescate-colfecar-envia-carta-a-congresistas/202655/"
         },
         {
-          "medio": "Colombia Hoy",
-          "titulo": "Colombia Hoy — domingo, 6 de diciembre de 2026",
-          "url": "https://colombiahoy.substack.com/p/colombia-hoy-domingo-6-de-diciembre"
+          "medio": "IFM Noticias",
+          "titulo": "Ministra Elsa Noguera se desmarca del alza del ACPM en la Ley de Rescate",
+          "url": "https://ifmnoticias.com/gobierno/ministra-elsa-noguera-se-desmarca-del-alza-del-acpm-en-la-ley-de-rescate-esta-no/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El sector camionero y el de transporte rechazaron el alza del diésel que se incluyó en la Ley de Rescate",
+          "url": "https://www.infobae.com/colombia/2026/12/05/el-sector-camionero-y-el-de-transporte-rechazaron-el-alza-del-diesel-que-se-incluyo-en-la-ley-de-rescate-economico-afectaria-la-canasta-familiar/"
+        },
+        {
+          "medio": "La República",
+          "titulo": "Colfecar expresa su preocupación por alzas en cargas tributarias al sector de transporte",
+          "url": "https://www.larepublica.co/economia/colfecar-expresa-su-preocupacion-por-alzas-en-cargas-tributarias-al-sector-de-transporte-4542366"
         }
       ]
     },
     {
-      "titulo": "ELN asesina a dos soldados en una emboscada con explosivos en Casanare",
-      "categoria": "Orden público",
+      "titulo": "El recaudo esperado de la Ley de Rescate cae a unos $55 billones; el Gobierno cuenta votos para plenarias",
+      "categoria": "Política fiscal",
       "importancia": 4,
-      "resumen": "Dos soldados del Grupo de Caballería Liviano n.º 7 murieron la noche del 5 de diciembre en Hato Corozal (Casanare) por la activación de un área con explosivos, según el Ejército, citado por Semana. La Décima Sexta Brigada atribuyó el ataque, de manera preliminar, al Frente de Guerra Oriental del ELN, según Diario La Libertad. El gobernador de Casanare, César Ortiz, rechazó el atentado. Según la Presidencia, el presidente condenó el ataque y prometió una respuesta contundente contra el ELN.",
-      "por_que_importa": "Casanare es zona petrolera clave; los ataques del ELN elevan el riesgo para operaciones de hidrocarburos.",
+      "resumen": "Según el resumen Colombia Hoy del 7 de diciembre, el recaudo esperado de la reforma bajó de $76 a $55 billones tras los cambios del primer debate, con la renta empresarial en 35 % más una sobretasa de cinco puntos. Pulzo analiza cuántos votos necesita el Gobierno en las plenarias. El Correo indica que las plenarias debatirían el proyecto la semana del 14 de diciembre; las sesiones ordinarias terminan el 16. Por separado, la Contraloría alertó riesgos por $520.000 millones en obras de los Puntos de Abastecimiento Solidario, según el mismo resumen.",
+      "por_que_importa": "Un recaudo menor amplía el faltante fiscal y puede afectar la percepción de calificadoras y el costo de la deuda.",
       "perspectivas": [
         {
-          "medio": "Semana",
-          "enfoque": "Recoge el comunicado del Ejército."
+          "medio": "Colombia Hoy",
+          "enfoque": "Resume las cifras de recaudo tras el primer debate."
         },
         {
-          "medio": "El Heraldo",
-          "enfoque": "Detalla el lugar del ataque y la autoría atribuida."
+          "medio": "Pulzo",
+          "enfoque": "Analiza la aritmética de votos en plenarias."
         },
         {
-          "medio": "Noticias Caracol",
-          "enfoque": "Enfoca la modalidad de emboscada con explosivos."
+          "medio": "El Correo",
+          "enfoque": "Detalla el calendario."
         }
       ],
-      "coincidencias": "Ataque mortal atribuido preliminarmente al ELN.",
-      "diferencias": "La autoría es preliminar.",
-      "analisis": "El ELN mantiene capacidad ofensiva pese a la ofensiva del Gobierno; las zonas petroleras siguen expuestas.",
-      "implicaciones": "Empresas de hidrocarburos en Casanare y Arauca deben reforzar seguridad.",
-      "que_vigilar": "Respuesta militar y nuevos ataques.",
+      "coincidencias": "El texto llega a plenarias más pequeño que el original.",
+      "diferencias": "Las cifras de recaudo difieren entre fuentes y frente a la meta de $95 billones que defiende Hacienda, que incluye recortes.",
+      "analisis": "La reducción del recaudo muestra el costo político de aprobar la ley. Hacienda deberá explicar cómo cierra la brecha.",
+      "implicaciones": "Mayor incertidumbre fiscal para 2027; posibles recortes adicionales de gasto.",
+      "que_vigilar": "Plenarias desde el 14 de diciembre y reacción de calificadoras.",
       "fuentes": [
         {
-          "medio": "Semana",
-          "titulo": "Asesinan a dos soldados del Ejército en ataque atribuido al ELN en Casanare",
-          "url": "https://www.semana.com/nacion/articulo/asesinan-a-dos-soldados-del-ejercito-en-ataque-atribuido-al-eln-en-casanare/202653/"
+          "medio": "Colombia Hoy",
+          "titulo": "Colombia Hoy — lunes, 7 de diciembre de 2026",
+          "url": "https://colombiahoy.substack.com/p/colombia-hoy-lunes-7-de-diciembre"
         },
         {
-          "medio": "El Heraldo",
-          "titulo": "Dos soldados del Ejército fueron asesinados en Hato Corozal, Casanare",
-          "url": "https://elheraldo.co/colombia/2026/12/06/dos-soldados-del-ejercito-fueron-asesinados-en-hato-corozal-casanare-el-eln-estaria-detras-del-atentado"
+          "medio": "Pulzo",
+          "titulo": "Reforma tributaria en Colombia: cuántos votos necesita el Gobierno para su aprobación en el Congreso",
+          "url": "https://pulzo.com/economia/reforma-tributaria-en-colombia-cuantos-votos-necesita-el-gobierno-para-su-aprobacion-en-el-congreso-PP5374792A"
         },
         {
-          "medio": "Noticias Caracol",
-          "titulo": "Dos militares asesinados con explosivos en una emboscada del Eln en Casanare",
-          "url": "https://www.noticiascaracol.com/colombia/dos-militares-asesinados-con-explosivos-en-una-emboscada-del-eln-en-casanare-cb20"
+          "medio": "El Correo",
+          "titulo": "La noticia del día que merece ser conocida, 5 de diciembre de 2026",
+          "url": "https://www.periodicoelcorreo.co/ultimas-noticias/la-noticia-del-dia-que-merece-ser-conocida-el-correo-5-de-diciembre-de-2026/"
+        }
+      ]
+    },
+    {
+      "titulo": "El dólar baja a cerca de $3.491 en el Día de las Velitas; la TRM fue $3.523,12",
+      "categoria": "Mercados",
+      "importancia": 3,
+      "resumen": "El dólar cerró el lunes 7 con un promedio de $3.490,90, $32,22 por debajo de la TRM de $3.523,12, según Infobae, que lo atribuye a las expectativas por la inflación. RCN cita un cierre de $3.498,10. La TRM del 7 subió $5,69 (+0,16 %) frente a la del viernes, según Minuto30. Este martes 8 es festivo en Colombia.",
+      "por_que_importa": "El peso se mantiene estable pese a la caída de Wall Street, a la espera de la Fed y de la inflación local.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Liga el movimiento a las expectativas de inflación."
         },
         {
-          "medio": "Presidencia de la República",
-          "titulo": "Noticias Presidencia",
-          "url": "https://www.presidencia.gov.co/prensa/noticias"
+          "medio": "Noticias RCN",
+          "enfoque": "Reporta el cierre según el BanRep."
+        },
+        {
+          "medio": "Minuto30",
+          "enfoque": "Destaca la leve subida de la TRM."
+        }
+      ],
+      "coincidencias": "El dólar cerró por debajo de $3.500.",
+      "diferencias": "Los cierres difieren por fuente ($3.490,90 frente a $3.498,10).",
+      "analisis": "El mercado local espera la Fed del miércoles y el dato de inflación de noviembre.",
+      "implicaciones": "Estabilidad relativa útil para planear pagos de fin de año.",
+      "que_vigilar": "Reapertura del miércoles con la decisión de la Fed.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Precio del dólar en Colombia: perdió fuerza y así cerró el 7 de diciembre de 2026, Día de las Velitas",
+          "url": "https://www.infobae.com/colombia/2026/12/07/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-7-de-diciembre/"
+        },
+        {
+          "medio": "Noticias RCN",
+          "titulo": "Cambió nuevamente el precio del dólar en Colombia: así cerró hoy 7 de diciembre de 2026",
+          "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-el-cierre-de-hoy-7-de-diciembre-de-2026-1089512"
+        },
+        {
+          "medio": "Minuto30",
+          "titulo": "Dólar hoy en Colombia: la TRM sube levemente este lunes 7 de diciembre",
+          "url": "https://www.minuto30.com/dolar-hoy-en-colombia-la-trm-sube-levemente-asi-amanecio-este-lunes-7-de-diciembre/1738330/"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "El F-16 caído en Ormuz fue 'atacado por error' por otro avión de EE. UU., según el Comando Central",
-      "categoria": "Geopolítica",
-      "importancia": 4,
-      "resumen": "El Comando Central de EE. UU. dijo el 6 de diciembre que, según una evaluación preliminar, el piloto del F-16 se eyectó el 4 cerca de Ormuz por un 'objetivo incorrecto' de otra aeronave estadounidense, según SCMP y Breitbart. No precisó qué avión estuvo involucrado ni si hubo disparo. El hecho ocurrió en medio de amenazas de drones y misiles de la Guardia Revolucionaria. El Pentágono dijo que reemplazará el término 'fuego amigo' por 'objetivo incorrecto'.",
-      "por_que_importa": "Descarta, por ahora, un derribo iraní que podría haber detonado represalias, pero muestra la intensidad de las operaciones en Ormuz.",
-      "perspectivas": [
-        {
-          "medio": "SCMP",
-          "enfoque": "Recoge el anuncio del Comando Central."
-        },
-        {
-          "medio": "Breitbart",
-          "enfoque": "Destaca el cambio de terminología del Pentágono."
-        },
-        {
-          "medio": "AeroTime",
-          "enfoque": "Enfoque técnico en la pérdida del avión."
-        }
-      ],
-      "coincidencias": "La causa preliminar es un error propio.",
-      "diferencias": "Irán atribuyó el derribo a otro F-16; EE. UU. no ha confirmado si hubo disparo.",
-      "analisis": "Reduce el riesgo inmediato de escalada, aunque la zona sigue muy activa.",
-      "implicaciones": "Menor prima de riesgo inmediata en el petróleo.",
-      "que_vigilar": "Conclusión de la investigación.",
-      "fuentes": [
-        {
-          "medio": "SCMP",
-          "titulo": "US says downed F-16 fighter jet 'incorrectly targeted' by own side",
-          "url": "https://www.scmp.com/news/world/middle-east/article/3377046/us-says-downed-f-16-fighter-jet-incorrectly-targeted-own-side"
-        },
-        {
-          "medio": "Breitbart",
-          "titulo": "CENTCOM: F-16 Went Down After 'Incorrect Targeting' by U.S. Aircraft",
-          "url": "https://www.breitbart.com/politics/2026/12/06/centcom-f-16-went-down-incorrect-targeting-u-s-aircraft-pentagon-retires-friendly-fire/"
-        },
-        {
-          "medio": "AeroTime",
-          "titulo": "USAF F-16 lost off Oman due to targeting error by another US aircraft",
-          "url": "https://www.aerotime.aero/articles/usaf-f16-loss-oman-friendly-fire-iran"
-        }
-      ]
-    },
-    {
-      "titulo": "La UE rechaza negociar en Moscú; Kallas pide terreno neutral y alto el fuego primero",
-      "categoria": "Geopolítica",
-      "importancia": 3,
-      "resumen": "La jefa de la diplomacia de la UE, Kaja Kallas, rechazó la invitación de Putin para que negociadores europeos viajen a Moscú y dijo que las conversaciones deben ser en terreno neutral, como Abu Dabi, según Yahoo News. Insistió en que Rusia acepte un alto el fuego antes de negociar, condición que Moscú rechaza. La primera ronda del nuevo formato, en Abu Dabi el 10 de noviembre, excluyó a los europeos. Según Euronews, la UE dijo que los recientes ataques rusos podrían constituir crímenes de guerra.",
-      "por_que_importa": "Las divisiones sobre el formato de las negociaciones alejan un acuerdo de paz.",
-      "perspectivas": [
-        {
-          "medio": "Yahoo News",
-          "enfoque": "Recoge las declaraciones de Kallas."
-        },
-        {
-          "medio": "SL Guardian",
-          "enfoque": "Destaca las divisiones sobre las conversaciones."
-        },
-        {
-          "medio": "RT",
-          "enfoque": "Medio estatal ruso: presenta el rechazo de la UE."
-        }
-      ],
-      "coincidencias": "La UE rechaza Moscú como sede.",
-      "diferencias": "Moscú presenta la invitación como apertura; la UE, como intento de dividir a los aliados.",
-      "analisis": "Europa busca no quedar fuera de las negociaciones lideradas por EE. UU.",
-      "implicaciones": "Efecto indirecto en energía y granos.",
-      "que_vigilar": "Próxima ronda de conversaciones.",
-      "fuentes": [
-        {
-          "medio": "Yahoo News",
-          "titulo": "EU's Kallas rejects Russian invitation to send negotiators to Moscow",
-          "url": "https://www.yahoo.com/news/politics/articles/eus-kallas-rejects-russian-invitation-165116310.html"
-        },
-        {
-          "medio": "SL Guardian",
-          "titulo": "EU Rejects Putin's Moscow Invitation, Exposing Divisions Over Ukraine Peace Talks",
-          "url": "https://slguardian.org/eu-rejects-putins-moscow-invitation-exposing-divisions-over-ukraine-peace-talks/"
-        },
-        {
-          "medio": "RT",
-          "titulo": "EU's Kallas rejects Moscow's invitation for talks",
-          "url": "https://rt-english.com/news/649666-kallas-rejects-russia-talks/"
-        }
-      ]
-    },
-    {
-      "titulo": "Semana de la Fed: futuros de EE. UU. bajan y Asia cae por dudas sobre la IA",
+      "titulo": "Tesla y SpaceX rompen sus conversaciones de fusión; Tesla se hunde 10 % y Wall Street cae antes de la Fed",
       "categoria": "Mercados",
       "importancia": 4,
-      "resumen": "El lunes temprano, los futuros del S&P 500 bajaban 0,25 % y los del Nasdaq 100 0,52 %, a la espera de la decisión de la Fed del miércoles, según CNBC. Las bolsas asiáticas iniciaron mixtas o a la baja por el sentimiento negativo hacia la IA, ligado a Nvidia; el Nikkei caía cerca de 0,3 %–0,5 %, según ABC (Australia). El petróleo se mantenía estable tras dos días de caídas, con el Brent cerca de US$91,6, según Investing.com.",
-      "por_que_importa": "La decisión de la Fed y la inflación de EE. UU. del jueves marcarán el rumbo del dólar y del peso.",
+      "resumen": "Tesla y SpaceX terminaron las conversaciones de fusión tras no acordar la valoración y otros términos, según CNBC y The Washington Post; las conversaciones contemplaban una prima de 10 % a 30 % sobre la acción de Tesla. Tesla cayó 10,36 % el lunes 7, según CNBC. El S&P 500 bajó 1,02 % a 7.222,54, el Nasdaq 1,49 % a 23.826,04 y el Dow 0,67 % a 50.420,61, según AP vía Greenwich Time; Nvidia volvió a pesar por el retraso de su informe trimestral.",
+      "por_que_importa": "La caída de las grandes tecnológicas aumenta la aversión al riesgo antes de la Fed.",
       "perspectivas": [
         {
           "medio": "CNBC",
-          "enfoque": "Seguimiento de futuros."
+          "enfoque": "Detalla las razones del fracaso."
         },
         {
-          "medio": "ABC (Australia)",
-          "enfoque": "Mirada desde la apertura asiática."
+          "medio": "Al Jazeera",
+          "enfoque": "Destaca la caída inicial de Tesla."
         },
         {
-          "medio": "Investing.com",
-          "enfoque": "Enfoque en el petróleo."
+          "medio": "The Washington Post",
+          "enfoque": "Reporte de los términos no acordados."
+        },
+        {
+          "medio": "Greenwich Time (AP)",
+          "enfoque": "Datos de cierre."
         }
       ],
-      "coincidencias": "Cautela antes de la Fed.",
-      "diferencias": "Las cifras asiáticas varían según la hora del reporte.",
-      "analisis": "El mercado combina miedo a la Fed y desconfianza en la IA tras el caso Nvidia.",
-      "implicaciones": "Volatilidad para el peso esta semana.",
-      "que_vigilar": "Fed (miércoles) e inflación de EE. UU.",
+      "coincidencias": "Las conversaciones terminaron por desacuerdo en la valoración.",
+      "diferencias": "La magnitud de las caídas de Tesla y SpaceX varía entre fuentes.",
+      "analisis": "El mercado sigue penalizando a las grandes tecnológicas en medio de dudas sobre la IA y la Fed.",
+      "implicaciones": "Aversión al riesgo global que puede afectar a monedas emergentes.",
+      "que_vigilar": "Decisión de la Fed del 9 de diciembre.",
       "fuentes": [
         {
           "medio": "CNBC",
-          "titulo": "Stock market futures today live",
-          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+          "titulo": "SpaceX and Tesla terminate merger talks after valuation clash",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
         },
         {
-          "medio": "ABC (Australia)",
-          "titulo": "ASX slips back — as it happened",
-          "url": "https://abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+          "medio": "Al Jazeera",
+          "titulo": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
         },
         {
-          "medio": "Investing.com",
-          "titulo": "Oil prices steady after two-day decline as Gulf tensions persist",
-          "url": "https://investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814"
+          "medio": "The Washington Post",
+          "titulo": "Tesla and SpaceX end merger talks after failing to agree on valuation terms",
+          "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
+        },
+        {
+          "medio": "Greenwich Time (AP)",
+          "titulo": "How major US stock indexes fared Monday 12/7/2026",
+          "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-monday-12-7-2026-22569494.php"
+        }
+      ]
+    },
+    {
+      "titulo": "El Brent cae por debajo de US$90 por tercera sesión consecutiva ante el superávit esperado",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "El Brent cerró el lunes 7 en cerca de US$89,89 (−1,9 %) y el WTI en US$81,59 (−1,9 %), según The Nation (Reuters) y Rigzone (Bloomberg). Fue la tercera caída seguida. Bloomberg atribuye la baja a la recuperación del suministro de Oriente Medio, que pesa más que los ataques a buques cerca de Ormuz.",
+      "por_que_importa": "Un Brent bajo US$90 reduce los ingresos fiscales esperados por Colombia para 2027.",
+      "perspectivas": [
+        {
+          "medio": "The Nation (Reuters)",
+          "enfoque": "Destaca el superávit esperado."
+        },
+        {
+          "medio": "Rigzone (Bloomberg)",
+          "enfoque": "Enfatiza la recuperación del suministro."
+        },
+        {
+          "medio": "Armenpress",
+          "enfoque": "Reporte de precios con cifras levemente distintas."
+        }
+      ],
+      "coincidencias": "Tercera caída seguida por expectativas de oferta abundante.",
+      "diferencias": "Las cifras varían levemente según la hora y el contrato.",
+      "analisis": "El riesgo geopolítico ya no sostiene el precio; domina la oferta.",
+      "implicaciones": "Presión sobre ingresos de Ecopetrol y la Nación.",
+      "que_vigilar": "Datos de inventarios y Fed.",
+      "fuentes": [
+        {
+          "medio": "The Nation",
+          "titulo": "Brent falls below US$90 a barrel on Dec 7 as surplus looms",
+          "url": "https://www.nationthailand.com/news/world/40074378"
+        },
+        {
+          "medio": "Rigzone",
+          "titulo": "Oil Falls as Supply Recovery Outweighs Attacks",
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article/"
+        },
+        {
+          "medio": "Armenpress",
+          "titulo": "Oil Prices Down - 07-12-26",
+          "url": "https://armenpress.am/en/article/1267681"
+        }
+      ]
+    },
+    {
+      "titulo": "Irán dice estar listo para dialogar con EE. UU.; Reuters reporta ayuda de ingenieros chinos a una fábrica militar iraní",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "El presidente iraní, Masoud Pezeshkian, dijo que Irán está listo para dialogar con EE. UU. y busca una solución pacífica, aunque defendió su derecho a la autodefensa, según Just Security. Un comandante adjunto de la Guardia Revolucionaria afirmó que Irán alcanzó un nivel 'estratégico' de producción de misiles y defensas aéreas, según TASS. Reuters reportó que ingenieros chinos ayudaron a instalar maquinaria en una fábrica de una empresa aeroespacial iraní sancionada por EE. UU., según Just Security.",
+      "por_que_importa": "Señales mixtas: apertura al diálogo y fortalecimiento militar, con un posible papel de China que podría tensar la relación con Washington.",
+      "perspectivas": [
+        {
+          "medio": "Just Security",
+          "enfoque": "Resume la agenda de seguridad del día."
+        },
+        {
+          "medio": "TASS",
+          "enfoque": "Agencia estatal rusa: recoge la afirmación militar iraní."
+        }
+      ],
+      "coincidencias": "Irán combina mensajes de diálogo y fuerza.",
+      "diferencias": "Trump dijo días antes que ya no busca un acuerdo; Irán dice estar dispuesto a dialogar.",
+      "analisis": "La distancia entre las posiciones mantiene el riesgo en Ormuz.",
+      "implicaciones": "Volatilidad del crudo.",
+      "que_vigilar": "Respuesta de Washington y de Beijing.",
+      "fuentes": [
+        {
+          "medio": "Just Security",
+          "titulo": "Early Edition: December 7, 2026",
+          "url": "https://www.justsecurity.org/167115/early-edition-december-7-2026/"
+        },
+        {
+          "medio": "TASS",
+          "titulo": "Iran reaches strategic level of missile production — senior IRGC officer",
+          "url": "https://tass.com/world/2230411"
         }
       ]
     }
   ],
-  "lectura_mercados": "La semana arranca con cautela: futuros a la baja y Asia afectada por dudas sobre la IA, a la espera de la Fed. El petróleo se estabiliza cerca de US$91–92. En Colombia, el salario mínimo y las plenarias de la Ley de Rescate se suman a la Fed como factores para el peso. Los indicadores corresponden al cierre del viernes 4.",
+  "lectura_mercados": "Wall Street cayó por segunda sesión con Tesla y Nvidia a la cabeza, y el petróleo bajó de US$90 por expectativas de superávit. El peso se mantuvo cerca de $3.490. La Fed del miércoles es el próximo factor clave; en Colombia, el debate del diésel y el tamaño de la reforma serán determinantes en plenarias.",
   "agenda": [
-    "8 de diciembre: festivo en Colombia (Inmaculada Concepción).",
-    "9 de diciembre: decisión de tasas de la Fed; reanuda la mesa del salario mínimo.",
+    "Hoy, 8 de diciembre: festivo en Colombia.",
+    "9 de diciembre: decisión de la Fed; reanuda la mesa del salario mínimo.",
     "10 de diciembre: inflación de EE. UU.; propuestas formales de salario mínimo.",
     "14 de diciembre: inicio previsto de plenarias de la Ley de Rescate.",
     "15 de diciembre: plazo para un acuerdo sobre el salario mínimo.",
-    "18 de diciembre: decisión de tasas del BanRep.",
-    "30 de diciembre: plazo para el decreto del salario mínimo."
+    "18 de diciembre: decisión de tasas del BanRep."
   ],
-  "balance_cobertura": "Los indicadores corresponden al cierre del viernes 4; no se verificó la TRM del lunes 7. El contenido de la Ley de Rescate proviene de resúmenes de prensa (Colombia Hoy, Al Poniente) y no se verificó en el texto aprobado. La autoría del ataque en Casanare es preliminar. La causa del incidente del F-16 es preliminar. El festivo del 8 de diciembre es el calendario habitual en Colombia. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
+  "balance_cobertura": "La cifra de recaudo de $55 billones proviene de un resumen de prensa y difiere de la meta de $95 billones que defiende Hacienda, que incluye recortes. Los cálculos del alza del diésel varían entre medios. No se verificó la TRM vigente para el festivo. Las cifras de caída de Tesla y SpaceX varían entre fuentes. Las afirmaciones militares iraníes no tienen verificación independiente. No se verificaron COLCAP, oro, café ni el bono a 10 años.",
   "mercados": [
     {
       "id": "trm",
@@ -297,11 +305,11 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3517.43,
-      "variacion_pct": 1.41,
+      "valor": 3523.12,
+      "variacion_pct": 0.16,
       "variacion_mes_pct": null,
-      "vigencia": "4 dic (TRM de fin de semana no verificada)",
-      "fuente": "Superfinanciera (vía Noticias Caracol)"
+      "vigencia": "7 dic (TRM del 8–9 no verificada)",
+      "fuente": "Superfinanciera (vía Minuto30)"
     },
     {
       "id": "usdcop",
@@ -309,11 +317,11 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3500.0,
+      "valor": 3490.9,
       "variacion_pct": null,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 4 dic",
-      "fuente": "Valora Analitik"
+      "vigencia": "Promedio 7 dic",
+      "fuente": "Infobae"
     },
     {
       "id": "brent",
@@ -321,11 +329,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 91.63,
-      "variacion_pct": -1.41,
+      "valor": 89.89,
+      "variacion_pct": -1.9,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 4 dic",
-      "fuente": "EnergyNow / Rigzone"
+      "vigencia": "Cierre 7 dic",
+      "fuente": "Reuters / Bloomberg"
     },
     {
       "id": "wti",
@@ -333,11 +341,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 83.15,
-      "variacion_pct": -1.43,
+      "valor": 81.59,
+      "variacion_pct": -1.9,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 4 dic",
-      "fuente": "EnergyNow / Rigzone"
+      "vigencia": "Cierre 7 dic",
+      "fuente": "Reuters / Bloomberg"
     },
     {
       "id": "sp500",
@@ -345,11 +353,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 7297.07,
-      "variacion_pct": -1.47,
+      "valor": 7222.54,
+      "variacion_pct": -1.02,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 4 dic",
-      "fuente": "AP (vía WTOP)"
+      "vigencia": "Cierre 7 dic",
+      "fuente": "AP (vía Greenwich Time)"
     },
     {
       "id": "nasdaq",
@@ -357,11 +365,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 24186.78,
-      "variacion_pct": -2.37,
+      "valor": 23826.04,
+      "variacion_pct": -1.49,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 4 dic",
-      "fuente": "AP (vía WTOP)"
+      "vigencia": "Cierre 7 dic",
+      "fuente": "AP (vía Greenwich Time)"
     },
     {
       "id": "dow",
@@ -369,11 +377,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 50760.79,
-      "variacion_pct": -0.77,
+      "valor": 50420.61,
+      "variacion_pct": -0.67,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 4 dic",
-      "fuente": "AP (vía WTOP)"
+      "vigencia": "Cierre 7 dic",
+      "fuente": "AP (vía Greenwich Time)"
     }
   ],
   "macro": [
@@ -507,35 +515,15 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 19,
+    "total_articulos": 20,
     "medios": [
       {
         "medio": "Infobae",
-        "articulos": 1,
+        "articulos": 2,
         "ok": true
       },
       {
-        "medio": "Red+",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Mi Oriente (EFE)",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "El Tiempo",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Al Poniente",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Colombia Hoy",
+        "medio": "El Colombiano",
         "articulos": 1,
         "ok": true
       },
@@ -545,47 +533,37 @@
         "ok": true
       },
       {
-        "medio": "El Heraldo",
+        "medio": "IFM Noticias",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Noticias Caracol",
+        "medio": "La República",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Presidencia de la República",
+        "medio": "Colombia Hoy",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "SCMP",
+        "medio": "Pulzo",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Breitbart",
+        "medio": "El Correo",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "AeroTime",
+        "medio": "Noticias RCN",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Yahoo News",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "SL Guardian",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "RT",
+        "medio": "Minuto30",
         "articulos": 1,
         "ok": true
       },
@@ -595,12 +573,42 @@
         "ok": true
       },
       {
-        "medio": "ABC (Australia)",
+        "medio": "Al Jazeera",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Investing.com",
+        "medio": "The Washington Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Greenwich Time (AP)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Nation",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Rigzone",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Armenpress",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Just Security",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "TASS",
         "articulos": 1,
         "ok": true
       }
