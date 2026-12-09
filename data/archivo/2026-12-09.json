@@ -1,0 +1,677 @@
+{
+  "fecha": "2026-12-09",
+  "generado": "2026-12-09T10:40:13.979527Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Con la inflación en 6,62 %, la Fed decide hoy un alza de tasas mientras en Colombia arranca la semana clave del salario mínimo y sigue la pelea por el diésel en la Ley de Rescate.",
+  "lo_esencial": [
+    "La inflación de noviembre subió a 6,62 %, la más alta desde julio de 2024 (DANE).",
+    "La mesa del salario mínimo analiza hoy indicadores; las propuestas formales llegan el 10 y el primer plazo vence el 15.",
+    "Gobierno y Congreso se culpan por el fin gradual del subsidio al diésel; plenarias de la Ley de Rescate desde el 14.",
+    "La Fed anuncia hoy su decisión; el mercado espera un alza de un cuarto de punto.",
+    "Catar acusa a Irán de atacar un metanero en Ormuz; EE. UU. suma sanciones al petróleo iraní.",
+    "La TRM bajó a $3.490,52; Wall Street rebotó y el Brent volvió a $90,75."
+  ],
+  "colombia": [
+    {
+      "titulo": "La inflación sube a 6,62 % en noviembre, la más alta desde julio de 2024",
+      "categoria": "Economía",
+      "importancia": 5,
+      "resumen": "El DANE informó el 7 de diciembre que la inflación anual llegó a 6,62 % en noviembre, frente a 6,30 % en octubre. La variación mensual fue 0,37 % y la acumulada del año, 6,33 %. Restaurantes y hoteles (9,65 %) y alimentos (8,27 %) lideraron las alzas. Según reportes de prensa, el dato superó lo que esperaba el mercado.",
+      "por_que_importa": "Es la referencia principal para el salario mínimo de 2027, los arriendos y muchos contratos indexados. También pesa en la decisión del Banco de la República del 18 de diciembre.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Lo conecta de inmediato con la negociación del salario mínimo de 2027."
+        },
+        {
+          "medio": "La FM",
+          "enfoque": "Destaca la cifra anual y su comparación con octubre."
+        },
+        {
+          "medio": "El Nuevo Siglo",
+          "enfoque": "Enfatiza que la inflación volvió a subir y se aleja de la meta del 3 %."
+        }
+      ],
+      "coincidencias": "Todos reportan 6,62 % anual y la aceleración frente a octubre.",
+      "diferencias": "Unos medios la leen en clave laboral (salario mínimo); otros en clave de política monetaria y costo de vida.",
+      "analisis": "La inflación se mueve en dirección contraria a la meta del BanRep. Con alimentos y servicios al alza, la presión es persistente y no solo de un rubro. El dato reduce el margen para que el Emisor baje tasas pronto.",
+      "implicaciones": "Las empresas deben prever ajustes salariales y de contratos indexados por encima de 6,6 %. El costo del crédito probablemente seguirá alto en el corto plazo.",
+      "que_vigilar": "Decisión del BanRep el 18 de diciembre y el dato de diciembre, que se publica en enero.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Salario mínimo de 2027: el Dane reveló el dato de inflación de noviembre de 2026",
+          "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/"
+        },
+        {
+          "medio": "La FM",
+          "titulo": "Inflación en Colombia llegó a 6,62 % en noviembre",
+          "url": "https://www.lafm.com.co/economia/inflacion-colombia-noviembre-2026-419536"
+        },
+        {
+          "medio": "El Nuevo Siglo",
+          "titulo": "Inflación en Colombia subió en noviembre y llegó al 6,62% anual",
+          "url": "https://www.elnuevosiglo.com.co/economia/inflacion-en-colombia-subio-en-noviembre-y-llego-al-662-anual"
+        }
+      ]
+    },
+    {
+      "titulo": "Salario mínimo 2027: la mesa analiza hoy indicadores; propuestas formales el 10 de diciembre",
+      "categoria": "Laboral",
+      "importancia": 4,
+      "resumen": "Según el cronograma reportado por El Tiempo y Bloomberg Línea, la mesa de concertación revisa el 9 de diciembre los datos de inflación y las perspectivas macro; el 10 se presentan las propuestas y el 15 vence el primer plazo legal para un acuerdo. Si no hay acuerdo, el Gobierno debe decretar el aumento antes del 30 de diciembre. Según reportes, la CUT planteó un alza de 38,5 %, mientras proyecciones empresariales y técnicas se ubican entre 8 % y 9,5 %.",
+      "por_que_importa": "El salario mínimo de $1.750.905 es la base de nómina de muchas empresas y de pagos indexados como multas y tarifas.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Presenta el calendario de la semana y el papel del dato de inflación."
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "enfoque": "Explica qué pasa si no hay acuerdo y los plazos legales."
+        },
+        {
+          "medio": "IFM Noticias",
+          "enfoque": "Subraya que las posiciones siguen distantes en la semana decisiva."
+        }
+      ],
+      "coincidencias": "Las fechas del proceso: 9, 10, 15 y 30 de diciembre.",
+      "diferencias": "Las cifras que se citan como posición de sindicatos y gremios varían según el medio; no hay propuestas formales aún.",
+      "analisis": "Con inflación de 6,62 % y productividad estimada en 0,15 puntos según un medio regional, el piso técnico de la discusión ronda 6,8 %. La distancia con la propuesta sindical sugiere que el decreto es un escenario probable, aunque nada está decidido.",
+      "implicaciones": "Las áreas financieras deberían presupuestar varios escenarios de aumento y revisar contratos atados al mínimo.",
+      "que_vigilar": "Las cifras oficiales que presenten el 10 de diciembre centrales obreras, gremios y Gobierno.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Fechas clave de esta semana para negociación del salario mínimo 2027 en Colombia",
+          "url": "https://www.eltiempo.com/economia/finanzas-personales/las-fechas-clave-de-esta-semana-para-la-negociacion-del-salario-minimo-2027-en-colombia-se-conocera-dato-de-la-inflacion-del-mes-de-noviembre-3607725"
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "titulo": "Salario mínimo 2027 en Colombia: cuándo se define el aumento y qué pasa si no hay acuerdo",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-2027-en-colombia-cuando-se-define-el-aumento-y-que-pasa-si-no-hay-acuerdo-en-la-mesa/"
+        },
+        {
+          "medio": "IFM Noticias",
+          "titulo": "Salario mínimo 2027 entra en su semana decisiva con posiciones aún distantes",
+          "url": "https://ifmnoticias.com/economicas/salario-minimo-2027-entra-en-su-semana-decisiva-con-posiciones-aun-distantes/"
+        }
+      ]
+    },
+    {
+      "titulo": "Diésel en la Ley de Rescate: Gobierno, Congreso y Centro Democrático se cruzan responsabilidades; plenarias desde el 14",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "El texto aprobado en primer debate elimina de forma gradual el subsidio al ACPM entre marzo de 2027 y septiembre de 2028, con alzas mensuales de $465 por galón, según Infobae. El Gobierno sostiene que esa medida no fue propuesta suya sino incluida en el Congreso, según El Tiempo y Valora Analitik. Cambio reporta que Gobierno y Centro Democrático se culpan mutuamente. Según El Heraldo, Álvaro Uribe anunció que su partido promoverá un diálogo entre transportadores, Congreso y Gobierno. Las plenarias empezarían el 14 de diciembre, según La FM e Infobae.",
+      "por_que_importa": "El diésel mueve la carga del país: un alza afecta costos logísticos y precios de alimentos. La ley es además la pieza central del plan fiscal.",
+      "perspectivas": [
+        {
+          "medio": "Cambio",
+          "enfoque": "Encuadra el tema como una disputa política por la autoría del fin del subsidio."
+        },
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Recoge la versión del Gobierno de que la medida vino del Congreso."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Pone el foco en el rechazo de camioneros y el efecto sobre la canasta familiar."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Destaca la propuesta de mediación del Centro Democrático."
+        }
+      ],
+      "coincidencias": "Que la medida está en el texto aprobado en primer debate y que genera rechazo del transporte de carga.",
+      "diferencias": "Quién propuso la medida: el Gobierno dice que fue el Congreso; otros actores atribuyen responsabilidad al Ejecutivo, según Cambio.",
+      "analisis": "El subsidio al diésel es costoso para las finanzas públicas, pero su retiro tiene alto costo político y gremial. La pelea por la autoría sugiere que el punto podría modificarse en plenarias. No se verificó la convocatoria de un paro camionero.",
+      "implicaciones": "Empresas con flotas o cadenas de suministro deben modelar alzas graduales del ACPM desde marzo de 2027 y vigilar el riesgo de protestas.",
+      "que_vigilar": "Radicación de la ponencia para plenarias (prevista hacia el 11 de diciembre), reunión de la ministra de Transporte con gremios y el debate del 14.",
+      "fuentes": [
+        {
+          "medio": "Cambio",
+          "titulo": "Alza del diésel en la Ley de Rescate: gobierno De la Espriella y Centro Democrático se culpan por el fin del subsidio al ACPM",
+          "url": "https://cambiocolombia.com/poder/articulo/2026/12/desmonte-subsidio-acpm-aumento-precio-diesel-ley-rescate-economico"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Fin del subsidio al diésel: Gobierno afirma que no fue su propuesta, sino que fue incluida por el Congreso",
+          "url": "https://www.eltiempo.com/amp/economia/finanzas-personales/fin-del-subsidio-al-diesel-gobierno-afirma-que-no-fue-su-propuesta-sino-que-fue-incluida-por-el-congreso-en-la-ley-de-rescate-fiscal-3607301"
+        },
+        {
+          "medio": "Valora Analitik",
+          "titulo": "Precio del diésel en Colombia: Gobierno De la Espriella responde a reclamos de camioneros",
+          "url": "https://www.valoraanalitik.com/precio-del-diesel-en-colombia-gobierno-de-la-espriella-responde-a-reclamos-de-camioneros/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "Uribe anuncia que el CD promoverá diálogo entre transportadores, Congreso y Gobierno",
+          "url": "https://www.elheraldo.co/politica/2026/12/07/uribe-anuncia-que-el-cd-promovera-dialogo-entre-transportadores-congreso-y-gobierno-por-discusion-sobre-alza-del-diesel/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Ley de Rescate Fiscal se definiría el lunes 14 de diciembre en la plenaria del Congreso",
+          "url": "https://www.infobae.com/colombia/2026/12/05/ley-de-rescate-fiscal-se-definiria-el-lunes-14-de-diciembre-en-la-plenaria-del-congreso-no-veo-sesionando-mas-alla-del-18/"
+        }
+      ]
+    },
+    {
+      "titulo": "Embalses cerca de 73,5 % y aportes de agua en mínimos: sigue la alerta energética por El Niño",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "Según El Colombiano, los embalses cerraron noviembre con los menores aportes hídricos desde 1982 mientras la demanda marcó récord. Reportes ubican el nivel agregado en torno a 73,5 % a inicios de diciembre, por debajo de la meta preventiva de 80 %. No hay anuncio oficial de racionamiento; XM advierte riesgos si no se cumple la generación térmica requerida.",
+      "por_que_importa": "Un déficit de energía en el primer trimestre de 2027 afectaría a la industria y elevaría precios en bolsa.",
+      "perspectivas": [
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Enfatiza el récord histórico de bajos aportes y la demanda récord."
+        },
+        {
+          "medio": "La FM",
+          "enfoque": "Presenta las advertencias de XM sobre El Niño y el nivel de embalses."
+        }
+      ],
+      "coincidencias": "Que el riesgo es real pero no hay racionamiento decretado.",
+      "diferencias": "Las cifras exactas de embalses y de generación térmica requerida varían según la fecha de corte y la fuente.",
+      "analisis": "Diciembre y enero son el tramo crítico según XM. El margen depende de las térmicas y del gas importado, ambos más caros.",
+      "implicaciones": "Las empresas intensivas en energía deberían revisar contratos, planes de contingencia y eficiencia.",
+      "que_vigilar": "Boletines diarios de XM y cualquier medida del Ministerio de Minas.",
+      "fuentes": [
+        {
+          "medio": "El Colombiano",
+          "titulo": "Embalses cerraron noviembre con los menores aportes de agua desde 1982, mientras demanda de energía marcó récord",
+          "url": "https://www.elcolombiano.com/negocios/embalses-colombia-minimos-1982-demanda-energia-record-PA44334931"
+        },
+        {
+          "medio": "La FM",
+          "titulo": "¿Hay riesgo para el suministro de energía en Colombia? XM advierte por los bajos niveles de los embalses",
+          "url": "https://www.lafm.com.co/economia/embalses-energia-colombia-alerta-xm-fenomeno-el-nino-418971"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "La Fed decide hoy: se espera una segunda alza de 2026 bajo Warsh, pese a la presión de Trump",
+      "categoria": "Economía EE. UU.",
+      "importancia": 5,
+      "resumen": "La Reserva Federal anuncia su decisión a las 2 p. m. (hora del Este) y Kevin Warsh habla a las 2:30. Según AP, se espera un alza de un cuarto de punto. El presidente Trump pidió en Truth Social un recorte sustancial. Según reportes, el gobernador Christopher Waller llegó a plantear un alza de medio punto.",
+      "por_que_importa": "Las tasas de EE. UU. mueven el dólar, el costo de la deuda externa colombiana y los flujos hacia emergentes.",
+      "perspectivas": [
+        {
+          "medio": "PBS NewsHour",
+          "enfoque": "Se centra en la rueda de prensa de Warsh como evento clave."
+        },
+        {
+          "medio": "World Today News",
+          "enfoque": "Encuadra la decisión como un pulso entre la Fed y el presidente Trump."
+        }
+      ],
+      "coincidencias": "Un alza de 25 puntos básicos es el escenario base.",
+      "diferencias": "Unos destacan la independencia de la Fed; otros, la tensión política con la Casa Blanca.",
+      "analisis": "El mercado ya descuenta el alza; la sorpresa estaría en el tono sobre 2027. Según Goldman Sachs, citado por la prensa, el mensaje importa más que la decisión.",
+      "implicaciones": "Un tono duro tendería a fortalecer el dólar frente al peso; uno moderado podría dar alivio a la TRM.",
+      "que_vigilar": "Proyecciones de tasas de la Fed (gráfico de puntos) y el dato de inflación de EE. UU. del 10 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "PBS NewsHour",
+          "titulo": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+          "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2"
+        },
+        {
+          "medio": "World Today News",
+          "titulo": "Fed Faces Rate Hike Decision as Trump Demands Cuts",
+          "url": "https://www.world-today-news.com/fed-faces-rate-hike-decision-as-trump-demands-cuts/"
+        }
+      ]
+    },
+    {
+      "titulo": "Ataque a un metanero catarí en Ormuz y nuevas sanciones de EE. UU. al petróleo iraní",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Catar acusó a Irán de atacar su buque de GNL Umm Slal en el estrecho de Ormuz; Nakilat dijo que no hubo heridos pero sí daños. La Armada iraní dio otra versión: un buque se incendió tras chocar con una mina en zona restringida. El Tesoro de EE. UU. anunció sanciones contra una red de comercio de petróleo iraní, 11 personas, dos tanqueros y 22 entidades. CNBC reporta además un ataque hutí contra una torre en Riad que dejó 13 heridos.",
+      "por_que_importa": "Ormuz es paso clave de crudo y gas; cada incidente presiona el precio del petróleo, que afecta ingresos fiscales y costos en Colombia.",
+      "perspectivas": [
+        {
+          "medio": "Euronews",
+          "enfoque": "Lo enmarca en la nueva realidad de seguridad que proyectan los países del Golfo."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Enfatiza el efecto sobre el petróleo y la escalada de sanciones."
+        },
+        {
+          "medio": "Arab News",
+          "enfoque": "Destaca la condena saudí y del Golfo y la exigencia a Irán de detener los ataques."
+        }
+      ],
+      "coincidencias": "Que el buque catarí resultó dañado y que EE. UU. endurece sanciones.",
+      "diferencias": "La autoría del daño: Catar culpa a Irán; Teherán habla de una mina.",
+      "analisis": "El ataque complica la mediación de Catar entre Irán y EE. UU. y prolonga la prima de riesgo en energía.",
+      "implicaciones": "Volatilidad en Brent y en fletes; importadores de combustibles y gas deben cubrir riesgos.",
+      "que_vigilar": "Respuesta de Catar y del Golfo, y cualquier cambio en el bloqueo naval de EE. UU. a puertos iraníes.",
+      "fuentes": [
+        {
+          "medio": "Euronews",
+          "titulo": "Iran strikes Qatari tanker as Gulf states project new regional security reality",
+          "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+          "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
+        },
+        {
+          "medio": "Arab News",
+          "titulo": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
+          "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3015623"
+        }
+      ]
+    },
+    {
+      "titulo": "EE. UU. corre contra el plazo del 11 de diciembre para evitar un cierre del Gobierno",
+      "categoria": "Política EE. UU.",
+      "importancia": 4,
+      "resumen": "La financiación federal vence el 11 de diciembre. La Cámara presentó un proyecto de corto plazo hasta mediados de marzo, según NBC News. La disputa central es el financiamiento de la guerra con Irán: un grupo de demócratas condiciona sus votos a una autorización de guerra del Congreso, y los republicanos buscan más fondos militares. Según la prensa, Trump advirtió que un cierre forzaría a suspender ayuda exterior, incluida la de Ucrania.",
+      "por_que_importa": "Un cierre retrasaría datos económicos de EE. UU. y añadiría incertidumbre a los mercados.",
+      "perspectivas": [
+        {
+          "medio": "NBC News",
+          "enfoque": "Se enfoca en las dos vías legislativas para evitar el cierre."
+        },
+        {
+          "medio": "The Hill",
+          "enfoque": "Destaca que las probabilidades de cierre suben y la fragilidad del acuerdo sobre Irán."
+        }
+      ],
+      "coincidencias": "El plazo y que el nudo es Irán.",
+      "diferencias": "Las estimaciones de probabilidad de cierre varían entre medios.",
+      "analisis": "Los cierres recientes han sido en su mayoría cortos, pero este mezcla presupuesto con política de guerra, lo que complica un acuerdo.",
+      "implicaciones": "Más volatilidad en bonos y dólar a fin de semana; posible retraso de cifras oficiales.",
+      "que_vigilar": "Votaciones en Cámara y Senado antes del viernes 11.",
+      "fuentes": [
+        {
+          "medio": "NBC News",
+          "titulo": "House releases short-term bill to avert a holiday shutdown",
+          "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+        },
+        {
+          "medio": "The Hill",
+          "titulo": "Dec. 11 shutdown deadline nears as lawmakers debate funding priorities",
+          "url": "https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/"
+        }
+      ]
+    },
+    {
+      "titulo": "Alemania: la AfD gobierna por primera vez un estado, Sajonia-Anhalt",
+      "categoria": "Europa",
+      "importancia": 4,
+      "resumen": "El parlamento de Sajonia-Anhalt eligió el 8 de diciembre a Ulrich Siegmund, de la AfD, como primer ministro del estado, en segunda vuelta tras perder la primera por un voto. Según Foreign Policy, el voto secreto permitió que al menos cinco legisladores de otros partidos rompieran el llamado cordón sanitario. Es el primer gobierno de extrema derecha en un estado alemán desde la Segunda Guerra Mundial, según la prensa.",
+      "por_que_importa": "Señala un cambio político en la mayor economía de Europa, con efectos en la estabilidad del gobierno de Friedrich Merz.",
+      "perspectivas": [
+        {
+          "medio": "The Washington Post",
+          "enfoque": "Lo presenta como un avance histórico de la extrema derecha."
+        },
+        {
+          "medio": "Euronews",
+          "enfoque": "Subraya las protestas y el golpe para el canciller Merz."
+        },
+        {
+          "medio": "Foreign Policy",
+          "enfoque": "Se enfoca en la ruptura del cordón sanitario y en la clasificación de la rama regional como extremista por la inteligencia alemana."
+        }
+      ],
+      "coincidencias": "El resultado de la votación y su carácter inédito.",
+      "diferencias": "El énfasis va del impacto en la política nacional al debate sobre el extremismo.",
+      "analisis": "La AfD ganó la elección de septiembre con 43,8 %, sin mayoría absoluta. Sus partidarios lo ven como respeto al voto; sus opositores, como un riesgo institucional, según la cobertura.",
+      "implicaciones": "Para empresas con nexos en Alemania, más incertidumbre política regional; el efecto de mercado inmediato es limitado.",
+      "que_vigilar": "Conformación del gabinete y reacción del Gobierno federal.",
+      "fuentes": [
+        {
+          "medio": "The Washington Post",
+          "titulo": "In far-right breakthrough, Germany's AfD wins control of a regional government",
+          "url": "https://www.washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/"
+        },
+        {
+          "medio": "Euronews",
+          "titulo": "Far-right AfD's Ulrich Siegmund wins election as premier in German state of Saxony-Anhalt",
+          "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+        },
+        {
+          "medio": "Foreign Policy",
+          "titulo": "Germany's Far-Right AfD Takes Power in Saxony-Anhalt",
+          "url": "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Wall Street rebotó el martes tras dos días de caídas, liderado por tecnología, a la espera de la Fed. El petróleo cortó tres días de pérdidas por las tensiones en Ormuz y nuevas sanciones a Irán. El peso se fortaleció: la TRM vigente para el 8 y 9 de diciembre es $3.490,52, casi 1 % menos que la anterior. La inflación de noviembre complica cualquier recorte del BanRep en diciembre. El tono de Warsh hoy marcará el dólar en los próximos días.",
+  "agenda": [
+    "Hoy, 9 de diciembre: decisión de la Fed (2 p. m. ET) y rueda de prensa de Warsh; mesa del salario mínimo analiza indicadores.",
+    "10 de diciembre: inflación de EE. UU.; propuestas formales de salario mínimo.",
+    "11 de diciembre: vence la financiación del Gobierno de EE. UU.; radicación prevista de la ponencia de la Ley de Rescate.",
+    "14 de diciembre: inicio previsto de plenarias de la Ley de Rescate.",
+    "15 de diciembre: plazo para un acuerdo sobre el salario mínimo.",
+    "18 de diciembre: decisión de tasas del BanRep."
+  ],
+  "balance_cobertura": "La cobertura colombiana se concentró en inflación, salario mínimo y diésel; hubo poca información verificable sobre orden público y empresas para este día, por lo que la sección Colombia tiene cuatro temas. No se confirmó la convocatoria de un paro camionero. Las cifras de los aumentos del diésel varían entre medios; se usa la de Infobae ($465 mensuales). Los cierres de petróleo y oro provienen de reportes de mercado secundarios, no de la bolsa directamente. No se encontró un cierre confiable del café, del COLCAP ni del dólar en el mercado colombiano para el 8 de diciembre (festivo en Colombia), por lo que se omitieron. El resultado de la Fed no se conocía al cierre de esta edición. En la cobertura de Irán, las versiones de Catar e Irán sobre el ataque al metanero son contradictorias y se presentan ambas.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3490.52,
+      "variacion_pct": -0.93,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 8–9 dic",
+      "fuente": "Superfinanciera (vía El Comercio / Colombia.com)"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.75,
+      "variacion_pct": 0.96,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 8 dic",
+      "fuente": "Reportes de mercado (The Circuitry)"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 82.29,
+      "variacion_pct": 0.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 8 dic",
+      "fuente": "Reportes de mercado (The Circuitry)"
+    },
+    {
+      "id": "oro",
+      "nombre": "Oro (futuros feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/oz",
+      "decimales": 2,
+      "valor": 3797.1,
+      "variacion_pct": 0.3,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 8 dic",
+      "fuente": "Reportes de mercado"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7257.08,
+      "variacion_pct": 0.48,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 8 dic",
+      "fuente": "AP / CNBC"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24026.1,
+      "variacion_pct": 0.84,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 8 dic",
+      "fuente": "AP / CNBC"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50738.8,
+      "variacion_pct": 0.63,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 8 dic",
+      "fuente": "AP / CNBC"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "3,75 %–4,00 %",
+      "fecha_dato": "Decisión del 28 oct 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
+      "comentario": "Próxima decisión el 9 de diciembre. Las minutas de octubre y el gobernador Waller apuntan a una posible alza; las probabilidades de mercado citadas varían según la fuente."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "CUT propone 38,5 %; escenarios técnicos entre 8 % y 10 %."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "+0,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+      "comentario": "Subyacente +0,3 %; ambos por encima de lo esperado. Sin tasa anual oficial."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "73,73 %",
+      "fecha_dato": "3 dic 2026",
+      "fuente": "MinEnergía (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/colombia-inicia-desde-hoy-modo-ahorro-de-energia-por-tension-bajaran-el-voltaje-para-gestionar-la-demanda-3606622",
+      "comentario": "Desde el 3 de diciembre se reduce el voltaje de las redes para gestionar la demanda; diciembre y enero, meses más críticos."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 23,
+    "medios": [
+      {
+        "medio": "Infobae",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "La FM",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Euronews",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Nuevo Siglo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg Línea",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "IFM Noticias",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Cambio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Valora Analitik",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Colombiano",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "PBS NewsHour",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "World Today News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Arab News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Hill",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Washington Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Foreign Policy",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
