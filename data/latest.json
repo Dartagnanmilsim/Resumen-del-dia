@@ -1,86 +1,139 @@
 {
-  "fecha": "2026-12-09",
-  "generado": "2026-12-09T10:40:13.979527Z",
+  "fecha": "2026-12-10",
+  "generado": "2026-12-10T10:39:27.707352Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "Con la inflación en 6,62 %, la Fed decide hoy un alza de tasas mientras en Colombia arranca la semana clave del salario mínimo y sigue la pelea por el diésel en la Ley de Rescate.",
+  "titular_del_dia": "De la Espriella frena el fin de los subsidios al diésel y al SOAT y abre un hueco en la Ley de Rescate, mientras la Fed sube tasas y anticipa más alzas en 2027.",
   "lo_esencial": [
-    "La inflación de noviembre subió a 6,62 %, la más alta desde julio de 2024 (DANE).",
-    "La mesa del salario mínimo analiza hoy indicadores; las propuestas formales llegan el 10 y el primer plazo vence el 15.",
-    "Gobierno y Congreso se culpan por el fin gradual del subsidio al diésel; plenarias de la Ley de Rescate desde el 14.",
-    "La Fed anuncia hoy su decisión; el mercado espera un alza de un cuarto de punto.",
-    "Catar acusa a Irán de atacar un metanero en Ormuz; EE. UU. suma sanciones al petróleo iraní.",
-    "La TRM bajó a $3.490,52; Wall Street rebotó y el Brent volvió a $90,75."
+    "El presidente descartó desmontar los subsidios al ACPM y al SOAT; analistas advierten un menor recaudo de la Ley de Rescate.",
+    "Bombardeo contra el Clan del Golfo en Valdivia (Antioquia): balances preliminares de 10 a 20 muertos.",
+    "Hoy se presentan las propuestas formales de salario mínimo para 2027; el plazo de acuerdo vence el 15.",
+    "La Fed subió tasas a 4,00 %–4,25 % y proyecta unas dos alzas más en 2027.",
+    "La Cámara de EE. UU. aprobó una prórroga presupuestal; el Senado sigue trabado por Irán antes del plazo del viernes.",
+    "La TRM baja a $3.486,37; Wall Street cerró plano y el Brent rondó US$90."
   ],
   "colombia": [
     {
-      "titulo": "La inflación sube a 6,62 % en noviembre, la más alta desde julio de 2024",
-      "categoria": "Economía",
+      "titulo": "De la Espriella descarta desmontar los subsidios al diésel y al SOAT en la Ley de Rescate",
+      "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "El DANE informó el 7 de diciembre que la inflación anual llegó a 6,62 % en noviembre, frente a 6,30 % en octubre. La variación mensual fue 0,37 % y la acumulada del año, 6,33 %. Restaurantes y hoteles (9,65 %) y alimentos (8,27 %) lideraron las alzas. Según reportes de prensa, el dato superó lo que esperaba el mercado.",
-      "por_que_importa": "Es la referencia principal para el salario mínimo de 2027, los arriendos y muchos contratos indexados. También pesa en la decisión del Banco de la República del 18 de diciembre.",
+      "resumen": "El presidente Abelardo de la Espriella anunció el 9 de diciembre, en un video y desde Pasto, que su Gobierno no respaldará eliminar el subsidio al ACPM ni el descuento del 50 % en el SOAT de motos, medidas incluidas en el texto aprobado en primer debate. Según El Heraldo, la senadora Norma Hurtado anunció una proposición para eliminar el artículo del diésel. Según Infobae, el Gobierno convocará una mesa técnica de 90 días con transportadores. Las plenarias están previstas desde el 14 de diciembre.",
+      "por_que_importa": "Despeja por ahora el riesgo de alza del diésel para el transporte de carga, pero reduce el recaudo esperado de la ley y presiona las cuentas fiscales.",
       "perspectivas": [
         {
           "medio": "Infobae",
-          "enfoque": "Lo conecta de inmediato con la negociación del salario mínimo de 2027."
+          "enfoque": "Resalta la frase presidencial \"No va\" y el alivio para camioneros y motociclistas."
         },
         {
-          "medio": "La FM",
-          "enfoque": "Destaca la cifra anual y su comparación con octubre."
+          "medio": "La Silla Vacía",
+          "enfoque": "Lo encuadra como una concesión ante impuestos impopulares que deja \"cojo\" el rescate fiscal."
         },
         {
-          "medio": "El Nuevo Siglo",
-          "enfoque": "Enfatiza que la inflación volvió a subir y se aleja de la meta del 3 %."
+          "medio": "Portafolio",
+          "enfoque": "Lo presenta como otra reversa de un punto de la Ley de Rescate."
+        },
+        {
+          "medio": "La República",
+          "enfoque": "En su editorial sostiene que el problema central es la inflación, no la ayuda al diésel."
         }
       ],
-      "coincidencias": "Todos reportan 6,62 % anual y la aceleración frente a octubre.",
-      "diferencias": "Unos medios la leen en clave laboral (salario mínimo); otros en clave de política monetaria y costo de vida.",
-      "analisis": "La inflación se mueve en dirección contraria a la meta del BanRep. Con alimentos y servicios al alza, la presión es persistente y no solo de un rubro. El dato reduce el margen para que el Emisor baje tasas pronto.",
-      "implicaciones": "Las empresas deben prever ajustes salariales y de contratos indexados por encima de 6,6 %. El costo del crédito probablemente seguirá alto en el corto plazo.",
-      "que_vigilar": "Decisión del BanRep el 18 de diciembre y el dato de diciembre, que se publica en enero.",
+      "coincidencias": "Que el Gobierno no apoyará el fin de ambos subsidios y que la decisión final está en el Congreso.",
+      "diferencias": "Quién propuso el desmonte: la ministra de Transporte dice que no estaba en el proyecto original; La Silla Vacía y La República atribuyen la idea a técnicos de Hacienda.",
+      "analisis": "Según La Silla Vacía, con cálculos de Corficolombiana y Anif, el subsidio al diésel cuesta entre $13 y $14 billones al año, y el déficit podría acercarse a 3,4 % del PIB en 2028 si se mantienen ambos beneficios. El Gobierno no ha publicado una cifra oficial del recaudo que se pierde.",
+      "implicaciones": "Menos presión de costos logísticos en 2027; más riesgo fiscal, que puede reflejarse en las tasas de los TES y en la percepción de calificadoras.",
+      "que_vigilar": "Ponencia para plenarias, cifra de Hacienda sobre el recaudo final y reacción de calificadoras.",
       "fuentes": [
         {
           "medio": "Infobae",
-          "titulo": "Salario mínimo de 2027: el Dane reveló el dato de inflación de noviembre de 2026",
-          "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/"
+          "titulo": "Abelardo de la Espriella confirmó que no se desmontarán los subsidios al diésel y al Soat en la Ley de Rescate Económico: \"No va\"",
+          "url": "https://www.infobae.com/colombia/2026/12/09/abelardo-de-la-espriella-confirmo-que-no-se-desmontaran-los-subsidios-al-diesel-y-al-soat-en-la-ley-de-rescate-economico-no-va/"
         },
         {
-          "medio": "La FM",
-          "titulo": "Inflación en Colombia llegó a 6,62 % en noviembre",
-          "url": "https://www.lafm.com.co/economia/inflacion-colombia-noviembre-2026-419536"
+          "medio": "La Silla Vacía",
+          "titulo": "De la Espriella cede ante impuestos impopulares y deja el rescate fiscal cojo",
+          "url": "https://www.lasillavacia.com/silla-nacional/de-la-espriella-cede-ante-impuestos-impopulares-y-deja-el-rescate-fiscal-cojo/"
         },
         {
-          "medio": "El Nuevo Siglo",
-          "titulo": "Inflación en Colombia subió en noviembre y llegó al 6,62% anual",
-          "url": "https://www.elnuevosiglo.com.co/economia/inflacion-en-colombia-subio-en-noviembre-y-llego-al-662-anual"
+          "medio": "Portafolio",
+          "titulo": "'El desmonte de los subsidios al diésel y al Soat no va': De la Espriella reversa otro punto de su Ley de Rescate",
+          "url": "https://www.portafolio.co/economia/impuestos/el-desmonte-de-los-subsidios-al-diesel-y-al-soat-no-va-de-la-espriella-reversa-otro-punto-de-su-ley-de-rescate-507984"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "De la Espriella descarta eliminar subsidios al diésel y al SOAT en la Ley de Rescate Fiscal",
+          "url": "https://elheraldo.co/economia/2026/12/09/mi-gobierno-no-va-a-desmontar-los-subsidios-a-las-clases-populares-adle-sobre-la-ley-de-rescate-economico"
+        },
+        {
+          "medio": "La República",
+          "titulo": "El problema es la inflación, no la ayuda al diésel",
+          "url": "https://larepublica.co/opinion/editorial/el-problema-es-la-inflacion-no-la-ayuda-al-diesel-4543194"
         }
       ]
     },
     {
-      "titulo": "Salario mínimo 2027: la mesa analiza hoy indicadores; propuestas formales el 10 de diciembre",
+      "titulo": "Bombardeo contra el Clan del Golfo en Valdivia (Antioquia): cifras preliminares de entre 10 y 20 muertos",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "El presidente De la Espriella anunció un bombardeo de la Fuerza Aérea contra un \"objetivo narcoterrorista de alto valor\" en zona rural de Valdivia, en el límite con Ituango. El gobernador Andrés Julián Rendón habló de entre 10 y 12 muertos; Telemedellín reportó al menos 13 e Infobae, citando a Europa Press, al menos 20. Medios mencionan a alias 'Macho Viejo' y alias 'Mike' entre los posibles muertos, sin confirmación oficial.",
+      "por_que_importa": "Marca la línea de seguridad del Gobierno y puede tener efectos en la región de Hidroituango y en la dinámica del conflicto en Antioquia.",
+      "perspectivas": [
+        {
+          "medio": "Cambio",
+          "enfoque": "Destaca la cifra del gobernador y el anuncio presidencial."
+        },
+        {
+          "medio": "Telemedellín",
+          "enfoque": "Enfatiza el balance de al menos 13 muertos y la presencia de disidencias."
+        },
+        {
+          "medio": "Infobae (Europa Press)",
+          "enfoque": "Reporta la cifra más alta, al menos 20, y los posibles cabecillas."
+        }
+      ],
+      "coincidencias": "La ubicación, el objetivo (Clan del Golfo) y que el balance es preliminar.",
+      "diferencias": "El número de muertos varía entre 10 y 20 según la fuente; no hay balance oficial detallado.",
+      "analisis": "Los bombardeos son una herramienta legal pero discutida en Colombia por el riesgo de víctimas no combatientes. Hasta ahora no hay reportes verificados de ese tipo en esta operación.",
+      "implicaciones": "Empresas con operaciones en el norte de Antioquia deberían revisar protocolos de seguridad ante posibles retaliaciones.",
+      "que_vigilar": "Balance oficial del Ministerio de Defensa e identificación de los muertos.",
+      "fuentes": [
+        {
+          "medio": "Cambio",
+          "titulo": "Bombardeo en Antioquia: gobernador reportó entre 10 y 12 muertos del Clan del Golfo",
+          "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/de-la-espriella-anuncio-bombardeo-en-valdivia-gobernador-reporto-entre-10-y-12-abatidos"
+        },
+        {
+          "medio": "Telemedellín",
+          "titulo": "Confirman al menos 13 abatidos en bombardeo militar contra el Clan del Golfo y disidencias en Valdivia",
+          "url": "https://telemedellin.tv/al-menos-13-abatidos-bombardeo-militar-valdivia/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Al menos 20 muertos del Clan del Golfo en un bombardeo del Ejército en el norte de Colombia",
+          "url": "https://www.infobae.com/america/agencias/2026/12/09/al-menos-20-muertos-del-clan-del-golfo-en-un-bombardeo-del-ejercito-en-el-norte-de-colombia/"
+        }
+      ]
+    },
+    {
+      "titulo": "Salario mínimo 2027: hoy se presentan propuestas formales, con inflación de 6,62 % como referencia",
       "categoria": "Laboral",
       "importancia": 4,
-      "resumen": "Según el cronograma reportado por El Tiempo y Bloomberg Línea, la mesa de concertación revisa el 9 de diciembre los datos de inflación y las perspectivas macro; el 10 se presentan las propuestas y el 15 vence el primer plazo legal para un acuerdo. Si no hay acuerdo, el Gobierno debe decretar el aumento antes del 30 de diciembre. Según reportes, la CUT planteó un alza de 38,5 %, mientras proyecciones empresariales y técnicas se ubican entre 8 % y 9,5 %.",
-      "por_que_importa": "El salario mínimo de $1.750.905 es la base de nómina de muchas empresas y de pagos indexados como multas y tarifas.",
+      "resumen": "Según el cronograma reportado por El Tiempo, el 10 de diciembre gremios, centrales obreras y Gobierno presentan sus propuestas formales de aumento. El 15 vence el primer plazo para un acuerdo. Las posiciones públicas previas van de 7 % a 9,5 % entre gremios y 38,5 % de la CUT, según La República. La inflación de noviembre fue 6,62 %.",
+      "por_que_importa": "Define la base de nómina de 2027 y muchos pagos indexados al mínimo, que hoy es $1.750.905.",
       "perspectivas": [
         {
           "medio": "El Tiempo",
           "enfoque": "Presenta el calendario de la semana y el papel del dato de inflación."
         },
         {
-          "medio": "Bloomberg Línea",
-          "enfoque": "Explica qué pasa si no hay acuerdo y los plazos legales."
-        },
-        {
-          "medio": "IFM Noticias",
-          "enfoque": "Subraya que las posiciones siguen distantes en la semana decisiva."
+          "medio": "La República",
+          "enfoque": "Subraya la amplitud de la brecha entre propuestas, de 7 % a 38,5 %."
         }
       ],
-      "coincidencias": "Las fechas del proceso: 9, 10, 15 y 30 de diciembre.",
-      "diferencias": "Las cifras que se citan como posición de sindicatos y gremios varían según el medio; no hay propuestas formales aún.",
-      "analisis": "Con inflación de 6,62 % y productividad estimada en 0,15 puntos según un medio regional, el piso técnico de la discusión ronda 6,8 %. La distancia con la propuesta sindical sugiere que el decreto es un escenario probable, aunque nada está decidido.",
-      "implicaciones": "Las áreas financieras deberían presupuestar varios escenarios de aumento y revisar contratos atados al mínimo.",
-      "que_vigilar": "Las cifras oficiales que presenten el 10 de diciembre centrales obreras, gremios y Gobierno.",
+      "coincidencias": "Las fechas y que las posiciones están muy distantes.",
+      "diferencias": "Las cifras citadas como posición empresarial varían entre 7 % y 9,5 % según el gremio y el medio.",
+      "analisis": "La inflación de 6,62 % fija un piso de discusión alto. Con la brecha actual, un decreto antes del 30 de diciembre es un escenario posible.",
+      "implicaciones": "Las empresas deben presupuestar escenarios entre 7 % y 10 % y revisar contratos atados al mínimo.",
+      "que_vigilar": "Las cifras que cada parte presente hoy y si el Gobierno fija una posición propia.",
       "fuentes": [
         {
           "medio": "El Tiempo",
@@ -88,275 +141,218 @@
           "url": "https://www.eltiempo.com/economia/finanzas-personales/las-fechas-clave-de-esta-semana-para-la-negociacion-del-salario-minimo-2027-en-colombia-se-conocera-dato-de-la-inflacion-del-mes-de-noviembre-3607725"
         },
         {
-          "medio": "Bloomberg Línea",
-          "titulo": "Salario mínimo 2027 en Colombia: cuándo se define el aumento y qué pasa si no hay acuerdo",
-          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-2027-en-colombia-cuando-se-define-el-aumento-y-que-pasa-si-no-hay-acuerdo-en-la-mesa/"
-        },
-        {
-          "medio": "IFM Noticias",
-          "titulo": "Salario mínimo 2027 entra en su semana decisiva con posiciones aún distantes",
-          "url": "https://ifmnoticias.com/economicas/salario-minimo-2027-entra-en-su-semana-decisiva-con-posiciones-aun-distantes/"
+          "medio": "La República",
+          "titulo": "Salario mínimo entra a discusión con posibles aumentos de entre 7% a 38,5%",
+          "url": "https://www.larepublica.co/economia/salario-minimo-entra-a-discusion-con-posibles-aumentos-de-entre-7-a-38-5-4529884"
         }
       ]
     },
     {
-      "titulo": "Diésel en la Ley de Rescate: Gobierno, Congreso y Centro Democrático se cruzan responsabilidades; plenarias desde el 14",
-      "categoria": "Política fiscal",
-      "importancia": 5,
-      "resumen": "El texto aprobado en primer debate elimina de forma gradual el subsidio al ACPM entre marzo de 2027 y septiembre de 2028, con alzas mensuales de $465 por galón, según Infobae. El Gobierno sostiene que esa medida no fue propuesta suya sino incluida en el Congreso, según El Tiempo y Valora Analitik. Cambio reporta que Gobierno y Centro Democrático se culpan mutuamente. Según El Heraldo, Álvaro Uribe anunció que su partido promoverá un diálogo entre transportadores, Congreso y Gobierno. Las plenarias empezarían el 14 de diciembre, según La FM e Infobae.",
-      "por_que_importa": "El diésel mueve la carga del país: un alza afecta costos logísticos y precios de alimentos. La ley es además la pieza central del plan fiscal.",
+      "titulo": "Salud: De la Espriella afirma que el déficit de la UPC de 2025 fue de $8 billones",
+      "categoria": "Salud",
+      "importancia": 3,
+      "resumen": "En un balance de medidas presentado el 9 de diciembre, el presidente afirmó que recibió \"un sistema de salud destruido\" y que el déficit de la Unidad de Pago por Capitación (UPC) de 2025 fue de $8 billones, según El Heraldo. El Gobierno presenta sus medidas como un rescate financiero del sistema.",
+      "por_que_importa": "La salud es uno de los mayores frentes de gasto y de riesgo fiscal; las deudas del sistema afectan a clínicas, proveedores y farmacéuticas.",
       "perspectivas": [
         {
-          "medio": "Cambio",
-          "enfoque": "Encuadra el tema como una disputa política por la autoría del fin del subsidio."
-        },
-        {
-          "medio": "El Tiempo",
-          "enfoque": "Recoge la versión del Gobierno de que la medida vino del Congreso."
+          "medio": "El Heraldo",
+          "enfoque": "Recoge el balance y las cifras del presidente."
         },
         {
           "medio": "Infobae",
-          "enfoque": "Pone el foco en el rechazo de camioneros y el efecto sobre la canasta familiar."
-        },
-        {
-          "medio": "El Heraldo",
-          "enfoque": "Destaca la propuesta de mediación del Centro Democrático."
+          "enfoque": "Enmarca el día dentro de una agenda presidencial que incluye seguridad y cooperación con EE. UU."
         }
       ],
-      "coincidencias": "Que la medida está en el texto aprobado en primer debate y que genera rechazo del transporte de carga.",
-      "diferencias": "Quién propuso la medida: el Gobierno dice que fue el Congreso; otros actores atribuyen responsabilidad al Ejecutivo, según Cambio.",
-      "analisis": "El subsidio al diésel es costoso para las finanzas públicas, pero su retiro tiene alto costo político y gremial. La pelea por la autoría sugiere que el punto podría modificarse en plenarias. No se verificó la convocatoria de un paro camionero.",
-      "implicaciones": "Empresas con flotas o cadenas de suministro deben modelar alzas graduales del ACPM desde marzo de 2027 y vigilar el riesgo de protestas.",
-      "que_vigilar": "Radicación de la ponencia para plenarias (prevista hacia el 11 de diciembre), reunión de la ministra de Transporte con gremios y el debate del 14.",
+      "coincidencias": "Que el Gobierno sitúa la crisis de la salud como herencia del gobierno anterior.",
+      "diferencias": "No se encontraron en la cobertura del día réplicas documentadas del gobierno anterior a la cifra de $8 billones.",
+      "analisis": "La cifra es del Gobierno y no fue contrastada en las fuentes del día con datos independientes; conviene tratarla como una afirmación oficial.",
+      "implicaciones": "Proveedores del sector salud deben vigilar pagos y posibles giros directos o ajustes de la UPC 2027.",
+      "que_vigilar": "Fijación de la UPC 2027 y detalle de las medidas anunciadas.",
       "fuentes": [
         {
-          "medio": "Cambio",
-          "titulo": "Alza del diésel en la Ley de Rescate: gobierno De la Espriella y Centro Democrático se culpan por el fin del subsidio al ACPM",
-          "url": "https://cambiocolombia.com/poder/articulo/2026/12/desmonte-subsidio-acpm-aumento-precio-diesel-ley-rescate-economico"
-        },
-        {
-          "medio": "El Tiempo",
-          "titulo": "Fin del subsidio al diésel: Gobierno afirma que no fue su propuesta, sino que fue incluida por el Congreso",
-          "url": "https://www.eltiempo.com/amp/economia/finanzas-personales/fin-del-subsidio-al-diesel-gobierno-afirma-que-no-fue-su-propuesta-sino-que-fue-incluida-por-el-congreso-en-la-ley-de-rescate-fiscal-3607301"
-        },
-        {
-          "medio": "Valora Analitik",
-          "titulo": "Precio del diésel en Colombia: Gobierno De la Espriella responde a reclamos de camioneros",
-          "url": "https://www.valoraanalitik.com/precio-del-diesel-en-colombia-gobierno-de-la-espriella-responde-a-reclamos-de-camioneros/"
-        },
-        {
           "medio": "El Heraldo",
-          "titulo": "Uribe anuncia que el CD promoverá diálogo entre transportadores, Congreso y Gobierno",
-          "url": "https://www.elheraldo.co/politica/2026/12/07/uribe-anuncia-que-el-cd-promovera-dialogo-entre-transportadores-congreso-y-gobierno-por-discusion-sobre-alza-del-diesel/"
+          "titulo": "\"Recibimos un sistema de salud destruido\": De la Espriella asegura que el déficit de la UPC de 2025 fue de $8 billones",
+          "url": "https://www.elheraldo.co/colombia/2026/12/09/estamos-rescatando-el-sistema-de-salud-de-la-espriella-presento-balance-de-medidas-de-su-gobierno/"
         },
         {
           "medio": "Infobae",
-          "titulo": "Ley de Rescate Fiscal se definiría el lunes 14 de diciembre en la plenaria del Congreso",
-          "url": "https://www.infobae.com/colombia/2026/12/05/ley-de-rescate-fiscal-se-definiria-el-lunes-14-de-diciembre-en-la-plenaria-del-congreso-no-veo-sesionando-mas-alla-del-18/"
-        }
-      ]
-    },
-    {
-      "titulo": "Embalses cerca de 73,5 % y aportes de agua en mínimos: sigue la alerta energética por El Niño",
-      "categoria": "Energía",
-      "importancia": 4,
-      "resumen": "Según El Colombiano, los embalses cerraron noviembre con los menores aportes hídricos desde 1982 mientras la demanda marcó récord. Reportes ubican el nivel agregado en torno a 73,5 % a inicios de diciembre, por debajo de la meta preventiva de 80 %. No hay anuncio oficial de racionamiento; XM advierte riesgos si no se cumple la generación térmica requerida.",
-      "por_que_importa": "Un déficit de energía en el primer trimestre de 2027 afectaría a la industria y elevaría precios en bolsa.",
-      "perspectivas": [
-        {
-          "medio": "El Colombiano",
-          "enfoque": "Enfatiza el récord histórico de bajos aportes y la demanda récord."
-        },
-        {
-          "medio": "La FM",
-          "enfoque": "Presenta las advertencias de XM sobre El Niño y el nivel de embalses."
-        }
-      ],
-      "coincidencias": "Que el riesgo es real pero no hay racionamiento decretado.",
-      "diferencias": "Las cifras exactas de embalses y de generación térmica requerida varían según la fecha de corte y la fuente.",
-      "analisis": "Diciembre y enero son el tramo crítico según XM. El margen depende de las térmicas y del gas importado, ambos más caros.",
-      "implicaciones": "Las empresas intensivas en energía deberían revisar contratos, planes de contingencia y eficiencia.",
-      "que_vigilar": "Boletines diarios de XM y cualquier medida del Ministerio de Minas.",
-      "fuentes": [
-        {
-          "medio": "El Colombiano",
-          "titulo": "Embalses cerraron noviembre con los menores aportes de agua desde 1982, mientras demanda de energía marcó récord",
-          "url": "https://www.elcolombiano.com/negocios/embalses-colombia-minimos-1982-demanda-energia-record-PA44334931"
-        },
-        {
-          "medio": "La FM",
-          "titulo": "¿Hay riesgo para el suministro de energía en Colombia? XM advierte por los bajos niveles de los embalses",
-          "url": "https://www.lafm.com.co/economia/embalses-energia-colombia-alerta-xm-fenomeno-el-nino-418971"
+          "titulo": "El Gobierno de De la Espriella afirmó que recuperó la confianza de Estados Unidos y busca una nueva etapa de cooperación en seguridad",
+          "url": "https://www.infobae.com/colombia/2026/12/09/el-gobierno-de-de-la-espriella-afirmo-que-recupero-la-confianza-de-estados-unidos-y-busca-una-nueva-etapa-de-cooperacion-en-seguridad-estas-son-sus-prioridades/"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "La Fed decide hoy: se espera una segunda alza de 2026 bajo Warsh, pese a la presión de Trump",
+      "titulo": "La Fed sube tasas a 4,00 %–4,25 % y anticipa más alzas en 2027",
       "categoria": "Economía EE. UU.",
       "importancia": 5,
-      "resumen": "La Reserva Federal anuncia su decisión a las 2 p. m. (hora del Este) y Kevin Warsh habla a las 2:30. Según AP, se espera un alza de un cuarto de punto. El presidente Trump pidió en Truth Social un recorte sustancial. Según reportes, el gobernador Christopher Waller llegó a plantear un alza de medio punto.",
-      "por_que_importa": "Las tasas de EE. UU. mueven el dólar, el costo de la deuda externa colombiana y los flujos hacia emergentes.",
+      "resumen": "La Reserva Federal subió su tasa un cuarto de punto, a un rango de 4,00 %–4,25 %, en decisión unánime, su segunda alza del año. La mediana de sus proyecciones ubica la tasa en 4,6 % a fines de 2027, lo que implica unas dos alzas más. Kevin Warsh dijo que la inflación \"se ha mantenido demasiado alta\" y que la decisión fue independiente de la presión del presidente Trump para recortar.",
+      "por_que_importa": "Tasas más altas en EE. UU. tienden a fortalecer el dólar y encarecer el financiamiento externo de Colombia.",
       "perspectivas": [
         {
-          "medio": "PBS NewsHour",
-          "enfoque": "Se centra en la rueda de prensa de Warsh como evento clave."
+          "medio": "CBS News",
+          "enfoque": "Destaca que la Fed subió pese a la presión de Trump por recortes."
         },
         {
-          "medio": "World Today News",
-          "enfoque": "Encuadra la decisión como un pulso entre la Fed y el presidente Trump."
+          "medio": "Al Jazeera",
+          "enfoque": "Lo presenta como la última decisión del año y su efecto global."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Se enfoca en la señal de dos alzas más en 2027 y la reacción del mercado."
         }
       ],
-      "coincidencias": "Un alza de 25 puntos básicos es el escenario base.",
-      "diferencias": "Unos destacan la independencia de la Fed; otros, la tensión política con la Casa Blanca.",
-      "analisis": "El mercado ya descuenta el alza; la sorpresa estaría en el tono sobre 2027. Según Goldman Sachs, citado por la prensa, el mensaje importa más que la decisión.",
-      "implicaciones": "Un tono duro tendería a fortalecer el dólar frente al peso; uno moderado podría dar alivio a la TRM.",
-      "que_vigilar": "Proyecciones de tasas de la Fed (gráfico de puntos) y el dato de inflación de EE. UU. del 10 de diciembre.",
+      "coincidencias": "El tamaño del alza y la señal de más endurecimiento.",
+      "diferencias": "Unos medios enfatizan el choque con la Casa Blanca; otros, las proyecciones y el mercado.",
+      "analisis": "La Fed prioriza controlar una inflación cercana a 3,7 %–3,8 %. Un ciclo de alzas prolongado reduce el margen del BanRep para bajar tasas.",
+      "implicaciones": "Presión al alza para el dólar y para las tasas de la deuda colombiana; el crédito seguirá caro.",
+      "que_vigilar": "Inflación de EE. UU. de noviembre (10 de diciembre) y decisión del BanRep (18 de diciembre).",
       "fuentes": [
         {
-          "medio": "PBS NewsHour",
-          "titulo": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
-          "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2"
+          "medio": "CBS News",
+          "titulo": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
         },
         {
-          "medio": "World Today News",
-          "titulo": "Fed Faces Rate Hike Decision as Trump Demands Cuts",
-          "url": "https://www.world-today-news.com/fed-faces-rate-hike-decision-as-trump-demands-cuts/"
+          "medio": "Al Jazeera",
+          "titulo": "US Federal Reserve raises interest rates in final meeting of the year",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Fed interest rate decision December 2026: Live updates",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+        },
+        {
+          "medio": "Reserva Federal",
+          "titulo": "Transcript of Chairman Warsh's Press Conference Opening Statement -- December 9, 2026",
+          "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
         }
       ]
     },
     {
-      "titulo": "Ataque a un metanero catarí en Ormuz y nuevas sanciones de EE. UU. al petróleo iraní",
-      "categoria": "Geopolítica",
-      "importancia": 5,
-      "resumen": "Catar acusó a Irán de atacar su buque de GNL Umm Slal en el estrecho de Ormuz; Nakilat dijo que no hubo heridos pero sí daños. La Armada iraní dio otra versión: un buque se incendió tras chocar con una mina en zona restringida. El Tesoro de EE. UU. anunció sanciones contra una red de comercio de petróleo iraní, 11 personas, dos tanqueros y 22 entidades. CNBC reporta además un ataque hutí contra una torre en Riad que dejó 13 heridos.",
-      "por_que_importa": "Ormuz es paso clave de crudo y gas; cada incidente presiona el precio del petróleo, que afecta ingresos fiscales y costos en Colombia.",
-      "perspectivas": [
-        {
-          "medio": "Euronews",
-          "enfoque": "Lo enmarca en la nueva realidad de seguridad que proyectan los países del Golfo."
-        },
-        {
-          "medio": "CNBC",
-          "enfoque": "Enfatiza el efecto sobre el petróleo y la escalada de sanciones."
-        },
-        {
-          "medio": "Arab News",
-          "enfoque": "Destaca la condena saudí y del Golfo y la exigencia a Irán de detener los ataques."
-        }
-      ],
-      "coincidencias": "Que el buque catarí resultó dañado y que EE. UU. endurece sanciones.",
-      "diferencias": "La autoría del daño: Catar culpa a Irán; Teherán habla de una mina.",
-      "analisis": "El ataque complica la mediación de Catar entre Irán y EE. UU. y prolonga la prima de riesgo en energía.",
-      "implicaciones": "Volatilidad en Brent y en fletes; importadores de combustibles y gas deben cubrir riesgos.",
-      "que_vigilar": "Respuesta de Catar y del Golfo, y cualquier cambio en el bloqueo naval de EE. UU. a puertos iraníes.",
-      "fuentes": [
-        {
-          "medio": "Euronews",
-          "titulo": "Iran strikes Qatari tanker as Gulf states project new regional security reality",
-          "url": "https://www.euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality"
-        },
-        {
-          "medio": "CNBC",
-          "titulo": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-          "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html"
-        },
-        {
-          "medio": "Arab News",
-          "titulo": "Saudi Arabia demands Iran halt attacks as Gulf condemns strike on Qatari tanker",
-          "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3015623"
-        }
-      ]
-    },
-    {
-      "titulo": "EE. UU. corre contra el plazo del 11 de diciembre para evitar un cierre del Gobierno",
+      "titulo": "Cierre en EE. UU.: la Cámara aprueba una prórroga hasta marzo; el Senado se traba por Irán",
       "categoria": "Política EE. UU.",
       "importancia": 4,
-      "resumen": "La financiación federal vence el 11 de diciembre. La Cámara presentó un proyecto de corto plazo hasta mediados de marzo, según NBC News. La disputa central es el financiamiento de la guerra con Irán: un grupo de demócratas condiciona sus votos a una autorización de guerra del Congreso, y los republicanos buscan más fondos militares. Según la prensa, Trump advirtió que un cierre forzaría a suspender ayuda exterior, incluida la de Ucrania.",
-      "por_que_importa": "Un cierre retrasaría datos económicos de EE. UU. y añadiría incertidumbre a los mercados.",
+      "resumen": "La Cámara de Representantes aprobó 344-74 un proyecto que financia el Gobierno hasta el 19 de marzo, sin límites a la guerra con Irán. En el Senado, según Bloomberg, la negociación de un paquete más amplio sigue frenada porque los demócratas exigen prohibir operaciones ofensivas contra Irán. La financiación vence al final del viernes 11.",
+      "por_que_importa": "Un cierre retrasaría datos oficiales y añadiría incertidumbre a mercados y a la política exterior de EE. UU.",
       "perspectivas": [
         {
-          "medio": "NBC News",
-          "enfoque": "Se enfoca en las dos vías legislativas para evitar el cierre."
+          "medio": "Bloomberg",
+          "enfoque": "Señala que la amenaza de cierre disminuye con la votación de la Cámara pero el Senado sigue dividido."
         },
         {
-          "medio": "The Hill",
-          "enfoque": "Destaca que las probabilidades de cierre suben y la fragilidad del acuerdo sobre Irán."
+          "medio": "Al Jazeera",
+          "enfoque": "Enfatiza que el cierre sigue rondando pese al avance en la Cámara."
         }
       ],
-      "coincidencias": "El plazo y que el nudo es Irán.",
-      "diferencias": "Las estimaciones de probabilidad de cierre varían entre medios.",
-      "analisis": "Los cierres recientes han sido en su mayoría cortos, pero este mezcla presupuesto con política de guerra, lo que complica un acuerdo.",
-      "implicaciones": "Más volatilidad en bonos y dólar a fin de semana; posible retraso de cifras oficiales.",
-      "que_vigilar": "Votaciones en Cámara y Senado antes del viernes 11.",
+      "coincidencias": "El resultado en la Cámara y el plazo del viernes.",
+      "diferencias": "El grado de riesgo de cierre que asigna cada medio.",
+      "analisis": "El amplio margen en la Cámara presiona al Senado a aceptar la prórroga corta si fracasa el paquete grande, según la cobertura.",
+      "implicaciones": "Volatilidad acotada; un cierre corto tendría efecto limitado en mercados.",
+      "que_vigilar": "Votación del Senado antes de la medianoche del viernes.",
       "fuentes": [
         {
-          "medio": "NBC News",
-          "titulo": "House releases short-term bill to avert a holiday shutdown",
-          "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+          "medio": "Bloomberg",
+          "titulo": "Shutdown Threat Eases With House Vote, Senate Split on Iran Military Limits",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/house-passes-shutdown-stopgap-while-iran-war-fight-stalls-senate"
         },
         {
-          "medio": "The Hill",
-          "titulo": "Dec. 11 shutdown deadline nears as lawmakers debate funding priorities",
-          "url": "https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/"
+          "medio": "Al Jazeera",
+          "titulo": "US House passes stopgap funding bill as government shutdown looms",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
         }
       ]
     },
     {
-      "titulo": "Alemania: la AfD gobierna por primera vez un estado, Sajonia-Anhalt",
-      "categoria": "Europa",
+      "titulo": "El ataque al metanero catarí pone a prueba la mediación de Catar entre EE. UU. e Irán",
+      "categoria": "Geopolítica",
       "importancia": 4,
-      "resumen": "El parlamento de Sajonia-Anhalt eligió el 8 de diciembre a Ulrich Siegmund, de la AfD, como primer ministro del estado, en segunda vuelta tras perder la primera por un voto. Según Foreign Policy, el voto secreto permitió que al menos cinco legisladores de otros partidos rompieran el llamado cordón sanitario. Es el primer gobierno de extrema derecha en un estado alemán desde la Segunda Guerra Mundial, según la prensa.",
-      "por_que_importa": "Señala un cambio político en la mayor economía de Europa, con efectos en la estabilidad del gobierno de Friedrich Merz.",
+      "resumen": "Catar culpó a Irán del impacto contra su buque de GNL Umm Slal en Ormuz; Irán no lo reivindicó y su armada habló de minas. Según The Arab Weekly y Alhurra, el episodio presiona el papel mediador de Doha, que junto con Pakistán intenta acercar a Washington y Teherán. Las conversaciones sobre la navegación en Ormuz siguen estancadas.",
+      "por_que_importa": "Ormuz concentra buena parte del comercio de crudo y gas; la falta de un acuerdo mantiene la prima de riesgo en el petróleo.",
       "perspectivas": [
         {
-          "medio": "The Washington Post",
-          "enfoque": "Lo presenta como un avance histórico de la extrema derecha."
+          "medio": "The Arab Weekly",
+          "enfoque": "Lo encuadra como una presión directa sobre la diplomacia catarí."
         },
         {
-          "medio": "Euronews",
-          "enfoque": "Subraya las protestas y el golpe para el canciller Merz."
+          "medio": "Alhurra",
+          "enfoque": "Destaca que se trata de un ataque \"presunto\" y pone a prueba el rol de Doha."
         },
         {
-          "medio": "Foreign Policy",
-          "enfoque": "Se enfoca en la ruptura del cordón sanitario y en la clasificación de la rama regional como extremista por la inteligencia alemana."
+          "medio": "Xinhua",
+          "enfoque": "Ofrece un explicador de las causas de los frecuentes ataques a buques en Ormuz."
         }
       ],
-      "coincidencias": "El resultado de la votación y su carácter inédito.",
-      "diferencias": "El énfasis va del impacto en la política nacional al debate sobre el extremismo.",
-      "analisis": "La AfD ganó la elección de septiembre con 43,8 %, sin mayoría absoluta. Sus partidarios lo ven como respeto al voto; sus opositores, como un riesgo institucional, según la cobertura.",
-      "implicaciones": "Para empresas con nexos en Alemania, más incertidumbre política regional; el efecto de mercado inmediato es limitado.",
-      "que_vigilar": "Conformación del gabinete y reacción del Gobierno federal.",
+      "coincidencias": "Que la mediación se complica y Ormuz sigue sin acuerdo.",
+      "diferencias": "La atribución del ataque: Catar señala a Irán; Teherán lo niega.",
+      "analisis": "Si el principal mediador entra en conflicto con Irán, el canal diplomático se debilita, lo que podría prolongar la crisis.",
+      "implicaciones": "Precios del crudo y fletes sensibles a cualquier nuevo incidente.",
+      "que_vigilar": "Posibles medidas de Catar y avances del plan iraní para reabrir el estrecho.",
       "fuentes": [
         {
-          "medio": "The Washington Post",
-          "titulo": "In far-right breakthrough, Germany's AfD wins control of a regional government",
-          "url": "https://www.washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/"
+          "medio": "The Arab Weekly",
+          "titulo": "Attack on Qatari LNG tanker puts Doha's mediation under pressure",
+          "url": "https://thearabweekly.com/attack-qatari-lng-tanker-puts-dohas-mediation-under-pressure"
         },
         {
-          "medio": "Euronews",
-          "titulo": "Far-right AfD's Ulrich Siegmund wins election as premier in German state of Saxony-Anhalt",
-          "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+          "medio": "Alhurra",
+          "titulo": "Alleged Iranian Attack on Qatari Tanker Tests Doha's Mediation Role",
+          "url": "https://alhurra.com/en/60501"
         },
         {
-          "medio": "Foreign Policy",
-          "titulo": "Germany's Far-Right AfD Takes Power in Saxony-Anhalt",
-          "url": "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/"
+          "medio": "Xinhua",
+          "titulo": "Explainer: What's behind frequent tanker attacks in Strait of Hormuz",
+          "url": "https://english.news.cn/20261209/246f549d7edf4594993b81337be7a352/c.html"
+        }
+      ]
+    },
+    {
+      "titulo": "Ucrania, EE. UU. y Europa acuerdan posiciones para seguir las conversaciones de paz",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "El jefe negociador ucraniano, Rustem Umerov, dijo que delegaciones de Ucrania, EE. UU. y Europa discutieron cómo avanzar hacia un acuerdo, garantías de seguridad y reconstrucción, y que alcanzaron posiciones comunes sobre el proceso. El enviado estadounidense Jared Kushner coincidió, pero advirtió de \"desafíos significativos\". Según Al Jazeera, se aplazó una reunión entre Macron y Zelenski.",
+      "por_que_importa": "Un avance hacia la paz influiría en precios de energía y granos y en el gasto de defensa europeo.",
+      "perspectivas": [
+        {
+          "medio": "The Spokesman-Review (AP)",
+          "enfoque": "Recoge las versiones de Umerov y Kushner sobre el avance."
+        },
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Enfatiza las dudas y la reunión aplazada entre Macron y Zelenski."
+        }
+      ],
+      "coincidencias": "Que hubo coordinación entre Ucrania, EE. UU. y Europa sin un avance decisivo.",
+      "diferencias": "El tono: uno resalta el acuerdo de posiciones; el otro, los obstáculos.",
+      "analisis": "Rusia ha objetado la participación europea en esta etapa, lo que limita el alcance de estos acuerdos.",
+      "implicaciones": "Efecto de mercado limitado por ahora.",
+      "que_vigilar": "Concreción del intercambio de prisioneros y una nueva ronda con Rusia.",
+      "fuentes": [
+        {
+          "medio": "The Spokesman-Review",
+          "titulo": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+          "url": "https://www.spokesman.com/stories/2026/dec/09/ukraine-us-and-european-negotiators-discuss-furthe/"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Ukraine, US and Europe weigh peace talks with Russia",
+          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
         }
       ]
     }
   ],
-  "lectura_mercados": "Wall Street rebotó el martes tras dos días de caídas, liderado por tecnología, a la espera de la Fed. El petróleo cortó tres días de pérdidas por las tensiones en Ormuz y nuevas sanciones a Irán. El peso se fortaleció: la TRM vigente para el 8 y 9 de diciembre es $3.490,52, casi 1 % menos que la anterior. La inflación de noviembre complica cualquier recorte del BanRep en diciembre. El tono de Warsh hoy marcará el dólar en los próximos días.",
+  "lectura_mercados": "Wall Street cerró casi sin cambios tras una caída intradía por el tono duro de la Fed; los chips compensaron. El petróleo bajó levemente por un aumento de inventarios en EE. UU., pese a la tensión en Ormuz. La TRM vigente para hoy baja a $3.486,37. Un ciclo de alzas de la Fed más largo y un menor recaudo fiscal en Colombia son riesgos para el peso y los TES. Hoy se conoce la inflación de EE. UU. de noviembre.",
   "agenda": [
-    "Hoy, 9 de diciembre: decisión de la Fed (2 p. m. ET) y rueda de prensa de Warsh; mesa del salario mínimo analiza indicadores.",
-    "10 de diciembre: inflación de EE. UU.; propuestas formales de salario mínimo.",
+    "Hoy, 10 de diciembre: inflación de EE. UU. de noviembre; propuestas formales de salario mínimo.",
     "11 de diciembre: vence la financiación del Gobierno de EE. UU.; radicación prevista de la ponencia de la Ley de Rescate.",
     "14 de diciembre: inicio previsto de plenarias de la Ley de Rescate.",
     "15 de diciembre: plazo para un acuerdo sobre el salario mínimo.",
-    "18 de diciembre: decisión de tasas del BanRep."
+    "18 de diciembre: decisión de tasas del BanRep.",
+    "30 de diciembre: plazo para decretar el salario mínimo si no hay acuerdo."
   ],
-  "balance_cobertura": "La cobertura colombiana se concentró en inflación, salario mínimo y diésel; hubo poca información verificable sobre orden público y empresas para este día, por lo que la sección Colombia tiene cuatro temas. No se confirmó la convocatoria de un paro camionero. Las cifras de los aumentos del diésel varían entre medios; se usa la de Infobae ($465 mensuales). Los cierres de petróleo y oro provienen de reportes de mercado secundarios, no de la bolsa directamente. No se encontró un cierre confiable del café, del COLCAP ni del dólar en el mercado colombiano para el 8 de diciembre (festivo en Colombia), por lo que se omitieron. El resultado de la Fed no se conocía al cierre de esta edición. En la cobertura de Irán, las versiones de Catar e Irán sobre el ataque al metanero son contradictorias y se presentan ambas.",
+  "balance_cobertura": "No hay cifra oficial de Hacienda sobre el recaudo que se pierde por mantener los subsidios al diésel y al SOAT; las estimaciones citadas son de analistas (vía La Silla Vacía). Los medios difieren sobre quién propuso el desmonte del subsidio. El número de muertos del bombardeo en Valdivia es preliminar y varía entre 10 y 20 según la fuente. La cifra de déficit de la UPC es del Gobierno y no se contrastó con fuentes independientes. No se encontraron notas fechadas hoy con las propuestas formales del salario mínimo; se usan cifras públicas previas. Los cierres del Brent del 9 de diciembre difieren entre fuentes (US$89,70 a US$90,10); se usa US$90,10 y las variaciones se calculan frente al cierre previo. No se halló un cierre confiable de oro, café, COLCAP ni dólar spot colombiano, por lo que se omiten. En la cobertura de Irán, Catar y Teherán dan versiones opuestas del ataque al metanero.",
   "mercados": [
     {
       "id": "trm",
@@ -364,10 +360,10 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3490.52,
-      "variacion_pct": -0.93,
+      "valor": 3486.37,
+      "variacion_pct": -0.12,
       "variacion_mes_pct": null,
-      "vigencia": "Vigente 8–9 dic",
+      "vigencia": "Vigente 10 dic",
       "fuente": "Superfinanciera (vía El Comercio / Colombia.com)"
     },
     {
@@ -376,11 +372,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 90.75,
-      "variacion_pct": 0.96,
+      "valor": 90.1,
+      "variacion_pct": -0.72,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 8 dic",
-      "fuente": "Reportes de mercado (The Circuitry)"
+      "vigencia": "Cierre 9 dic",
+      "fuente": "Reportes de mercado (PrimeXBT)"
     },
     {
       "id": "wti",
@@ -388,22 +384,10 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 82.29,
-      "variacion_pct": 0.86,
+      "valor": 82.01,
+      "variacion_pct": -0.34,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 8 dic",
-      "fuente": "Reportes de mercado (The Circuitry)"
-    },
-    {
-      "id": "oro",
-      "nombre": "Oro (futuros feb.)",
-      "grupo": "Materias primas",
-      "unidad": "USD/oz",
-      "decimales": 2,
-      "valor": 3797.1,
-      "variacion_pct": 0.3,
-      "variacion_mes_pct": null,
-      "vigencia": "Cierre 8 dic",
+      "vigencia": "Cierre 9 dic",
       "fuente": "Reportes de mercado"
     },
     {
@@ -412,11 +396,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 7257.08,
-      "variacion_pct": 0.48,
+      "valor": 7258.07,
+      "variacion_pct": 0.01,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 8 dic",
-      "fuente": "AP / CNBC"
+      "vigencia": "Cierre 9 dic",
+      "fuente": "AP (vía Greenwich Time)"
     },
     {
       "id": "nasdaq",
@@ -424,11 +408,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 24026.1,
-      "variacion_pct": 0.84,
+      "valor": 24063.38,
+      "variacion_pct": 0.16,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 8 dic",
-      "fuente": "AP / CNBC"
+      "vigencia": "Cierre 9 dic",
+      "fuente": "AP (vía Greenwich Time)"
     },
     {
       "id": "dow",
@@ -436,11 +420,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 50738.8,
-      "variacion_pct": 0.63,
+      "valor": 50735.17,
+      "variacion_pct": -0.01,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 8 dic",
-      "fuente": "AP / CNBC"
+      "vigencia": "Cierre 9 dic",
+      "fuente": "AP (vía Greenwich Time)"
     }
   ],
   "macro": [
@@ -502,11 +486,11 @@
     },
     {
       "nombre": "Tasa Reserva Federal (EE. UU.)",
-      "valor": "3,75 %–4,00 %",
-      "fecha_dato": "Decisión del 28 oct 2026",
-      "fuente": "CNBC",
-      "url": "https://www.cnbc.com/2026/10/28/fed-interest-rate-decision-october-2026.html",
-      "comentario": "Próxima decisión el 9 de diciembre. Las minutas de octubre y el gobernador Waller apuntan a una posible alza; las probabilidades de mercado citadas varían según la fuente."
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
     },
     {
       "nombre": "Salario mínimo 2027",
@@ -578,36 +562,31 @@
     "medios": [
       {
         "medio": "Infobae",
+        "articulos": 3,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 3,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
         "articulos": 2,
         "ok": true
       },
       {
-        "medio": "La FM",
+        "medio": "La República",
         "articulos": 2,
         "ok": true
       },
       {
-        "medio": "El Tiempo",
-        "articulos": 2,
-        "ok": true
-      },
-      {
-        "medio": "Euronews",
-        "articulos": 2,
-        "ok": true
-      },
-      {
-        "medio": "El Nuevo Siglo",
+        "medio": "La Silla Vacía",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Bloomberg Línea",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "IFM Noticias",
+        "medio": "Portafolio",
         "articulos": 1,
         "ok": true
       },
@@ -617,27 +596,17 @@
         "ok": true
       },
       {
-        "medio": "Valora Analitik",
+        "medio": "Telemedellín",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "El Heraldo",
+        "medio": "El Tiempo",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "El Colombiano",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "PBS NewsHour",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "World Today News",
+        "medio": "CBS News",
         "articulos": 1,
         "ok": true
       },
@@ -647,27 +616,32 @@
         "ok": true
       },
       {
-        "medio": "Arab News",
+        "medio": "Reserva Federal",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "NBC News",
+        "medio": "Bloomberg",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Hill",
+        "medio": "The Arab Weekly",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Washington Post",
+        "medio": "Alhurra",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Foreign Policy",
+        "medio": "Xinhua",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Spokesman-Review",
         "articulos": 1,
         "ok": true
       }
