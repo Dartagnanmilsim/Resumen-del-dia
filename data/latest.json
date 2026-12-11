@@ -1,358 +1,362 @@
 {
-  "fecha": "2026-12-10",
-  "generado": "2026-12-10T10:39:27.707352Z",
+  "fecha": "2026-12-11",
+  "generado": "2026-12-11T10:39:53.602736Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "De la Espriella frena el fin de los subsidios al diésel y al SOAT y abre un hueco en la Ley de Rescate, mientras la Fed sube tasas y anticipa más alzas en 2027.",
+  "titular_del_dia": "Wall Street cae casi 3 % y el dólar sube a $3.531 tras la Fed; en Colombia, salario mínimo entre 6,77 % y 16 % y la Ley de Rescate, sin ponencia por un hueco de $15 billones.",
   "lo_esencial": [
-    "El presidente descartó desmontar los subsidios al ACPM y al SOAT; analistas advierten un menor recaudo de la Ley de Rescate.",
-    "Bombardeo contra el Clan del Golfo en Valdivia (Antioquia): balances preliminares de 10 a 20 muertos.",
-    "Hoy se presentan las propuestas formales de salario mínimo para 2027; el plazo de acuerdo vence el 15.",
-    "La Fed subió tasas a 4,00 %–4,25 % y proyecta unas dos alzas más en 2027.",
-    "La Cámara de EE. UU. aprobó una prórroga presupuestal; el Senado sigue trabado por Irán antes del plazo del viernes.",
-    "La TRM baja a $3.486,37; Wall Street cerró plano y el Brent rondó US$90."
+    "Salario mínimo 2027: centrales piden 16 % y gremios ofrecen 6,77 %; el plazo de acuerdo vence el 15.",
+    "La Ley de Rescate sigue sin ponencia por una diferencia de cerca de $15 billones en el recaudo, según Cambio.",
+    "Ecopetrol podrá entregar hasta 33.000 barriles diarios más de diésel a las térmicas por El Niño.",
+    "La TRM sube a $3.530,93 (+1,3 %) tras el alza de tasas de la Fed.",
+    "Wall Street cayó cerca de 3 % por dudas sobre la financiación de la IA; la inflación de EE. UU. quedó en 3,7 %.",
+    "El Senado de EE. UU. se encamina a aprobar una prórroga presupuestal hasta marzo antes del plazo de esta noche."
   ],
   "colombia": [
     {
-      "titulo": "De la Espriella descarta desmontar los subsidios al diésel y al SOAT en la Ley de Rescate",
+      "titulo": "Salario mínimo 2027: centrales piden 16 % y gremios ofrecen 6,77 %",
+      "categoria": "Laboral",
+      "importancia": 5,
+      "resumen": "En la mesa de concertación del 10 de diciembre, la CUT y las centrales obreras oficializaron una propuesta de 16 %, que llevaría el mínimo de $1.750.905 a unos $2.031.050. Los gremios ofrecieron 6,77 %, equivalente a la inflación de noviembre (6,62 %) más 0,15 puntos de productividad. La distancia es de 9,23 puntos. La ministra de Trabajo, Natalia López, dijo que el Gobierno no llega con una cifra impuesta; Minuto30 reporta versiones de que el Ejecutivo evalúa cerca de 15 %, sin confirmación oficial.",
+      "por_que_importa": "Define la base de nómina de 2027 y todos los pagos indexados al mínimo.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Calcula cómo quedaría el sueldo con cada propuesta."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Destaca el monto en pesos que pedirían las centrales."
+        },
+        {
+          "medio": "Minuto30",
+          "enfoque": "Enfatiza las versiones sobre una cifra cercana a 15 % en el Gobierno."
+        },
+        {
+          "medio": "Noticias RCN",
+          "enfoque": "Presenta ambas propuestas formales de forma directa."
+        }
+      ],
+      "coincidencias": "Las cifras formales de 16 % y 6,77 % y el plazo del 15 de diciembre.",
+      "diferencias": "Si el Gobierno ya tiene una cifra: unos medios citan versiones de 15 %, mientras la ministra afirma que no hay cifra impuesta.",
+      "analisis": "La centrales bajaron su posición pública previa de 38,5 % a 16 %, lo que acerca la negociación, aunque la brecha sigue amplia. Si el Gobierno se inclina por un aumento cercano al pedido sindical, el costo laboral subiría de forma notable.",
+      "implicaciones": "Las empresas deberían presupuestar escenarios entre 6,8 % y 16 %, con atención a sectores intensivos en mano de obra.",
+      "que_vigilar": "Contrapropuestas y una eventual cifra oficial del Gobierno antes del 15 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Salario mínimo 2027: centrales piden 16 % y gremios ofrecen 6,77 %; así cambiaría el sueldo con cada propuesta",
+          "url": "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-piden-16-y-gremios-ofrecen-6-77-asi-cambiaria-el-sueldo-con-cada-propuesta-3608468"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Salario Mínimo 2027, esta es la propuesta de las centrales en la mesa de concertación",
+          "url": "https://www.infobae.com/colombia/2026/12/10/salario-minimo-2027-esta-es-la-propuesta-de-las-centrales-en-la-mesa-de-concertacion-serian-280000/"
+        },
+        {
+          "medio": "Minuto30",
+          "titulo": "Salario mínimo 2027: gremios y centrales obreras presentan sus propuestas y el Gobierno evalúa cerca del 15 %",
+          "url": "https://www.minuto30.com/salario-minimo-2027-gremios-y-centrales-obreras-presentan-sus-propuestas-y-el-gobierno-evalua-cerca-del-15/1739677/"
+        },
+        {
+          "medio": "Noticias RCN",
+          "titulo": "Salario mínimo 2027: CUT propone aumento del 16 % y empresarios plantean 6,77 %",
+          "url": "https://www.noticiasrcn.com/economia/cut-propone-aumento-del-16-para-el-salario-minimo-de-2027-y-plantea-elevarlo-a-mas-de-2-millones-1090368"
+        }
+      ]
+    },
+    {
+      "titulo": "Ley de Rescate sin ponencia: diferencia de cerca de $15 billones y riesgo de sesiones extraordinarias",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "El presidente Abelardo de la Espriella anunció el 9 de diciembre, en un video y desde Pasto, que su Gobierno no respaldará eliminar el subsidio al ACPM ni el descuento del 50 % en el SOAT de motos, medidas incluidas en el texto aprobado en primer debate. Según El Heraldo, la senadora Norma Hurtado anunció una proposición para eliminar el artículo del diésel. Según Infobae, el Gobierno convocará una mesa técnica de 90 días con transportadores. Las plenarias están previstas desde el 14 de diciembre.",
-      "por_que_importa": "Despeja por ahora el riesgo de alza del diésel para el transporte de carga, pero reduce el recaudo esperado de la ley y presiona las cuentas fiscales.",
-      "perspectivas": [
-        {
-          "medio": "Infobae",
-          "enfoque": "Resalta la frase presidencial \"No va\" y el alivio para camioneros y motociclistas."
-        },
-        {
-          "medio": "La Silla Vacía",
-          "enfoque": "Lo encuadra como una concesión ante impuestos impopulares que deja \"cojo\" el rescate fiscal."
-        },
-        {
-          "medio": "Portafolio",
-          "enfoque": "Lo presenta como otra reversa de un punto de la Ley de Rescate."
-        },
-        {
-          "medio": "La República",
-          "enfoque": "En su editorial sostiene que el problema central es la inflación, no la ayuda al diésel."
-        }
-      ],
-      "coincidencias": "Que el Gobierno no apoyará el fin de ambos subsidios y que la decisión final está en el Congreso.",
-      "diferencias": "Quién propuso el desmonte: la ministra de Transporte dice que no estaba en el proyecto original; La Silla Vacía y La República atribuyen la idea a técnicos de Hacienda.",
-      "analisis": "Según La Silla Vacía, con cálculos de Corficolombiana y Anif, el subsidio al diésel cuesta entre $13 y $14 billones al año, y el déficit podría acercarse a 3,4 % del PIB en 2028 si se mantienen ambos beneficios. El Gobierno no ha publicado una cifra oficial del recaudo que se pierde.",
-      "implicaciones": "Menos presión de costos logísticos en 2027; más riesgo fiscal, que puede reflejarse en las tasas de los TES y en la percepción de calificadoras.",
-      "que_vigilar": "Ponencia para plenarias, cifra de Hacienda sobre el recaudo final y reacción de calificadoras.",
-      "fuentes": [
-        {
-          "medio": "Infobae",
-          "titulo": "Abelardo de la Espriella confirmó que no se desmontarán los subsidios al diésel y al Soat en la Ley de Rescate Económico: \"No va\"",
-          "url": "https://www.infobae.com/colombia/2026/12/09/abelardo-de-la-espriella-confirmo-que-no-se-desmontaran-los-subsidios-al-diesel-y-al-soat-en-la-ley-de-rescate-economico-no-va/"
-        },
-        {
-          "medio": "La Silla Vacía",
-          "titulo": "De la Espriella cede ante impuestos impopulares y deja el rescate fiscal cojo",
-          "url": "https://www.lasillavacia.com/silla-nacional/de-la-espriella-cede-ante-impuestos-impopulares-y-deja-el-rescate-fiscal-cojo/"
-        },
-        {
-          "medio": "Portafolio",
-          "titulo": "'El desmonte de los subsidios al diésel y al Soat no va': De la Espriella reversa otro punto de su Ley de Rescate",
-          "url": "https://www.portafolio.co/economia/impuestos/el-desmonte-de-los-subsidios-al-diesel-y-al-soat-no-va-de-la-espriella-reversa-otro-punto-de-su-ley-de-rescate-507984"
-        },
-        {
-          "medio": "El Heraldo",
-          "titulo": "De la Espriella descarta eliminar subsidios al diésel y al SOAT en la Ley de Rescate Fiscal",
-          "url": "https://elheraldo.co/economia/2026/12/09/mi-gobierno-no-va-a-desmontar-los-subsidios-a-las-clases-populares-adle-sobre-la-ley-de-rescate-economico"
-        },
-        {
-          "medio": "La República",
-          "titulo": "El problema es la inflación, no la ayuda al diésel",
-          "url": "https://larepublica.co/opinion/editorial/el-problema-es-la-inflacion-no-la-ayuda-al-diesel-4543194"
-        }
-      ]
-    },
-    {
-      "titulo": "Bombardeo contra el Clan del Golfo en Valdivia (Antioquia): cifras preliminares de entre 10 y 20 muertos",
-      "categoria": "Orden público",
-      "importancia": 4,
-      "resumen": "El presidente De la Espriella anunció un bombardeo de la Fuerza Aérea contra un \"objetivo narcoterrorista de alto valor\" en zona rural de Valdivia, en el límite con Ituango. El gobernador Andrés Julián Rendón habló de entre 10 y 12 muertos; Telemedellín reportó al menos 13 e Infobae, citando a Europa Press, al menos 20. Medios mencionan a alias 'Macho Viejo' y alias 'Mike' entre los posibles muertos, sin confirmación oficial.",
-      "por_que_importa": "Marca la línea de seguridad del Gobierno y puede tener efectos en la región de Hidroituango y en la dinámica del conflicto en Antioquia.",
+      "resumen": "Según Cambio, la ponencia para el segundo debate no se ha firmado por una diferencia de cerca de $15 billones entre la meta de recaudo del Gobierno y lo que los congresistas están dispuestos a aprobar. La Cámara indicó que la ponencia estaría lista el 11 de diciembre y que el debate en plenaria sería el lunes 14. El Universal reporta que el retraso podría obligar al Gobierno a convocar sesiones extraordinarias, pues el periodo ordinario termina el 16.",
+      "por_que_importa": "La ley es la pieza central del ajuste fiscal; un menor recaudo o una demora afectan la percepción de riesgo y las tasas de la deuda pública.",
       "perspectivas": [
         {
           "medio": "Cambio",
-          "enfoque": "Destaca la cifra del gobernador y el anuncio presidencial."
+          "enfoque": "Pone el foco en el hueco de recaudo como causa de la demora."
         },
         {
-          "medio": "Telemedellín",
-          "enfoque": "Enfatiza el balance de al menos 13 muertos y la presencia de disidencias."
+          "medio": "El Universal",
+          "enfoque": "Enfatiza la posibilidad de sesiones extraordinarias."
         },
         {
-          "medio": "Infobae (Europa Press)",
-          "enfoque": "Reporta la cifra más alta, al menos 20, y los posibles cabecillas."
+          "medio": "Cámara de Representantes",
+          "enfoque": "Presenta el calendario oficial: ponencia el 11 y plenaria el 14."
         }
       ],
-      "coincidencias": "La ubicación, el objetivo (Clan del Golfo) y que el balance es preliminar.",
-      "diferencias": "El número de muertos varía entre 10 y 20 según la fuente; no hay balance oficial detallado.",
-      "analisis": "Los bombardeos son una herramienta legal pero discutida en Colombia por el riesgo de víctimas no combatientes. Hasta ahora no hay reportes verificados de ese tipo en esta operación.",
-      "implicaciones": "Empresas con operaciones en el norte de Antioquia deberían revisar protocolos de seguridad ante posibles retaliaciones.",
-      "que_vigilar": "Balance oficial del Ministerio de Defensa e identificación de los muertos.",
+      "coincidencias": "Que el debate en plenaria sería desde el 14 de diciembre si se radica la ponencia.",
+      "diferencias": "El tono va de la normalidad del calendario oficial a la advertencia de retrasos y extraordinarias.",
+      "analisis": "Tras retirar el desmonte de los subsidios al diésel y al SOAT, el Gobierno tiene menos margen para cerrar la brecha de recaudo. Los próximos días definirán cuánto ajuste fiscal real sobrevive.",
+      "implicaciones": "Las empresas deben esperar cambios de última hora en el texto tributario y prepararse para un ajuste más bajo de lo previsto, con efectos en TES y tasas.",
+      "que_vigilar": "Radicación de la ponencia el 11 de diciembre, cifra final de recaudo y posible decreto de extraordinarias.",
       "fuentes": [
         {
           "medio": "Cambio",
-          "titulo": "Bombardeo en Antioquia: gobernador reportó entre 10 y 12 muertos del Clan del Golfo",
-          "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/de-la-espriella-anuncio-bombardeo-en-valdivia-gobernador-reporto-entre-10-y-12-abatidos"
+          "titulo": "Ley de Rescate Fiscal: sin ponencia y con hueco de $15 billones",
+          "url": "https://cambiocolombia.com/poder/articulo/2026/12/por-no-concertar-ponencia-de-ley-de-rescate-se-demora-el-tramite-de-la-tributaria-en-el-congreso"
         },
         {
-          "medio": "Telemedellín",
-          "titulo": "Confirman al menos 13 abatidos en bombardeo militar contra el Clan del Golfo y disidencias en Valdivia",
-          "url": "https://telemedellin.tv/al-menos-13-abatidos-bombardeo-militar-valdivia/"
+          "medio": "El Universal",
+          "titulo": "Reforma tributaria tendría que discutirse en sesiones extraordinarias",
+          "url": "https://www.eluniversal.com.co/colombia/2026/12/10/reforma-tributaria-tendria-que-discutirse-en-sesiones-extraordinarias/"
         },
         {
-          "medio": "Infobae",
-          "titulo": "Al menos 20 muertos del Clan del Golfo en un bombardeo del Ejército en el norte de Colombia",
-          "url": "https://www.infobae.com/america/agencias/2026/12/09/al-menos-20-muertos-del-clan-del-golfo-en-un-bombardeo-del-ejercito-en-el-norte-de-colombia/"
+          "medio": "Cámara de Representantes",
+          "titulo": "La próxima, semana definitiva para la ley de Rescate Económico",
+          "url": "https://www.camara.gov.co/la-proxima-semana-definitiva-para-la-ley-de-rescate-economico"
         }
       ]
     },
     {
-      "titulo": "Salario mínimo 2027: hoy se presentan propuestas formales, con inflación de 6,62 % como referencia",
-      "categoria": "Laboral",
+      "titulo": "Ecopetrol podrá entregar hasta 33.000 barriles diarios adicionales de diésel a las térmicas por El Niño",
+      "categoria": "Energía",
       "importancia": 4,
-      "resumen": "Según el cronograma reportado por El Tiempo, el 10 de diciembre gremios, centrales obreras y Gobierno presentan sus propuestas formales de aumento. El 15 vence el primer plazo para un acuerdo. Las posiciones públicas previas van de 7 % a 9,5 % entre gremios y 38,5 % de la CUT, según La República. La inflación de noviembre fue 6,62 %.",
-      "por_que_importa": "Define la base de nómina de 2027 y muchos pagos indexados al mínimo, que hoy es $1.750.905.",
+      "resumen": "Ecopetrol anunció el 10 de diciembre que puede atender una demanda adicional de hasta 33.000 barriles diarios de diésel para las termoeléctricas durante El Niño. Según los reportes, los embalses estaban en 74,69 % el 9 de diciembre, por debajo del 80 % esperado. Según la prensa, el presidente de Andeg estima que las térmicas consumen entre 34.000 y 35.000 barriles diarios en la temporada más seca.",
+      "por_que_importa": "Asegurar combustible para las térmicas reduce el riesgo de racionamiento en el pico de El Niño (diciembre–enero).",
       "perspectivas": [
         {
-          "medio": "El Tiempo",
-          "enfoque": "Presenta el calendario de la semana y el papel del dato de inflación."
+          "medio": "Bloomberg Línea",
+          "enfoque": "Lo presenta como una medida de respaldo de la oferta eléctrica."
         },
         {
-          "medio": "La República",
-          "enfoque": "Subraya la amplitud de la brecha entre propuestas, de 7 % a 38,5 %."
+          "medio": "La FM",
+          "enfoque": "Destaca la cifra y el contexto de embalses bajos."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Lo enmarca como una decisión de Ecopetrol para enfrentar El Niño."
         }
       ],
-      "coincidencias": "Las fechas y que las posiciones están muy distantes.",
-      "diferencias": "Las cifras citadas como posición empresarial varían entre 7 % y 9,5 % según el gremio y el medio.",
-      "analisis": "La inflación de 6,62 % fija un piso de discusión alto. Con la brecha actual, un decreto antes del 30 de diciembre es un escenario posible.",
-      "implicaciones": "Las empresas deben presupuestar escenarios entre 7 % y 10 % y revisar contratos atados al mínimo.",
-      "que_vigilar": "Las cifras que cada parte presente hoy y si el Gobierno fija una posición propia.",
+      "coincidencias": "La cifra de hasta 33.000 barriles y el objetivo de evitar apagones.",
+      "diferencias": "Algunos medios recalcan que es capacidad \"de hasta\", no suministro garantizado.",
+      "analisis": "La oferta cubre casi todo el requerimiento estimado de las térmicas, pero la generación con diésel es más cara y puede presionar los precios de la energía.",
+      "implicaciones": "Menor riesgo de cortes, pero posibles alzas en la tarifa de energía para la industria.",
+      "que_vigilar": "Nivel de embalses en los boletines de XM y precio de bolsa de la energía.",
       "fuentes": [
         {
-          "medio": "El Tiempo",
-          "titulo": "Fechas clave de esta semana para negociación del salario mínimo 2027 en Colombia",
-          "url": "https://www.eltiempo.com/economia/finanzas-personales/las-fechas-clave-de-esta-semana-para-la-negociacion-del-salario-minimo-2027-en-colombia-se-conocera-dato-de-la-inflacion-del-mes-de-noviembre-3607725"
+          "medio": "Bloomberg Línea",
+          "titulo": "Ecopetrol alista hasta 33.000 barriles diarios más de diésel para las térmicas por El Niño",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ecopetrol-alista-hasta-33000-barriles-diarios-mas-de-diesel-para-las-termicas-por-el-nino/"
         },
         {
-          "medio": "La República",
-          "titulo": "Salario mínimo entra a discusión con posibles aumentos de entre 7% a 38,5%",
-          "url": "https://www.larepublica.co/economia/salario-minimo-entra-a-discusion-con-posibles-aumentos-de-entre-7-a-38-5-4529884"
+          "medio": "La FM",
+          "titulo": "Ecopetrol podrá suministrar 33.000 barriles diarios adicionales de diésel por El Niño",
+          "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Ecopetrol anuncia decisión para enfrentar los efectos de El Niño y respaldar a las termoeléctricas",
+          "url": "https://www.semana.com/economia/empresas/articulo/ecopetrol-anuncia-decision-para-enfrentar-los-efectos-de-el-nino-y-respaldar-a-las-termoelectricas/202640/"
         }
       ]
     },
     {
-      "titulo": "Salud: De la Espriella afirma que el déficit de la UPC de 2025 fue de $8 billones",
-      "categoria": "Salud",
-      "importancia": 3,
-      "resumen": "En un balance de medidas presentado el 9 de diciembre, el presidente afirmó que recibió \"un sistema de salud destruido\" y que el déficit de la Unidad de Pago por Capitación (UPC) de 2025 fue de $8 billones, según El Heraldo. El Gobierno presenta sus medidas como un rescate financiero del sistema.",
-      "por_que_importa": "La salud es uno de los mayores frentes de gasto y de riesgo fiscal; las deudas del sistema afectan a clínicas, proveedores y farmacéuticas.",
+      "titulo": "El dólar sube a unos $3.531 tras la Fed; la TRM de hoy es $3.530,93",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El dólar cerró el 10 de diciembre con un promedio de $3.531,50, más de $45 por encima de la TRM del día, según Infobae; Semana reporta un cierre de $3.531. Infobae, citando a Bancolombia, atribuye el alza a la expectativa de más alzas de la Fed en 2027 y al dato de inflación de EE. UU. XTB señala que el peso se depreció en línea con otras monedas de la región.",
+      "por_que_importa": "Un dólar más caro encarece importaciones y deuda en dólares, y favorece a exportadores.",
       "perspectivas": [
         {
-          "medio": "El Heraldo",
-          "enfoque": "Recoge el balance y las cifras del presidente."
+          "medio": "Infobae",
+          "enfoque": "Explica el movimiento con análisis de Bancolombia."
         },
         {
-          "medio": "Infobae",
-          "enfoque": "Enmarca el día dentro de una agenda presidencial que incluye seguridad y cooperación con EE. UU."
+          "medio": "Semana",
+          "enfoque": "Destaca el salto en el precio con un tono de alerta (\"por las nubes\")."
+        },
+        {
+          "medio": "XTB",
+          "enfoque": "Atribuye el alza a la fortaleza global del dólar más que a factores locales."
         }
       ],
-      "coincidencias": "Que el Gobierno sitúa la crisis de la salud como herencia del gobierno anterior.",
-      "diferencias": "No se encontraron en la cobertura del día réplicas documentadas del gobierno anterior a la cifra de $8 billones.",
-      "analisis": "La cifra es del Gobierno y no fue contrastada en las fuentes del día con datos independientes; conviene tratarla como una afirmación oficial.",
-      "implicaciones": "Proveedores del sector salud deben vigilar pagos y posibles giros directos o ajustes de la UPC 2027.",
-      "que_vigilar": "Fijación de la UPC 2027 y detalle de las medidas anunciadas.",
+      "coincidencias": "Que el dólar subió con fuerza tras la Fed.",
+      "diferencias": "El peso que dan a factores externos frente a los locales, como el debate fiscal.",
+      "analisis": "La combinación de una Fed más dura y la incertidumbre fiscal local puede mantener la presión sobre el peso.",
+      "implicaciones": "Importadores deberían revisar coberturas cambiarias.",
+      "que_vigilar": "Votación del presupuesto en EE. UU. y la ponencia de la Ley de Rescate.",
       "fuentes": [
         {
-          "medio": "El Heraldo",
-          "titulo": "\"Recibimos un sistema de salud destruido\": De la Espriella asegura que el déficit de la UPC de 2025 fue de $8 billones",
-          "url": "https://www.elheraldo.co/colombia/2026/12/09/estamos-rescatando-el-sistema-de-salud-de-la-espriella-presento-balance-de-medidas-de-su-gobierno/"
+          "medio": "Infobae",
+          "titulo": "Precio del dólar en Colombia: volvió a subir, se puso más caro… 10 de diciembre de 2026",
+          "url": "https://www.infobae.com/colombia/2026/12/10/precio-del-dolar-hoy-en-colombia-cotizacion-de-cierre-del-10-de-diciembre/"
         },
         {
-          "medio": "Infobae",
-          "titulo": "El Gobierno de De la Espriella afirmó que recuperó la confianza de Estados Unidos y busca una nueva etapa de cooperación en seguridad",
-          "url": "https://www.infobae.com/colombia/2026/12/09/el-gobierno-de-de-la-espriella-afirmo-que-recupero-la-confianza-de-estados-unidos-y-busca-una-nueva-etapa-de-cooperacion-en-seguridad-estas-son-sus-prioridades/"
+          "medio": "Semana",
+          "titulo": "Precio del dólar por las nubes; la moneda cierra el día más cara",
+          "url": "https://semana.com/economia/macroeconomia/articulo/precio-del-dolar-por-las-nubes-la-moneda-cierra-el-dia-mas-cara/202615"
+        },
+        {
+          "medio": "XTB",
+          "titulo": "Dólar hoy Colombia supera los $3.520 tras la subida de tasas",
+          "url": "https://www.xtb.com/lat/analisis-y-noticias/analisis-de-mercado/dolar-hoy-colombia-supera-los-3-520-ante-la-fortaleza-global-del-dolar-tras-la-decision-de-la-fed"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "La Fed sube tasas a 4,00 %–4,25 % y anticipa más alzas en 2027",
-      "categoria": "Economía EE. UU.",
+      "titulo": "Wall Street se desploma cerca de 3 % por temores sobre la financiación de la IA y una Fed dura",
+      "categoria": "Mercados",
       "importancia": 5,
-      "resumen": "La Reserva Federal subió su tasa un cuarto de punto, a un rango de 4,00 %–4,25 %, en decisión unánime, su segunda alza del año. La mediana de sus proyecciones ubica la tasa en 4,6 % a fines de 2027, lo que implica unas dos alzas más. Kevin Warsh dijo que la inflación \"se ha mantenido demasiado alta\" y que la decisión fue independiente de la presión del presidente Trump para recortar.",
-      "por_que_importa": "Tasas más altas en EE. UU. tienden a fortalecer el dólar y encarecer el financiamiento externo de Colombia.",
+      "resumen": "El 10 de diciembre el S&P 500 cayó 2,91 %, el Dow 3,13 % (unos 1.587 puntos) y el Nasdaq 3,03 %. City A.M. reporta que Wall Street perdió unos US$1,9 billones (trillion) en valor. La cobertura atribuye la caída a dudas sobre la financiación de proyectos de IA, entre ellas advertencias en el informe trimestral de Nvidia sobre socios con dificultades para conseguir capital, además de la señal de más alzas de la Fed.",
+      "por_que_importa": "Una corrección fuerte de la tecnología afecta portafolios, fondos de pensiones y el apetito por riesgo en emergentes como Colombia.",
       "perspectivas": [
         {
-          "medio": "CBS News",
-          "enfoque": "Destaca que la Fed subió pese a la presión de Trump por recortes."
+          "medio": "City A.M.",
+          "enfoque": "Destaca la pérdida de valor y las \"dudas sobre la IA\"."
         },
         {
-          "medio": "Al Jazeera",
-          "enfoque": "Lo presenta como la última decisión del año y su efecto global."
-        },
-        {
-          "medio": "CNBC",
-          "enfoque": "Se enfoca en la señal de dos alzas más en 2027 y la reacción del mercado."
+          "medio": "FXStreet",
+          "enfoque": "Resalta el traslado de dinero hacia bonos de gobierno como refugio."
         }
       ],
-      "coincidencias": "El tamaño del alza y la señal de más endurecimiento.",
-      "diferencias": "Unos medios enfatizan el choque con la Casa Blanca; otros, las proyecciones y el mercado.",
-      "analisis": "La Fed prioriza controlar una inflación cercana a 3,7 %–3,8 %. Un ciclo de alzas prolongado reduce el margen del BanRep para bajar tasas.",
-      "implicaciones": "Presión al alza para el dólar y para las tasas de la deuda colombiana; el crédito seguirá caro.",
-      "que_vigilar": "Inflación de EE. UU. de noviembre (10 de diciembre) y decisión del BanRep (18 de diciembre).",
+      "coincidencias": "La magnitud de la caída y el papel de la tecnología.",
+      "diferencias": "El peso relativo de la IA frente a la Fed y la inflación como causa.",
+      "analisis": "Es la mayor caída diaria reciente y llega tras una semana de presión sobre Nvidia. Las fechas y cifras exactas del informe de Nvidia difieren entre fuentes.",
+      "implicaciones": "Mayor aversión al riesgo puede presionar el peso y los activos colombianos.",
+      "que_vigilar": "Reacción de los mercados el viernes y nuevas revelaciones sobre la financiación de centros de datos.",
       "fuentes": [
         {
-          "medio": "CBS News",
-          "titulo": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
-          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+          "medio": "City A.M.",
+          "titulo": "Tech sell-off deepens as Wall Street sheds $1.9 trillion amid AI jitters",
+          "url": "https://www.cityam.com/tech-sell-off-deepens-as-wall-street-sheds-1-9-trillion-amid-ai-jitters/"
         },
         {
-          "medio": "Al Jazeera",
-          "titulo": "US Federal Reserve raises interest rates in final meeting of the year",
-          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+          "medio": "FXStreet",
+          "titulo": "Tech rout drives bid for government bonds",
+          "url": "https://www.fxstreet.com/analysis/tech-rout-drives-bid-for-government-bonds-202612110728"
         },
         {
-          "medio": "CNBC",
-          "titulo": "Fed interest rate decision December 2026: Live updates",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
-        },
-        {
-          "medio": "Reserva Federal",
-          "titulo": "Transcript of Chairman Warsh's Press Conference Opening Statement -- December 9, 2026",
-          "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+          "medio": "Portfolio Terminal",
+          "titulo": "Stock Market Close December 10, 2026: S&P 500 7,046.57 (−2.91%)",
+          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
         }
       ]
     },
     {
-      "titulo": "Cierre en EE. UU.: la Cámara aprueba una prórroga hasta marzo; el Senado se traba por Irán",
+      "titulo": "Inflación de EE. UU.: 3,7 % anual en noviembre, en línea con lo esperado",
+      "categoria": "Economía EE. UU.",
+      "importancia": 4,
+      "resumen": "El índice de precios al consumidor bajó 0,1 % en noviembre frente a octubre y subió 3,7 % anual, en línea con lo esperado. La inflación subyacente anual fue 2,9 % y la mensual 0,2 %. La caída mensual se debió sobre todo a la gasolina.",
+      "por_que_importa": "Confirma una inflación lejos del 2 %, coherente con la Fed que acaba de subir tasas.",
+      "perspectivas": [
+        {
+          "medio": "Forex Fundamentals",
+          "enfoque": "Presenta el dato frente al pronóstico."
+        },
+        {
+          "medio": "Brisk Markets",
+          "enfoque": "Se enfoca en si el dólar puede sostener sus ganancias."
+        }
+      ],
+      "coincidencias": "El 3,7 % anual y el papel de la gasolina en el dato mensual.",
+      "diferencias": "La lectura de mercado: alivio puntual frente a persistencia de la inflación.",
+      "analisis": "Un dato en línea no cambia la ruta de la Fed, que proyecta más alzas en 2027.",
+      "implicaciones": "Tasas altas en EE. UU. por más tiempo.",
+      "que_vigilar": "Próximos datos de empleo y discursos de miembros de la Fed.",
+      "fuentes": [
+        {
+          "medio": "Forex Fundamentals",
+          "titulo": "US Inflation Rate (CPI) 10 December 2026: 3.7% vs 3.7% Forecast for November 2026",
+          "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10"
+        },
+        {
+          "medio": "Brisk Markets",
+          "titulo": "US CPI Data: Inflation Eases, but Can the Dollar Hold Its Gains?",
+          "url": "https://www.briskmarkets.com/blog/us-cpi-data-inflation-eases-but-can-the-dollar-hold-its-gains/"
+        }
+      ]
+    },
+    {
+      "titulo": "Cierre del Gobierno de EE. UU.: el Senado votaría la prórroga de la Cámara antes del plazo de esta noche",
       "categoria": "Política EE. UU.",
       "importancia": 4,
-      "resumen": "La Cámara de Representantes aprobó 344-74 un proyecto que financia el Gobierno hasta el 19 de marzo, sin límites a la guerra con Irán. En el Senado, según Bloomberg, la negociación de un paquete más amplio sigue frenada porque los demócratas exigen prohibir operaciones ofensivas contra Irán. La financiación vence al final del viernes 11.",
-      "por_que_importa": "Un cierre retrasaría datos oficiales y añadiría incertidumbre a mercados y a la política exterior de EE. UU.",
+      "resumen": "Tras el fracaso de un voto de procedimiento (45-50) sobre un paquete amplio, el Senado se encamina a votar la prórroga aprobada por la Cámara (344-74), que financia el Gobierno hasta el 19 de marzo sin límites a la guerra con Irán. HuffPost reporta que los demócratas cedieron en su exigencia de restringir fondos para la guerra; según otros reportes, si no hay consentimiento unánime la votación final podría pasar al sábado y causar un breve cierre.",
+      "por_que_importa": "Un cierre retrasaría datos oficiales y sumaría incertidumbre en un mercado ya golpeado.",
       "perspectivas": [
         {
-          "medio": "Bloomberg",
-          "enfoque": "Señala que la amenaza de cierre disminuye con la votación de la Cámara pero el Senado sigue dividido."
+          "medio": "HuffPost",
+          "enfoque": "Lo presenta como una concesión demócrata que disipa el drama."
         },
         {
-          "medio": "Al Jazeera",
-          "enfoque": "Enfatiza que el cierre sigue rondando pese al avance en la Cámara."
+          "medio": "Fox News",
+          "enfoque": "Enfatiza que los demócratas bloquearon el paquete republicano."
+        },
+        {
+          "medio": "The Hill",
+          "enfoque": "Destaca la búsqueda de un acuerdo para evitar el cierre y limitar la guerra."
         }
       ],
-      "coincidencias": "El resultado en la Cámara y el plazo del viernes.",
-      "diferencias": "El grado de riesgo de cierre que asigna cada medio.",
-      "analisis": "El amplio margen en la Cámara presiona al Senado a aceptar la prórroga corta si fracasa el paquete grande, según la cobertura.",
-      "implicaciones": "Volatilidad acotada; un cierre corto tendría efecto limitado en mercados.",
-      "que_vigilar": "Votación del Senado antes de la medianoche del viernes.",
+      "coincidencias": "Que la prórroga hasta marzo es la salida más probable.",
+      "diferencias": "Quién carga con la responsabilidad del bloqueo varía según el medio.",
+      "analisis": "Aplazar a marzo traslada la disputa sobre Irán al próximo año.",
+      "implicaciones": "Si se aprueba a tiempo, el efecto en mercados sería mínimo.",
+      "que_vigilar": "Votación del Senado y firma presidencial antes de la medianoche del viernes.",
       "fuentes": [
         {
-          "medio": "Bloomberg",
-          "titulo": "Shutdown Threat Eases With House Vote, Senate Split on Iran Military Limits",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/house-passes-shutdown-stopgap-while-iran-war-fight-stalls-senate"
+          "medio": "HuffPost",
+          "titulo": "Shutdown Drama Dissipates As Democrats Relent On Defunding Iran War",
+          "url": "https://www.huffpost.com/entry/government-shutdown-senate-house-cr_n_6b1ae208e4b0043a1fe3e72e"
         },
         {
-          "medio": "Al Jazeera",
-          "titulo": "US House passes stopgap funding bill as government shutdown looms",
-          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+          "medio": "Fox News",
+          "titulo": "Senate Dems blocked the GOP's attempt to thwart a shutdown, pass major bills",
+          "url": "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline"
+        },
+        {
+          "medio": "The Hill",
+          "titulo": "Senate zeroes in on deal to prevent shutdown, limit Iran war",
+          "url": "https://thehill.com/homenews/senate/6267375-defense-spending-iran-strike-debate/"
         }
       ]
     },
     {
-      "titulo": "El ataque al metanero catarí pone a prueba la mediación de Catar entre EE. UU. e Irán",
-      "categoria": "Geopolítica",
-      "importancia": 4,
-      "resumen": "Catar culpó a Irán del impacto contra su buque de GNL Umm Slal en Ormuz; Irán no lo reivindicó y su armada habló de minas. Según The Arab Weekly y Alhurra, el episodio presiona el papel mediador de Doha, que junto con Pakistán intenta acercar a Washington y Teherán. Las conversaciones sobre la navegación en Ormuz siguen estancadas.",
-      "por_que_importa": "Ormuz concentra buena parte del comercio de crudo y gas; la falta de un acuerdo mantiene la prima de riesgo en el petróleo.",
-      "perspectivas": [
-        {
-          "medio": "The Arab Weekly",
-          "enfoque": "Lo encuadra como una presión directa sobre la diplomacia catarí."
-        },
-        {
-          "medio": "Alhurra",
-          "enfoque": "Destaca que se trata de un ataque \"presunto\" y pone a prueba el rol de Doha."
-        },
-        {
-          "medio": "Xinhua",
-          "enfoque": "Ofrece un explicador de las causas de los frecuentes ataques a buques en Ormuz."
-        }
-      ],
-      "coincidencias": "Que la mediación se complica y Ormuz sigue sin acuerdo.",
-      "diferencias": "La atribución del ataque: Catar señala a Irán; Teherán lo niega.",
-      "analisis": "Si el principal mediador entra en conflicto con Irán, el canal diplomático se debilita, lo que podría prolongar la crisis.",
-      "implicaciones": "Precios del crudo y fletes sensibles a cualquier nuevo incidente.",
-      "que_vigilar": "Posibles medidas de Catar y avances del plan iraní para reabrir el estrecho.",
-      "fuentes": [
-        {
-          "medio": "The Arab Weekly",
-          "titulo": "Attack on Qatari LNG tanker puts Doha's mediation under pressure",
-          "url": "https://thearabweekly.com/attack-qatari-lng-tanker-puts-dohas-mediation-under-pressure"
-        },
-        {
-          "medio": "Alhurra",
-          "titulo": "Alleged Iranian Attack on Qatari Tanker Tests Doha's Mediation Role",
-          "url": "https://alhurra.com/en/60501"
-        },
-        {
-          "medio": "Xinhua",
-          "titulo": "Explainer: What's behind frequent tanker attacks in Strait of Hormuz",
-          "url": "https://english.news.cn/20261209/246f549d7edf4594993b81337be7a352/c.html"
-        }
-      ]
-    },
-    {
-      "titulo": "Ucrania, EE. UU. y Europa acuerdan posiciones para seguir las conversaciones de paz",
-      "categoria": "Geopolítica",
+      "titulo": "La UE prepara defensas comerciales frente a China; Pekín pide negociar",
+      "categoria": "Comercio",
       "importancia": 3,
-      "resumen": "El jefe negociador ucraniano, Rustem Umerov, dijo que delegaciones de Ucrania, EE. UU. y Europa discutieron cómo avanzar hacia un acuerdo, garantías de seguridad y reconstrucción, y que alcanzaron posiciones comunes sobre el proceso. El enviado estadounidense Jared Kushner coincidió, pero advirtió de \"desafíos significativos\". Según Al Jazeera, se aplazó una reunión entre Macron y Zelenski.",
-      "por_que_importa": "Un avance hacia la paz influiría en precios de energía y granos y en el gasto de defensa europeo.",
+      "resumen": "Según Bloomberg (vía Yahoo Finance), la UE despliega herramientas económicas defensivas dirigidas en la práctica a China y busca acercarse a socios como Canadá, Indonesia y Australia. Según el SCMP, China pidió a Europa resolver las disputas comerciales mediante negociación, mientras Francia advirtió de un déficit \"insostenible\".",
+      "por_que_importa": "Una guerra comercial UE–China podría desviar exportaciones chinas a otros mercados, incluida América Latina.",
       "perspectivas": [
         {
-          "medio": "The Spokesman-Review (AP)",
-          "enfoque": "Recoge las versiones de Umerov y Kushner sobre el avance."
+          "medio": "Bloomberg (vía Yahoo Finance)",
+          "enfoque": "Enfatiza el giro defensivo europeo."
         },
         {
-          "medio": "Al Jazeera",
-          "enfoque": "Enfatiza las dudas y la reunión aplazada entre Macron y Zelenski."
+          "medio": "South China Morning Post",
+          "enfoque": "Recoge el llamado chino al diálogo y la posición francesa."
         }
       ],
-      "coincidencias": "Que hubo coordinación entre Ucrania, EE. UU. y Europa sin un avance decisivo.",
-      "diferencias": "El tono: uno resalta el acuerdo de posiciones; el otro, los obstáculos.",
-      "analisis": "Rusia ha objetado la participación europea en esta etapa, lo que limita el alcance de estos acuerdos.",
-      "implicaciones": "Efecto de mercado limitado por ahora.",
-      "que_vigilar": "Concreción del intercambio de prisioneros y una nueva ronda con Rusia.",
+      "coincidencias": "La tensión comercial creciente entre ambos bloques.",
+      "diferencias": "Uno se centra en las medidas europeas; el otro, en la respuesta diplomática china.",
+      "analisis": "La UE busca reducir dependencia de China sin declarar una guerra comercial abierta.",
+      "implicaciones": "Posible mayor competencia de productos chinos en mercados latinoamericanos.",
+      "que_vigilar": "Detalle de las medidas de la Comisión Europea y la respuesta de Pekín.",
       "fuentes": [
         {
-          "medio": "The Spokesman-Review",
-          "titulo": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
-          "url": "https://www.spokesman.com/stories/2026/dec/09/ukraine-us-and-european-negotiators-discuss-furthe/"
+          "medio": "Bloomberg (vía Yahoo Finance)",
+          "titulo": "EU rolls out economic defenses aimed at China in all but name",
+          "url": "https://finance.yahoo.com/economy/policy/articles/eu-rolls-economic-defenses-aimed-144514022.html"
         },
         {
-          "medio": "Al Jazeera",
-          "titulo": "Ukraine, US and Europe weigh peace talks with Russia",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia"
+          "medio": "South China Morning Post",
+          "titulo": "China urges Europe to negotiate over trade as France warns of 'unsustainable' deficit",
+          "url": "https://scmp.com/news/china/diplomacy/article/3377694/china-urges-europe-negotiate-over-trade-france-warns-unsustainable-deficit"
         }
       ]
     }
   ],
-  "lectura_mercados": "Wall Street cerró casi sin cambios tras una caída intradía por el tono duro de la Fed; los chips compensaron. El petróleo bajó levemente por un aumento de inventarios en EE. UU., pese a la tensión en Ormuz. La TRM vigente para hoy baja a $3.486,37. Un ciclo de alzas de la Fed más largo y un menor recaudo fiscal en Colombia son riesgos para el peso y los TES. Hoy se conoce la inflación de EE. UU. de noviembre.",
+  "lectura_mercados": "Jornada de aversión al riesgo: Wall Street cayó cerca de 3 %, con la tecnología a la cabeza. La inflación de EE. UU. salió en línea, pero la Fed ya anticipó más alzas en 2027 y los inversionistas buscaron refugio en bonos y en el dólar. En Colombia, el dólar subió más de $45 y la TRM de hoy es $3.530,93. El petróleo se mantuvo cerca de US$90 (Brent). La incertidumbre fiscal local por la Ley de Rescate añade presión al peso.",
   "agenda": [
-    "Hoy, 10 de diciembre: inflación de EE. UU. de noviembre; propuestas formales de salario mínimo.",
-    "11 de diciembre: vence la financiación del Gobierno de EE. UU.; radicación prevista de la ponencia de la Ley de Rescate.",
+    "Hoy, 11 de diciembre: vence la financiación del Gobierno de EE. UU.; radicación prevista de la ponencia de la Ley de Rescate.",
     "14 de diciembre: inicio previsto de plenarias de la Ley de Rescate.",
     "15 de diciembre: plazo para un acuerdo sobre el salario mínimo.",
+    "16 de diciembre: fin del periodo ordinario del Congreso.",
     "18 de diciembre: decisión de tasas del BanRep.",
     "30 de diciembre: plazo para decretar el salario mínimo si no hay acuerdo."
   ],
-  "balance_cobertura": "No hay cifra oficial de Hacienda sobre el recaudo que se pierde por mantener los subsidios al diésel y al SOAT; las estimaciones citadas son de analistas (vía La Silla Vacía). Los medios difieren sobre quién propuso el desmonte del subsidio. El número de muertos del bombardeo en Valdivia es preliminar y varía entre 10 y 20 según la fuente. La cifra de déficit de la UPC es del Gobierno y no se contrastó con fuentes independientes. No se encontraron notas fechadas hoy con las propuestas formales del salario mínimo; se usan cifras públicas previas. Los cierres del Brent del 9 de diciembre difieren entre fuentes (US$89,70 a US$90,10); se usa US$90,10 y las variaciones se calculan frente al cierre previo. No se halló un cierre confiable de oro, café, COLCAP ni dólar spot colombiano, por lo que se omiten. En la cobertura de Irán, Catar y Teherán dan versiones opuestas del ataque al metanero.",
+  "balance_cobertura": "La cifra de 15 % que evaluaría el Gobierno para el salario mínimo proviene de versiones de prensa no confirmadas; la ministra dice que no hay cifra impuesta. El hueco de $15 billones en la Ley de Rescate es reportado por Cambio y no tiene confirmación oficial de Hacienda. No se encontraron notas de cobertura principal (Reuters, AP) para los cierres de Wall Street del 10 de diciembre; se usan reportes de mercado secundarios cuyas cifras coinciden entre sí. Las fechas y detalles del informe de Nvidia difieren entre fuentes. El cierre del petróleo proviene de una sola fuente. No se encontró un cierre confiable de oro, café ni COLCAP. No se hallaron noticias verificadas del día sobre Irán, por lo que el tema no se incluye. Para el dato de inflación de EE. UU. no se encontró la nota del BLS en la búsqueda; se cita un portal de calendario económico.",
   "mercados": [
     {
       "id": "trm",
@@ -360,11 +364,23 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3486.37,
-      "variacion_pct": -0.12,
+      "valor": 3530.93,
+      "variacion_pct": 1.28,
       "variacion_mes_pct": null,
-      "vigencia": "Vigente 10 dic",
+      "vigencia": "Vigente 11 dic",
       "fuente": "Superfinanciera (vía El Comercio / Colombia.com)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3531.5,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Promedio 10 dic",
+      "fuente": "Infobae"
     },
     {
       "id": "brent",
@@ -372,11 +388,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 90.1,
-      "variacion_pct": -0.72,
+      "valor": 90.18,
+      "variacion_pct": 0.53,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 9 dic",
-      "fuente": "Reportes de mercado (PrimeXBT)"
+      "vigencia": "Cierre 10 dic",
+      "fuente": "The Nation (Tailandia)"
     },
     {
       "id": "wti",
@@ -384,11 +400,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 82.01,
-      "variacion_pct": -0.34,
+      "valor": 81.91,
+      "variacion_pct": -0.12,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 9 dic",
-      "fuente": "Reportes de mercado"
+      "vigencia": "Cierre 10 dic",
+      "fuente": "The Nation (Tailandia)"
     },
     {
       "id": "sp500",
@@ -396,11 +412,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 7258.07,
-      "variacion_pct": 0.01,
+      "valor": 7046.57,
+      "variacion_pct": -2.91,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 9 dic",
-      "fuente": "AP (vía Greenwich Time)"
+      "vigencia": "Cierre 10 dic",
+      "fuente": "Portfolio Terminal / Stockmarketwatch"
     },
     {
       "id": "nasdaq",
@@ -408,11 +424,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 24063.38,
-      "variacion_pct": 0.16,
+      "valor": 23334.34,
+      "variacion_pct": -3.03,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 9 dic",
-      "fuente": "AP (vía Greenwich Time)"
+      "vigencia": "Cierre 10 dic",
+      "fuente": "Portfolio Terminal / Stockmarketwatch"
     },
     {
       "id": "dow",
@@ -420,11 +436,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 50735.17,
-      "variacion_pct": -0.01,
+      "valor": 49148.59,
+      "variacion_pct": -3.13,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 9 dic",
-      "fuente": "AP (vía Greenwich Time)"
+      "vigencia": "Cierre 10 dic",
+      "fuente": "Portfolio Terminal / Stockmarketwatch"
     }
   ],
   "macro": [
@@ -498,7 +514,7 @@
       "fecha_dato": "Plazo: 15 dic 2026",
       "fuente": "Portafolio",
       "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
-      "comentario": "CUT propone 38,5 %; escenarios técnicos entre 8 % y 10 %."
+      "comentario": "Propuestas formales del 10 dic: centrales 16 %, gremios 6,77 %."
     },
     {
       "nombre": "Desempleo EE. UU.",
@@ -534,11 +550,11 @@
     },
     {
       "nombre": "Inflación EE. UU. (mensual)",
-      "valor": "+0,4 %",
-      "fecha_dato": "Octubre 2026",
-      "fuente": "BLS",
-      "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
-      "comentario": "Subyacente +0,3 %; ambos por encima de lo esperado. Sin tasa anual oficial."
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
     },
     {
       "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
@@ -550,11 +566,11 @@
     },
     {
       "nombre": "Nivel de embalses (Colombia)",
-      "valor": "73,73 %",
-      "fecha_dato": "3 dic 2026",
-      "fuente": "MinEnergía (vía El Tiempo)",
-      "url": "https://www.eltiempo.com/economia/sectores/colombia-inicia-desde-hoy-modo-ahorro-de-energia-por-tension-bajaran-el-voltaje-para-gestionar-la-demanda-3606622",
-      "comentario": "Desde el 3 de diciembre se reduce el voltaje de las redes para gestionar la demanda; diciembre y enero, meses más críticos."
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
     }
   ],
   "cobertura": {
@@ -562,31 +578,26 @@
     "medios": [
       {
         "medio": "Infobae",
-        "articulos": 3,
-        "ok": true
-      },
-      {
-        "medio": "Al Jazeera",
-        "articulos": 3,
-        "ok": true
-      },
-      {
-        "medio": "El Heraldo",
         "articulos": 2,
         "ok": true
       },
       {
-        "medio": "La República",
+        "medio": "Semana",
         "articulos": 2,
         "ok": true
       },
       {
-        "medio": "La Silla Vacía",
+        "medio": "El Tiempo",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Portafolio",
+        "medio": "Minuto30",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Noticias RCN",
         "articulos": 1,
         "ok": true
       },
@@ -596,52 +607,77 @@
         "ok": true
       },
       {
-        "medio": "Telemedellín",
+        "medio": "El Universal",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "El Tiempo",
+        "medio": "Cámara de Representantes",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "CBS News",
+        "medio": "Bloomberg Línea",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "CNBC",
+        "medio": "La FM",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Reserva Federal",
+        "medio": "XTB",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Bloomberg",
+        "medio": "City A.M.",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Arab Weekly",
+        "medio": "FXStreet",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Alhurra",
+        "medio": "Portfolio Terminal",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Xinhua",
+        "medio": "Forex Fundamentals",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Spokesman-Review",
+        "medio": "Brisk Markets",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "HuffPost",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Fox News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Hill",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg (vía Yahoo Finance)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "South China Morning Post",
         "articulos": 1,
         "ok": true
       }
