@@ -1,0 +1,670 @@
+{
+  "fecha": "2026-12-12",
+  "generado": "2026-12-12T10:39:47.540959Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "El petróleo cae 6 % tras la salida de Netanyahu y el voto de la Cámara de EE. UU. contra la guerra con Irán; en Colombia, semana decisiva para la Ley de Rescate y el salario mínimo.",
+  "lo_esencial": [
+    "Gadi Eisenkot reemplazó a Netanyahu como primer ministro de Israel.",
+    "El Brent cayó 6 % a US$84,77, su menor cierre desde agosto; el WTI cerró en US$77,20.",
+    "EE. UU. evitó el cierre del Gobierno: el Senado aprobó la prórroga hasta el 19 de marzo.",
+    "El vicepresidente Restrepo dijo que el ajuste de $24 billones de la Ley de Rescate no tiene antecedentes; plenaria desde el lunes 14.",
+    "El Gobierno evaluaría un alza del salario mínimo cercana al 15 %; el plazo de acuerdo vence el martes 15.",
+    "La TRM del fin de semana es $3.507,07."
+  ],
+  "colombia": [
+    {
+      "titulo": "Ley de Rescate: el vicepresidente Restrepo advierte que el ajuste de $24 billones no tiene antecedentes; plenaria desde el lunes 14",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "El vicepresidente José Manuel Restrepo dijo en la asamblea de Asointermedias que la Ley de Rescate contempla un ajuste de unos $24 billones anuales, cerca de 4,7 % del PIB, y que \"nunca en la historia\" se había planteado uno de ese tamaño. Pidió austeridad real del propio Gobierno y advirtió que no lograr el ajuste traería pérdida de empleo y recesión. Según la Cámara, el segundo debate está previsto para el lunes 14 de diciembre; el periodo ordinario termina el 16. No se confirmó si la ponencia se radicó el 11, como estaba previsto.",
+      "por_que_importa": "Lo que apruebe el Congreso la próxima semana define la carga tributaria de 2027 y la credibilidad fiscal del país.",
+      "perspectivas": [
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Destaca la frase del vicepresidente sobre la magnitud inédita del ajuste."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Pone el acento en la advertencia de crisis fiscal si no se aprueba."
+        },
+        {
+          "medio": "Valora Analitik",
+          "enfoque": "Enfatiza que el proyecto tendrá que avanzar a contrarreloj en la Cámara."
+        }
+      ],
+      "coincidencias": "La cifra de $24 billones y que la votación decisiva es la próxima semana.",
+      "diferencias": "Unos medios se centran en la urgencia fiscal; otros, en el poco tiempo legislativo y los recortes al recaudo.",
+      "analisis": "Tras mantener los subsidios al diésel y al SOAT, el recaudo proyectado bajó, según la prensa. El Comité Autónomo de la Regla Fiscal advirtió, según reportes, que los cambios debilitan la estabilización de la deuda.",
+      "implicaciones": "Empresas grandes deben prever una sobretasa de renta (de 35 % a 40 % entre 2027 y 2030, según el texto discutido) y cambios de último minuto.",
+      "que_vigilar": "Texto de la ponencia, votación en plenarias del 14 y 15, y conciliación el 16.",
+      "fuentes": [
+        {
+          "medio": "El Colombiano",
+          "titulo": "\"Nunca en la historia se había contemplado un ajuste de $24 billones\": vicepresidente José Manuel Restrepo",
+          "url": "https://www.elcolombiano.com/negocios/jose-manuel-restrepo-ley-rescate-ajuste-fiscal-PH44704597"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "\"Nunca en la historia de Colombia se había contemplado un ajuste de ese tamaño\": José Manuel Restrepo sobre la Ley de Rescate",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/nunca-en-la-historia-de-colombia-se-habia-contemplado-un-ajuste-de-ese-tamano-jose-manuel-restrepo-sobre-la-ley-de-rescate/202651/"
+        },
+        {
+          "medio": "Valora Analitik",
+          "titulo": "Ley de Rescate Económico da paso clave, pero tendrá que avanzar a contrarreloj en la Cámara",
+          "url": "https://www.valoraanalitik.com/ley-de-rescate-economico-da-paso-clave-pero-tendra-que-avanzar-a-contrarreloj-en-la-camara/"
+        }
+      ]
+    },
+    {
+      "titulo": "Salario mínimo 2027: el Gobierno evaluaría un alza cercana al 15 %",
+      "categoria": "Laboral",
+      "importancia": 5,
+      "resumen": "Infobae, Bloomberg Línea y El Colombiano reportan que el Gobierno De la Espriella estaría estudiando un aumento cercano a 15 %, que llevaría el mínimo de $1.750.905 a unos $2.013.540 sin auxilio de transporte. No hay cifra oficial. Las propuestas formales en la mesa son 16 % de las centrales y 6,77 % de los gremios. El plazo para un acuerdo vence el martes 15.",
+      "por_que_importa": "Un alza de ese nivel, tras el 23 % de 2026, elevaría de forma importante los costos laborales en 2027.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Calcula cómo quedaría el salario con 15 % y lo compara con el alza de 2026."
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "enfoque": "Presenta la cifra en pesos y el contexto de la negociación."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Atribuye la cifra a lo que \"consideraría\" el Gobierno, con cautela."
+        }
+      ],
+      "coincidencias": "Que el 15 % es una cifra en evaluación, no una decisión.",
+      "diferencias": "El énfasis: impacto en el bolsillo del trabajador frente a costo para empleadores.",
+      "analisis": "Una cifra gubernamental cercana a la propuesta sindical reduce la probabilidad de un acuerdo con los gremios y aumenta la de un decreto. Según la cobertura, el Gobierno confía en lograr consenso.",
+      "implicaciones": "Las empresas deberían modelar un escenario de 15 % en sus presupuestos de 2027.",
+      "que_vigilar": "Sesiones de la mesa antes del 15 de diciembre y una eventual cifra oficial del Ministerio de Trabajo.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Salario mínimo 2027: en esto quedaría si se aumenta el 15%, que es la cifra que estaría estudiando el gobierno",
+          "url": "https://www.infobae.com/colombia/2026/12/11/salario-minimo-2027-en-esto-quedaria-si-se-aumenta-el-15-que-es-la-cifra-que-estaria-estudiando-el-gobierno-de-abelardo-de-la-espriella/"
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "titulo": "Salario mínimo 2027 en Colombia: así quedaría con el 15% que evaluaría Gobierno De la Espriella",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-2027-en-colombia-asi-quedaria-con-el-15-que-evaluaria-gobierno-de-la-espriella/"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "Salario mínimo de 2027: Gobierno De la Espriella consideraría incremento cercano al 15 %",
+          "url": "https://www.elcolombiano.com/negocios/gobierno-de-la-espriella-evaluaria-aumento-salario-minimo-DA44668319"
+        }
+      ]
+    },
+    {
+      "titulo": "El dólar cede tras tocar $3.550: la TRM del fin de semana es $3.507,07",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "La Superintendencia Financiera fijó la TRM en $3.507,07 para el 12 al 14 de diciembre, por debajo de los $3.530,93 del viernes. Según Portafolio, el dólar spot llegó a negociarse alrededor de $3.550 en su punto más alto durante la semana, presionado por la Fed. La caída del petróleo el viernes es un factor en contra del peso.",
+      "por_que_importa": "La tasa de cambio afecta costos de importación, deuda en dólares e ingresos de exportadores.",
+      "perspectivas": [
+        {
+          "medio": "Portafolio",
+          "enfoque": "Subraya que el dólar sigue subiendo al cierre del año."
+        },
+        {
+          "medio": "Colombia.com",
+          "enfoque": "Informa la TRM vigente y las cotizaciones en casas de cambio."
+        }
+      ],
+      "coincidencias": "El valor de la TRM vigente.",
+      "diferencias": "Las fuentes difieren sobre a qué sesión corresponde cada cifra de la semana.",
+      "analisis": "El peso quedó entre la presión de una Fed más dura y la del petróleo a la baja; el debate fiscal local suma incertidumbre.",
+      "implicaciones": "Importadores con pagos en enero deberían evaluar coberturas.",
+      "que_vigilar": "Apertura del lunes, votación de la Ley de Rescate y precio del crudo.",
+      "fuentes": [
+        {
+          "medio": "Portafolio",
+          "titulo": "Precio del dólar en Colombia sigue subiendo al cierre del año y ya se ubica por arriba de los $3.530",
+          "url": "https://www.portafolio.co/economia/finanzas/precio-del-dolar-en-colombia-sigue-subiendo-al-cierre-del-ano-y-ya-se-ubica-por-arriba-de-los-3-508100"
+        },
+        {
+          "medio": "Colombia.com",
+          "titulo": "Precio del dólar hoy en Colombia: cotización de este sábado 12 de diciembre de 2026",
+          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-sabado-12-de-diciembre-de-2026-616448"
+        }
+      ]
+    },
+    {
+      "titulo": "Informe de la FIP: ELN, Clan del Golfo y disidencias ejercen control social y político sobre comunidades",
+      "categoria": "Orden público",
+      "importancia": 3,
+      "resumen": "Según El Tiempo, un informe de la Fundación Ideas para la Paz (FIP) señala que el ELN, el Clan del Golfo y las disidencias de las FARC han desarrollado formas de control social y político más allá de la violencia armada; en el Catatumbo, el ELN domina la explotación de carbón. Semana reporta que, según inteligencia, el ELN está en 26 de los 40 municipios de Norte de Santander.",
+      "por_que_importa": "El control armado de economías locales, como el carbón, afecta la operación de empresas y cadenas de suministro en regiones clave.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Se centra en los hallazgos del informe sobre control de comunidades."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Pone el foco en la estrategia militar del Gobierno en el Catatumbo."
+        }
+      ],
+      "coincidencias": "La fuerte presencia del ELN en Norte de Santander.",
+      "diferencias": "Uno enfatiza el control social; el otro, la respuesta militar.",
+      "analisis": "El informe sugiere que la respuesta solo militar no basta para desmontar las economías ilegales; el Gobierno ha priorizado la ofensiva, incluidos bombardeos.",
+      "implicaciones": "Empresas mineras y de energía en Norte de Santander deben reforzar análisis de riesgo.",
+      "que_vigilar": "Respuesta del Gobierno al informe y evolución de las operaciones en el Catatumbo.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "El informe que revela el silencioso dominio de los grupos armados sobre las comunidades en Colombia",
+          "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-informe-que-revela-el-silencioso-dominio-de-los-grupos-armados-sobre-las-comunidades-en-colombia-3608603"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Esta es la nueva estrategia militar del nuevo Gobierno para enfrentar la escalada terrorista del ELN en el Catatumbo",
+          "url": "https://www.semana.com/politica/articulo/esta-es-la-nueva-estrategia-militar-del-nuevo-gobierno-para-enfrentar-la-escalada-terrorista-del-eln-en-el-catatumbo/202651/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Israel: Gadi Eisenkot reemplaza a Netanyahu como primer ministro",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "La Knesset aprobó el 10 de diciembre, por 58 votos a 50 y 11 abstenciones, un gobierno de minoría encabezado por Gadi Eisenkot, que juró de inmediato. La coalición de cinco partidos cuenta con el apoyo de la Lista Árabe Unida (Ra'am). Netanyahu, que sigue como diputado, dijo que trabajará para derribar al nuevo gobierno \"antes de lo que creen\".",
+      "por_que_importa": "El cambio en Israel puede alterar la dinámica de la guerra con Irán y la seguridad en Medio Oriente, con efecto directo en el petróleo.",
+      "perspectivas": [
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Lo presenta como la salida de Netanyahu tras una votación de confianza."
+        },
+        {
+          "medio": "NBC News",
+          "enfoque": "Destaca a Eisenkot como nuevo líder y el resultado de la votación clave."
+        },
+        {
+          "medio": "Euronews",
+          "enfoque": "Cubre el proceso de votación y la confirmación del nuevo gobierno."
+        }
+      ],
+      "coincidencias": "El resultado de la votación y la juramentación inmediata.",
+      "diferencias": "El énfasis en la fragilidad del gobierno de minoría varía entre medios.",
+      "analisis": "Un gobierno de minoría depende de apoyos externos, lo que lo hace vulnerable. Su postura sobre Irán será clave para los mercados.",
+      "implicaciones": "Menor prima de riesgo geopolítico si el nuevo gobierno favorece la desescalada; aún no hay señales oficiales.",
+      "que_vigilar": "Primeras decisiones de Eisenkot sobre Irán y Gaza.",
+      "fuentes": [
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+        },
+        {
+          "medio": "NBC News",
+          "titulo": "Gadi Eisenkot is Israel's new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+          "url": "https://www.nbcnews.com/world/middle-east/gadi-eisenkot-key-vote-israels-new-leader-netanyahu-rcna612331"
+        },
+        {
+          "medio": "Euronews",
+          "titulo": "Gadi Eisenkot confirmed as Israel's prime minister with Netanyahu ousted",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
+        }
+      ]
+    },
+    {
+      "titulo": "El petróleo se desploma 6 %: Brent en US$84,77, su menor cierre desde agosto",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "El Brent cerró el viernes en US$84,77 (−6 %) y el WTI en US$77,20; ambos perdieron más de 7 % en la semana. CNBC atribuye la caída al voto de la Cámara de EE. UU. para frenar la guerra con Irán (213-208, el cuarto de este año) y a la salida de Netanyahu. Analistas citados por la prensa advierten que el mercado descuenta la posibilidad de paz, no la paz: no hay un alto el fuego firmado y Ormuz sigue afectado.",
+      "por_que_importa": "Un petróleo más barato reduce ingresos fiscales y de exportación de Colombia, pero alivia costos de combustibles e inflación.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Vincula la caída al voto en la Cámara y al cambio de gobierno en Israel."
+        },
+        {
+          "medio": "Invezz",
+          "enfoque": "Advierte que la crisis de suministro está lejos de terminar."
+        },
+        {
+          "medio": "EnergyNow",
+          "enfoque": "Resalta la pérdida semanal de más de 7 % por esperanzas de paz."
+        }
+      ],
+      "coincidencias": "La magnitud de la caída y su relación con expectativas de desescalada.",
+      "diferencias": "Qué tan sostenible es la baja: unos la ven como cambio de tendencia; otros, como reacción a expectativas.",
+      "analisis": "La resolución de la Cámara necesita el Senado, que rechazó la anterior en noviembre, y la Casa Blanca se opone. El efecto práctico sobre la guerra es incierto.",
+      "implicaciones": "Menor recaudo petrolero para Colombia y posible presión sobre el peso; alivio para transportadores e industria.",
+      "que_vigilar": "Postura del Senado de EE. UU., señales de Irán sobre Ormuz y la política del nuevo gobierno israelí.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster",
+          "url": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html"
+        },
+        {
+          "medio": "Invezz",
+          "titulo": "Oil price falls 4% on Iran peace hopes, but a supply crisis is far from over",
+          "url": "https://invezz.com/au/news/2026/12/11/oil-price-falls-4percent-on-iran-peace-hopes-but-a-supply-crisis-is-far-from-over/"
+        },
+        {
+          "medio": "EnergyNow",
+          "titulo": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week",
+          "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+        },
+        {
+          "medio": "CBS News",
+          "titulo": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+          "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+        }
+      ]
+    },
+    {
+      "titulo": "EE. UU. evita el cierre del Gobierno: el Senado aprueba la prórroga hasta el 19 de marzo",
+      "categoria": "Política EE. UU.",
+      "importancia": 4,
+      "resumen": "El Senado aprobó el viernes, por 82 votos a 14, la prórroga presupuestal ya aprobada por la Cámara, horas antes del plazo de medianoche. El texto financia el Gobierno hasta el 19 de marzo y pasa a la firma del presidente Trump, quien indicó que la firmará. No incluye límites a la guerra con Irán.",
+      "por_que_importa": "Elimina un foco de incertidumbre para los mercados y la publicación de datos oficiales.",
+      "perspectivas": [
+        {
+          "medio": "NPR",
+          "enfoque": "Lo presenta como un acuerdo bipartidista de último momento."
+        },
+        {
+          "medio": "Newsmax",
+          "enfoque": "Subraya que fue una aprobación \"a la hora 11\"."
+        },
+        {
+          "medio": "Government Executive",
+          "enfoque": "Se centra en el efecto para la administración federal."
+        }
+      ],
+      "coincidencias": "El resultado y la fecha límite del 19 de marzo.",
+      "diferencias": "Quién cedió en la disputa sobre Irán, según el medio.",
+      "analisis": "La disputa sobre la guerra con Irán se traslada a marzo.",
+      "implicaciones": "Efecto neutro a positivo para mercados en el corto plazo.",
+      "que_vigilar": "Firma presidencial y negociación del presupuesto de largo plazo.",
+      "fuentes": [
+        {
+          "medio": "NPR",
+          "titulo": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "medio": "Newsmax",
+          "titulo": "Senate Passes 11th-Hour Stopgap Bill to Avert Shutdown",
+          "url": "https://www.newsmax.com/newsfront/senate-government-shutdown-funding-bill/2026/12/11/id/1279313/"
+        },
+        {
+          "medio": "Government Executive",
+          "titulo": "Government shutdown averted after Senate passes stopgap funding bill",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+        }
+      ]
+    },
+    {
+      "titulo": "Wall Street rebota el viernes pero cierra su peor semana reciente",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El viernes el Nasdaq subió 1,09 % y el S&P 500 0,28 %, mientras el Dow cayó 0,31 %. En la semana, el S&P 500 perdió 3,16 %, el Nasdaq 2,48 % y el Dow 3,48 %, golpeados por las dudas sobre la financiación de la inteligencia artificial y la señal de más alzas de la Fed.",
+      "por_que_importa": "La volatilidad en tecnología afecta portafolios y el apetito por activos de mercados emergentes.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Destaca el repunte del Nasdaq pese a la semana perdedora."
+        },
+        {
+          "medio": "Yahoo Finance",
+          "enfoque": "Enfatiza las pérdidas semanales tras la venta masiva."
+        },
+        {
+          "medio": "CEOeconomy",
+          "enfoque": "Presenta las cifras de cierre del S&P 500 y su balance semanal."
+        }
+      ],
+      "coincidencias": "El rebote del viernes y la semana negativa.",
+      "diferencias": "El peso relativo de la IA frente a la Fed en la explicación.",
+      "analisis": "El rebote es parcial; la incertidumbre sobre el gasto en IA sigue abierta.",
+      "implicaciones": "Más cautela de inversionistas internacionales frente a activos de riesgo.",
+      "que_vigilar": "Datos de la próxima semana y noticias sobre financiación de centros de datos.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        },
+        {
+          "medio": "Yahoo Finance",
+          "titulo": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+        },
+        {
+          "medio": "CEOeconomy",
+          "titulo": "S&P 500 rises 0.28% to 7,066.17 Friday but posts 3.16% weekly loss",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "El petróleo tuvo su peor día en meses y perdió más de 7 % en la semana por expectativas de desescalada con Irán, aunque no hay alto el fuego firmado. Wall Street rebotó el viernes, pero cerró una semana de pérdidas de entre 2,5 % y 3,5 %. La TRM bajó a $3.507,07 tras tocar máximos cerca de $3.550. Un crudo más barato reduce ingresos fiscales de Colombia justo cuando se vota la Ley de Rescate. Al ser edición de sábado, los precios son los del cierre del viernes.",
+  "agenda": [
+    "14 de diciembre: inicio previsto del segundo debate de la Ley de Rescate en la Cámara.",
+    "15 de diciembre: plazo para un acuerdo sobre el salario mínimo; salida prevista de plenarias de la Ley de Rescate.",
+    "16 de diciembre: fin del periodo ordinario del Congreso; conciliación prevista de la Ley de Rescate.",
+    "18 de diciembre: decisión de tasas del BanRep.",
+    "30 de diciembre: plazo para decretar el salario mínimo si no hay acuerdo.",
+    "19 de marzo de 2027: vence la nueva prórroga presupuestal de EE. UU."
+  ],
+  "balance_cobertura": "Edición de sábado: los mercados corresponden al cierre del viernes 11 de diciembre. No se confirmó si la ponencia de la Ley de Rescate para segundo debate se radicó el 11 de diciembre, como estaba previsto. El 15 % del salario mínimo es una cifra que el Gobierno \"evaluaría\" según la prensa, sin confirmación oficial. Las cifras de recaudo de la Ley de Rescate varían entre medios y no hay un dato oficial actualizado de Hacienda. El cierre del Dow difiere levemente entre fuentes (48.993,88 a 49.025,78); se usa el de CNBC. El cierre del WTI difiere levemente entre fuentes (76,95 a 77,20). La nota de El Tiempo sobre el informe de la FIP no indica la fecha exacta de publicación del informe. No se encontró cierre confiable de oro, café, COLCAP ni dólar spot colombiano para el viernes. La relación causal entre el voto de la Cámara de EE. UU., el cambio de gobierno en Israel y la caída del crudo es la que atribuyen los medios citados.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3507.07,
+      "variacion_pct": -0.68,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 12–14 dic",
+      "fuente": "Superfinanciera"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 84.77,
+      "variacion_pct": -6.0,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "EnergyNow / FinanceFeeds"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 77.2,
+      "variacion_pct": -5.75,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "EnergyNow / FinanceFeeds"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7066.17,
+      "variacion_pct": 0.28,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "CEOeconomy / CNBC"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 23587.96,
+      "variacion_pct": 1.09,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "CNBC"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 48993.88,
+      "variacion_pct": -0.31,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "CNBC"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "Centrales 16 %, gremios 6,77 %; el Gobierno evaluaría cerca de 15 % (sin cifra oficial)."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 23,
+    "medios": [
+      {
+        "medio": "El Colombiano",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Valora Analitik",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Infobae",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg Línea",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Colombia.com",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Euronews",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Invezz",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "EnergyNow",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CBS News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NPR",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Newsmax",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Government Executive",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Finance",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CEOeconomy",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
