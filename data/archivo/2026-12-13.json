@@ -1,0 +1,689 @@
+{
+  "fecha": "2026-12-13",
+  "generado": "2026-12-13T10:39:38.915040Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Semana decisiva en Colombia: el salario mínimo se definiría el lunes o martes y la Ley de Rescate llega a la plenaria; en el mundo, Putin acepta treguas de fiestas tras un ataque mortal en Zaporiyia.",
+  "lo_esencial": [
+    "MinTrabajo habla de \"voluntad de acuerdo\" para el salario mínimo 2027, pero aún no hay cifra; la mesa sesiona el lunes 14.",
+    "La Ley de Rescate llega el lunes 14 a la plenaria de la Cámara; el periodo ordinario termina el 16.",
+    "Tras el atentado con dron en Pasto, el Gobierno militariza la ciudad y EE. UU. restringe viajes de su personal a Nariño.",
+    "Ataques rusos contra buses en Zaporiyia dejan al menos 20 muertos; Putin acepta pausas de combate en fiestas.",
+    "El nuevo gobierno israelí de Eisenkot se enfoca en frenar el programa nuclear iraní, no en derrocar al régimen.",
+    "El Brent cerró la semana en US$84,77 (−7 %); la TRM del fin de semana es $3.507,07."
+  ],
+  "colombia": [
+    {
+      "titulo": "Salario mínimo 2027: MinTrabajo habla de \"voluntad de acuerdo\", pero aún no hay cifra",
+      "categoria": "Laboral",
+      "importancia": 5,
+      "resumen": "El viernes 11 de diciembre el Ministerio del Trabajo publicó un mensaje de acuerdo entre Gobierno, gremios y centrales para el aumento de 2027; minutos después lo retiró y lo cambió por una expresión de \"voluntad de alcanzar un acuerdo\", según El Espectador. La ministra Natalia López dijo que no hay acuerdo aún porque no hay cifra definida. La mesa sesiona el lunes 14; algunos medios dicen que la cifra se conocería ese día y otros que el martes 15, plazo legal. Las propuestas formales siguen siendo 6,77 % (gremios) y 16 % (centrales).",
+      "por_que_importa": "Un acuerdo concertado evitaría el decreto y daría certidumbre a los presupuestos de 2027.",
+      "perspectivas": [
+        {
+          "medio": "El Espectador",
+          "enfoque": "Subraya que aún no hay acuerdo y el cambio en el comunicado del ministerio."
+        },
+        {
+          "medio": "La FM",
+          "enfoque": "Presenta el anuncio como un acuerdo cuya cifra se conocerá el lunes."
+        },
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Enfatiza la \"plena disposición\" de las partes sin cifra definida."
+        }
+      ],
+      "coincidencias": "Que no se ha revelado un porcentaje y que la definición es esta semana.",
+      "diferencias": "Si existe o no un acuerdo: unos titulan que lo hay; otros, que solo hay voluntad.",
+      "analisis": "Que las partes hablen de consenso sugiere una cifra intermedia entre 6,77 % y 16 %, aunque ningún medio la ha confirmado. Versiones previas hablaban de un 15 % evaluado por el Gobierno.",
+      "implicaciones": "Las empresas deben tener listos escenarios de nómina para ajustar en cuanto se conozca la cifra.",
+      "que_vigilar": "Sesión del lunes 14 a las 9 a. m. y firma del acuerdo el 15.",
+      "fuentes": [
+        {
+          "medio": "El Espectador",
+          "titulo": "Salario mínimo 2027: aún no hay acuerdo, pero continúa la voluntad de diálogo",
+          "url": "https://www.elespectador.com/economia/hay-acuerdo-para-el-incremento-del-salario-minimo-2027-mintrabajo/"
+        },
+        {
+          "medio": "La FM",
+          "titulo": "Ministerio de Trabajo anuncia acuerdo entre Gobierno, gremios y sindicatos para definir el salario mínimo de 2027; la cifra se conocerá el lunes",
+          "url": "https://www.lafm.com.co/economia/aumento-salario-minimo-2027-minitrabajo-anuncia-acuerdo-419956"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Mintrabajo dice que hay plena disposición para definir el salario mínimo de 2027, pero aún no hay una cifra definida",
+          "url": "https://www.eltiempo.com/economia/sectores/mintrabajo-anuncia-un-acuerdo-para-definir-el-salario-minimo-de-2027-pero-aun-no-revela-la-cifra-3608771"
+        },
+        {
+          "medio": "Noticias RCN",
+          "titulo": "\"Las partes manifiestan su voluntad de alcanzar un acuerdo\": MinTrabajo sobre salario mínimo 2027",
+          "url": "https://www.noticiasrcn.com/economia/acuerdo-para-subir-el-salario-minimo-2027-1090974"
+        }
+      ]
+    },
+    {
+      "titulo": "Ley de Rescate llega mañana a la plenaria de la Cámara con el ajuste fiscal en discusión",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "El presidente de la Cámara, Nicolás Barguil, convocó el segundo debate para el lunes 14 de diciembre. El periodo ordinario termina el 16 y no se descartan sesiones extraordinarias. El vicepresidente José Manuel Restrepo dijo esta semana que el ajuste de unos $24 billones (4,7 % del PIB) no tiene antecedentes. El texto discutido incluye una sobretasa de renta para grandes empresas y, según reportes, la eliminación del impuesto al patrimonio desde 2027.",
+      "por_que_importa": "La votación define impuestos de 2027 y la credibilidad fiscal ante mercados y calificadoras.",
+      "perspectivas": [
+        {
+          "medio": "Valora Analitik",
+          "enfoque": "Enfatiza que el proyecto tendrá que avanzar a contrarreloj."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Recoge la convocatoria de Barguil para el 14 de diciembre."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Destaca la advertencia del vicepresidente sobre el tamaño del ajuste."
+        }
+      ],
+      "coincidencias": "La fecha del debate y el poco tiempo legislativo.",
+      "diferencias": "Unos priorizan la urgencia fiscal; otros, los cambios tributarios y el calendario.",
+      "analisis": "No se confirmó la radicación de la ponencia para segundo debate. Tras mantener los subsidios al diésel y al SOAT, el recaudo proyectado es menor que el inicial, según la prensa.",
+      "implicaciones": "Empresas grandes deben prepararse para cambios en renta y patrimonio; el resultado puede mover el peso y los TES.",
+      "que_vigilar": "Votaciones del 14 y 15, conciliación el 16 y eventual decreto de extraordinarias.",
+      "fuentes": [
+        {
+          "medio": "Valora Analitik",
+          "titulo": "Ley de Rescate Económico da paso clave, pero tendrá que avanzar a contrarreloj en la Cámara",
+          "url": "https://www.valoraanalitik.com/ley-de-rescate-economico-da-paso-clave-pero-tendra-que-avanzar-a-contrarreloj-en-la-camara/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "\"Convocaremos la sesión para el próximo 14 de diciembre\": Nicolás Barguil sobre debate de la Ley de Rescate Económico",
+          "url": "https://www.elheraldo.co/colombia/2026/12/07/convocaremos-la-sesion-para-el-proximo-14-de-diciembre-nicolas-barguil-sobre-debate-de-la-ley-de-rescate-economico-en-la-camara-de-representantes/"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "\"Nunca en la historia se había contemplado un ajuste de $24 billones\": vicepresidente José Manuel Restrepo",
+          "url": "https://www.elcolombiano.com/negocios/jose-manuel-restrepo-ley-rescate-ajuste-fiscal-PH44704597"
+        }
+      ]
+    },
+    {
+      "titulo": "Nariño: tras el atentado con dron en Pasto, el Gobierno militariza la ciudad y EE. UU. restringe viajes",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "El presidente De la Espriella denunció que el 9 de diciembre un dron con explosivos apuntó a su equipo de seguridad en Pasto; según su versión y medios, murió una mujer. El presidente atribuyó el ataque al bloque \"Jacobo Arenas\" del Estado Mayor Central. Anunció el despliegue de 300 policías militares en Pasto desde el 10 de diciembre y su extensión a otros municipios. Según El Tiempo, la Embajada de EE. UU. exigió a su personal autorización previa para viajar a Nariño.",
+      "por_que_importa": "La ola de ataques en Nariño, que incluye infraestructura energética y vial, eleva el riesgo para operaciones y transporte en el suroccidente.",
+      "perspectivas": [
+        {
+          "medio": "Cambio",
+          "enfoque": "Detalla cómo el dron cayó sobre una casa tras ser interceptado."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Recoge la confirmación del presidente del intento de atentado."
+        },
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Pone el foco en la alerta de EE. UU. y el consejo de seguridad."
+        }
+      ],
+      "coincidencias": "Que hubo un ataque con dron durante la visita presidencial y una víctima mortal.",
+      "diferencias": "El lugar donde cayó el dron y la autoría, que proviene de la versión oficial.",
+      "analisis": "Es un escalamiento simbólico: un ataque en la misma ciudad donde estaba el presidente. La respuesta prioriza presencia militar urbana.",
+      "implicaciones": "Empresas con operaciones en Nariño deben revisar protocolos de seguridad y logística.",
+      "que_vigilar": "Resultados de la militarización y nuevas acciones contra infraestructura.",
+      "fuentes": [
+        {
+          "medio": "Cambio",
+          "titulo": "Atentado contra De la Espriella en Pasto: el dron cayó sobre una casa después de que su esquema lo interceptara",
+          "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/los-detalles-detras-del-atentado-contra-el-presidente-abelardo-de-la-espriella-en-pasto"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "De La Espriella confirma intento de atentado en su contra en Pasto: \"Nos enviaron un dron que no impactó\"",
+          "url": "https://www.semana.com/nacion/articulo/de-la-espriella-confirma-intento-de-atentado-en-su-contra-en-pasto-nos-enviaron-un-dron-que-no-impacto/202656/"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Estados Unidos alerta sobre viajes a Nariño tras atentados: el presidente encabeza un consejo de seguridad en Pasto",
+          "url": "https://www.eltiempo.com/colombia/cali/estados-unidos-alerta-sobre-viajes-a-narino-tras-atentados-el-presidente-abelardo-de-la-espriella-encabeza-un-consejo-de-seguridad-en-pasto-3608063"
+        }
+      ]
+    },
+    {
+      "titulo": "BBVA Research prevé crecimiento de 2,1 % en 2027 y tasa del BanRep en 12,25 % hasta septiembre de 2027",
+      "categoria": "Economía",
+      "importancia": 3,
+      "resumen": "En su informe Situación Colombia de diciembre, BBVA Research proyecta que el PIB crecería 2,2 % en 2026, 2,1 % en 2027 y 3,0 % en 2028, y que el Banco de la República mantendría su tasa en 12,25 % hasta septiembre de 2027.",
+      "por_que_importa": "Anticipa un crédito caro por casi un año más, clave para decisiones de inversión y financiamiento.",
+      "perspectivas": [
+        {
+          "medio": "BBVA Research",
+          "enfoque": "Presenta un escenario de crecimiento moderado y política monetaria restrictiva prolongada."
+        },
+        {
+          "medio": "Portafolio",
+          "enfoque": "Cubre en paralelo los efectos tributarios de la Ley de Rescate en 2027."
+        }
+      ],
+      "coincidencias": "Un 2027 de crecimiento bajo con tasas altas.",
+      "diferencias": "No se encontraron proyecciones alternativas publicadas en los mismos días para contrastar.",
+      "analisis": "La proyección es coherente con una inflación de 6,62 % y con la Fed subiendo tasas. El escenario depende del resultado de la Ley de Rescate.",
+      "implicaciones": "Empresas deberían planear financiamiento con tasas altas durante buena parte de 2027.",
+      "que_vigilar": "Decisión del BanRep el 18 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "BBVA Research",
+          "titulo": "Situación Colombia. Diciembre 2026",
+          "url": "https://www.bbvaresearch.com/publicaciones/situacion-colombia-diciembre-2026/"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Noticias económicas de Colombia y el Mundo (portada)",
+          "url": "https://www.portafolio.co/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Ucrania: ataques rusos contra buses en Zaporiyia dejan al menos 20 muertos; Putin acepta treguas de fiestas",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Ataques rusos contra dos buses en Zaporiyia el viernes 11 de diciembre dejaron entre 20 y 26 muertos según la fuente (UPI: 20; Kyiv Post: 26). Horas después, Trump dijo que Putin aceptó pausar los combates del 31 de diciembre al 2 de enero y del 6 al 8 de enero; una pausa del 24 al 26 de diciembre seguía en discusión. Zelenski calificó el ataque de deliberado y respaldó una posible tregua.",
+      "por_que_importa": "Una tregua, aunque breve, sería la primera señal concreta de desescalada en meses, con efecto en energía y granos.",
+      "perspectivas": [
+        {
+          "medio": "Kyiv Post",
+          "enfoque": "Destaca el número de víctimas en vísperas de las treguas."
+        },
+        {
+          "medio": "UPI",
+          "enfoque": "Reporta la cifra de 20 muertos con datos de autoridades locales."
+        },
+        {
+          "medio": "Yahoo News (AP)",
+          "enfoque": "Contrapone el ataque con el anuncio de la tregua."
+        }
+      ],
+      "coincidencias": "El ataque contra buses civiles y el anuncio de treguas por fiestas.",
+      "diferencias": "El número de muertos varía entre 20 y 26.",
+      "analisis": "Las treguas propuestas son cortas y no implican un acuerdo de paz. No hay confirmación de que hayan entrado en vigor.",
+      "implicaciones": "Efecto limitado en mercados salvo que la tregua se amplíe.",
+      "que_vigilar": "Respuesta del Kremlin sobre la pausa del 24 al 26 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Kyiv Post",
+          "titulo": "Russia Kills 26 in Zaporizhzhia Bus Strikes Ahead of Holiday Ceasefires",
+          "url": "https://www.kyivpost.com/post/92766"
+        },
+        {
+          "medio": "UPI",
+          "titulo": "Russian attacks targeting municipal buses kill 20 in Zaporizhzhia, Ukraine",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/11/ukraine-russia-attack-zaporizhzhia/6211797007911"
+        },
+        {
+          "medio": "Yahoo News",
+          "titulo": "Russia hits Ukraine buses, killing 25, as Putin agrees to holiday truce",
+          "url": "https://www.yahoo.com/news/world/articles/ukraine-says-russia-behind-car-140528157.html"
+        }
+      ]
+    },
+    {
+      "titulo": "Putin: la guerra terminará solo cuando Rusia controle todo el Donbás",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "En su rueda de prensa anual del 10 de diciembre, Vladimir Putin dijo que la guerra terminará cuando Rusia tome el Donbás, lo que según él ocurrirá pronto. Presumió de ventaja nuclear táctica frente a la OTAN, prometió reforzar Kaliningrado y reconoció una escasez \"pequeña\" de combustible por ataques ucranianos a refinerías.",
+      "por_que_importa": "Confirma que Moscú no contempla un fin cercano de la guerra, pese a las treguas de fiestas.",
+      "perspectivas": [
+        {
+          "medio": "NPR",
+          "enfoque": "Destaca la confianza de Putin en su posición militar y su arsenal."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Resume cinco claves de la conferencia, incluida la economía."
+        },
+        {
+          "medio": "ABC News",
+          "enfoque": "Pone el foco en la condición del Donbás para terminar la guerra."
+        }
+      ],
+      "coincidencias": "El mensaje de que Rusia no busca un fin rápido sin ganancias territoriales.",
+      "diferencias": "Las cifras de territorio en manos de Ucrania varían según se hable de Donetsk o de todo el Donbás.",
+      "analisis": "La postura de Putin limita el alcance de las conversaciones lideradas por EE. UU.",
+      "implicaciones": "El gasto de defensa europeo seguirá alto; riesgo persistente para energía en Europa.",
+      "que_vigilar": "Próxima ronda de conversaciones y cumplimiento de las treguas.",
+      "fuentes": [
+        {
+          "medio": "NPR",
+          "titulo": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Five takeaways from Putin's four-hour press conference",
+          "url": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
+        },
+        {
+          "medio": "ABC News",
+          "titulo": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
+          "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+        }
+      ]
+    },
+    {
+      "titulo": "Israel: el gobierno de Eisenkot cambia el objetivo frente a Irán, de derrocar al régimen a frenar su programa nuclear",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "El acuerdo de coalición del nuevo primer ministro Gadi Eisenkot se compromete a impedir que Irán obtenga capacidad nuclear y a reparar relaciones internacionales, sin referencia explícita a derrocar a la República Islámica, según The Times of Israel e Iran International. Según Axios, el nuevo gobierno promete un cambio importante frente a las políticas de Netanyahu. Iran International reporta que Eisenkot no ve una necesidad urgente de atacar a Irán.",
+      "por_que_importa": "Un Israel menos inclinado a nuevos ataques reduce la prima de riesgo en el petróleo, que ya cayó 6 % el viernes.",
+      "perspectivas": [
+        {
+          "medio": "The Times of Israel",
+          "enfoque": "Resalta el compromiso de frenar un Irán nuclear y reparar lazos."
+        },
+        {
+          "medio": "Axios",
+          "enfoque": "Lo presenta como una ruptura con las políticas de Netanyahu."
+        },
+        {
+          "medio": "Iran International",
+          "enfoque": "Destaca que Eisenkot no ve urgente atacar a Irán."
+        }
+      ],
+      "coincidencias": "El cambio de énfasis: del cambio de régimen al control nuclear.",
+      "diferencias": "Qué tanto mantiene la opción militar: algunos análisis dicen que sigue sobre la mesa.",
+      "analisis": "Un enfoque más diplomático podría facilitar negociaciones sobre Ormuz, aunque Irán no ha respondido.",
+      "implicaciones": "Menor riesgo de picos en el crudo; menos ingresos petroleros para Colombia si el precio sigue bajando.",
+      "que_vigilar": "Primera reunión de Eisenkot con Washington y la reacción de Teherán.",
+      "fuentes": [
+        {
+          "medio": "The Times of Israel",
+          "titulo": "Eisenkot coalition deal vows to thwart nuclear Iran, repair international ties",
+          "url": "https://www.timesofisrael.com/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-repair-international-ties/"
+        },
+        {
+          "medio": "Axios",
+          "titulo": "Eisenkot's incoming government vows major break from Netanyahu's policies",
+          "url": "https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts"
+        },
+        {
+          "medio": "Iran International",
+          "titulo": "Eisenkot warns Israel's enemies but sees no urgent need to strike Iran",
+          "url": "https://www.iranintl.com/en/202612112068"
+        }
+      ]
+    },
+    {
+      "titulo": "Balance de la semana: petróleo −7 %, Wall Street −3 % y EE. UU. sin cierre del Gobierno",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El Brent cerró el viernes en US$84,77, con una caída semanal de más de 7 %, por expectativas de desescalada con Irán. El S&P 500 perdió 3,16 % en la semana y el Dow 3,48 %, por dudas sobre la financiación de la IA y la señal de más alzas de la Fed. El Senado aprobó la prórroga presupuestal hasta el 19 de marzo y evitó un cierre del Gobierno.",
+      "por_que_importa": "Un crudo más barato y un dólar fuerte son una combinación compleja para las cuentas externas y fiscales de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "EnergyNow",
+          "enfoque": "Atribuye la caída del crudo a las esperanzas de paz."
+        },
+        {
+          "medio": "Yahoo Finance",
+          "enfoque": "Enfatiza las pérdidas semanales en bolsa."
+        },
+        {
+          "medio": "NPR",
+          "enfoque": "Cubre la aprobación bipartidista que evitó el cierre."
+        }
+      ],
+      "coincidencias": "Una semana de alta volatilidad.",
+      "diferencias": "El peso de la geopolítica frente a la tecnología en las caídas.",
+      "analisis": "La caída del crudo descuenta paz, no la confirma; un tropiezo diplomático podría revertirla.",
+      "implicaciones": "Revisar supuestos de precio del petróleo en presupuestos de 2027.",
+      "que_vigilar": "Apertura de mercados el lunes y noticias sobre Irán.",
+      "fuentes": [
+        {
+          "medio": "EnergyNow",
+          "titulo": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes — WTI and Brent Lose More Than 7% for the Week",
+          "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
+        },
+        {
+          "medio": "Yahoo Finance",
+          "titulo": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+        },
+        {
+          "medio": "NPR",
+          "titulo": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Edición de domingo: los precios corresponden al cierre del viernes 11 de diciembre. El petróleo cerró su peor semana en meses por expectativas de paz en Medio Oriente, reforzadas por el giro del nuevo gobierno israelí. Wall Street perdió alrededor de 3 % en la semana. La TRM vigente hasta el lunes es $3.507,07. La semana que empieza trae la votación de la Ley de Rescate, el salario mínimo y la decisión del BanRep, todos con efecto potencial en el peso y los TES.",
+  "agenda": [
+    "14 de diciembre: segundo debate de la Ley de Rescate en la Cámara; sesión de la mesa del salario mínimo.",
+    "15 de diciembre: plazo legal para un acuerdo sobre el salario mínimo.",
+    "16 de diciembre: fin del periodo ordinario del Congreso; conciliación prevista de la Ley de Rescate.",
+    "18 de diciembre: decisión de tasas del BanRep.",
+    "24 a 26 de diciembre: posible tregua de Navidad en Ucrania, aún en discusión.",
+    "31 de diciembre a 2 de enero: tregua de Año Nuevo anunciada por Trump."
+  ],
+  "balance_cobertura": "Edición de domingo con poca producción informativa nueva en Colombia: varios temas se apoyan en notas de los últimos tres a cinco días. No se confirmó la radicación de la ponencia de la Ley de Rescate para segundo debate. El ministerio del Trabajo cambió su comunicado sobre el salario mínimo, por lo que los medios difieren sobre si hay acuerdo. La autoría del atentado en Pasto proviene de la versión del presidente; no hay confirmación judicial. El número de muertos en Zaporiyia varía entre 20 y 26 según la fuente, y las treguas de fiestas no se han verificado como vigentes. Para el tema de BBVA Research solo se cuenta con el informe de la entidad; la referencia a Portafolio es a su portada y no a una nota específica. Los mercados repiten el cierre del viernes; no se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3507.07,
+      "variacion_pct": -0.68,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 12–14 dic",
+      "fuente": "Superfinanciera"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 84.77,
+      "variacion_pct": -6.0,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "EnergyNow / FinanceFeeds"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 77.2,
+      "variacion_pct": -5.75,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "EnergyNow / FinanceFeeds"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7066.17,
+      "variacion_pct": 0.28,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "CEOeconomy / CNBC"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 23587.96,
+      "variacion_pct": 1.09,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "CNBC"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 48993.88,
+      "variacion_pct": -0.31,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 11 dic",
+      "fuente": "CNBC"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "MinTrabajo reporta voluntad de acuerdo sin cifra; centrales 16 %, gremios 6,77 %. Mesa el lunes 14."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 24,
+    "medios": [
+      {
+        "medio": "El Tiempo",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "NPR",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Espectador",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La FM",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Noticias RCN",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Valora Analitik",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Colombiano",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Cambio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "BBVA Research",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Kyiv Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "UPI",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "ABC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Times of Israel",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Axios",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Iran International",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "EnergyNow",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Finance",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
