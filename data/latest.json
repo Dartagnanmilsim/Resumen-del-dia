@@ -1,256 +1,334 @@
 {
-  "fecha": "2026-12-14",
-  "generado": "2026-12-14T10:39:35.592116Z",
+  "fecha": "2026-12-15",
+  "generado": "2026-12-15T10:39:39.149257Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "Arranca la semana decisiva: Colombia espera la cifra del salario mínimo y la votación de la Ley de Rescate, tras un ataque con drones que mató a seis militares; en Miami, el G20 y una cena Trump–Xi.",
+  "titular_del_dia": "Día clave en Colombia: arranca el último debate de la Ley de Rescate con la renta empresarial al 40 % y vence el plazo para acordar el salario mínimo; Wall Street cae y Trump defiende a Putin en el G20.",
   "lo_esencial": [
-    "La cifra del salario mínimo 2027 se conocería hoy o mañana; las propuestas van de 6,77 % a 16 %.",
-    "La Ley de Rescate se anuncia hoy en plenarias y su votación arrancaría el martes 15.",
-    "Seis militares murieron en un ataque con drones en Ábrego (Catatumbo); la Defensoría restringe su presencia en la zona.",
-    "Choque Gobierno–JEP por el arresto de un día ordenado a la ministra de Minas.",
-    "G20 en Miami: Trump y Xi cenarán el martes con la tregua comercial a punto de vencer.",
-    "BCE, Banco de Inglaterra y Banco de Japón decidirán tasas esta semana; se esperan alzas."
+    "Firmada la ponencia, la Ley de Rescate empieza hoy su último debate; el periodo ordinario vence mañana.",
+    "Vence hoy el primer plazo del salario mínimo; según El Colombiano, el alza estaría entre 10 % y 14 %.",
+    "Norte de Santander pide apoyo internacional para un canal humanitario en el Catatumbo.",
+    "Trump defendió a Putin en el G20 de Miami y anunció treguas de fiestas en Ucrania; hoy cena con Xi.",
+    "Wall Street cayó más de 1 %; el S&P 500 queda 10,7 % debajo de su récord.",
+    "La TRM baja levemente a $3.502,50; el Brent sigue cerca de US$85."
   ],
   "colombia": [
     {
-      "titulo": "Ley de Rescate entra a su recta final: se anuncia hoy en plenarias y la votación arrancaría el martes 15",
+      "titulo": "Ley de Rescate: firmada la ponencia, hoy arranca el último debate con la renta empresarial al 40 % en juego",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "Según Valora Analitik, el proyecto será anunciado este lunes 14 de diciembre en las plenarias de Cámara y Senado, con el objetivo de iniciar su discusión y votación el martes 15. El periodo ordinario termina el 16 y no se descartan sesiones extraordinarias. El texto incluye un plan de austeridad, reglas para que el Estado asuma deudas de la salud, la sobretasa de renta para grandes empresas y facultades para reorganizar la DIAN, según Infobae. El Gobierno ya descartó desmontar los subsidios al diésel y al SOAT.",
-      "por_que_importa": "La aprobación, o no, de la ley define los impuestos de 2027 y la señal fiscal ante calificadoras e inversionistas.",
+      "resumen": "Según Forbes Colombia, la ponencia para segundo debate quedó firmada el lunes 14 y las plenarias de Cámara y Senado iniciarían hoy, martes 15, la discusión y votación. El ministro del Interior confirmó el cronograma, según El Heraldo. El texto mantiene una sobretasa que lleva la renta de grandes empresas del 35 % al 40 % entre 2027 y 2030. Según El Colombiano, el Gobierno convocó a congresistas a la Casa de Nariño para asegurar los votos. El periodo ordinario vence mañana, 16 de diciembre.",
+      "por_que_importa": "Lo que se apruebe define la carga tributaria de las grandes empresas y la credibilidad fiscal del país.",
       "perspectivas": [
         {
-          "medio": "Valora Analitik",
-          "enfoque": "Describe el calendario ajustado de la recta final."
+          "medio": "Forbes Colombia",
+          "enfoque": "Destaca que la ley llega a plenarias con el recaudo aún por precisar."
         },
         {
-          "medio": "Infobae",
-          "enfoque": "Explica qué contiene el proyecto y su efecto en el bolsillo."
+          "medio": "El Colombiano",
+          "enfoque": "Recoge la alerta de la Andi de que Colombia tendría la segunda renta empresarial más alta del mundo."
         },
         {
-          "medio": "Semana",
-          "enfoque": "Recoge la convocatoria del presidente de la Cámara, Nicolás Barguil."
+          "medio": "El Heraldo",
+          "enfoque": "Informa el cronograma confirmado por el ministro del Interior."
         }
       ],
-      "coincidencias": "Que la decisión se tomará en la semana del 14 al 18 de diciembre.",
-      "diferencias": "La fecha exacta de inicio de la votación: unos hablan del 14 y otros del 15.",
-      "analisis": "Con poco tiempo y un recaudo ya recortado, el riesgo es aprobar un texto con menos ajuste del necesario o recurrir a extraordinarias. El vicepresidente Restrepo advirtió que el ajuste de $24 billones no tiene antecedentes.",
-      "implicaciones": "Las empresas deben estar listas para cambios tributarios desde enero y para movimientos en TES y dólar según el resultado.",
-      "que_vigilar": "Votación en plenarias desde el 15, conciliación el 16 y posible convocatoria a extraordinarias.",
+      "coincidencias": "Que la votación se concentra entre el 15 y el 16 de diciembre.",
+      "diferencias": "La Andi advierte por la competitividad; el Gobierno insiste en la urgencia fiscal.",
+      "analisis": "La Andi estima unos $10 billones de recaudo adicional por la sobretasa. El Observatorio Fiscal de la Javeriana, según Forbes, critica que se suban impuestos a unas firmas mientras se mantienen beneficios a grandes proyectos. Es probable que Cámara y Senado aprueben textos distintos y se requiera conciliación.",
+      "implicaciones": "Las grandes empresas deben modelar una tarifa de 40 % desde 2027; posible efecto en decisiones de inversión.",
+      "que_vigilar": "Votaciones de hoy y mañana, conciliación y eventual convocatoria a extraordinarias hasta el 18.",
       "fuentes": [
         {
-          "medio": "Valora Analitik",
-          "titulo": "Ley de rescate en recta final: entrará a discusiones en plenarias del Congreso este 15 de diciembre",
-          "url": "https://www.valoraanalitik.com/ley-de-rescate-en-recta-final-entrara-a-discusiones-en-plenarias-del-congreso-este-15-de-diciembre/"
+          "medio": "Forbes Colombia",
+          "titulo": "Ponencia de Ley de Rescate quedó firmada y el Congreso empezaría a debatirla este martes",
+          "url": "https://forbes.co/actualidad/ponencia-de-ley-de-rescate-quedo-firmada-y-el-congreso-empezaria-a-debatirla-este-martes"
         },
         {
-          "medio": "Infobae",
-          "titulo": "La Cámara de Representantes ya tiene fecha para el segundo debate de la Ley de Rescate",
-          "url": "https://www.infobae.com/colombia/2026/12/07/la-camara-de-representantes-ya-tiene-fecha-para-el-segundo-debate-de-la-ley-de-rescate-que-viene-para-el-bolsillo-de-los-colombianos/"
+          "medio": "El Heraldo",
+          "titulo": "Ministro del Interior confirmó que este lunes será presentada la ponencia de la Ley de Rescate para debatir el martes",
+          "url": "https://www.elheraldo.co/politica/2026/12/14/ministro-del-interior-confirmo-que-este-lunes-sera-presentada-la-ponencia-de-la-ley-de-rescate-para-debatir-el-martes/"
         },
         {
-          "medio": "Semana",
-          "titulo": "Debate de la Ley de Rescate comenzaría el 14 de diciembre en la plenaria de la Cámara, anunció el presidente Nicolás Barguil",
-          "url": "https://www.semana.com/politica/articulo/debate-de-la-ley-de-rescate-comenzaria-el-14-de-diciembre-en-la-plenaria-de-la-camara-anuncio-el-presidente-nicolas-barguil/202603/"
+          "medio": "El Colombiano",
+          "titulo": "Gobierno De la Espriella convoca a congresistas a la Casa de Nariño para salvar su reforma tributaria",
+          "url": "https://www.elcolombiano.com/negocios/reforma-tributaria-ley-rescate-ponentes-reunion-abelardo-CO44797445"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Ley de rescate económico, en recta final: Cámara y Senado la votan en plenarias desde el 14 de diciembre",
+          "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-economico-en-recta-final-camara-y-senado-la-votan-en-plenarias-desde-el-14-de-diciembre-508202"
         }
       ]
     },
     {
-      "titulo": "Salario mínimo 2027: hoy se conocería la cifra, con propuestas entre 6,77 % y 16 %",
+      "titulo": "Salario mínimo 2027: vence hoy el primer plazo legal; el alza estaría entre 10 % y 14 %, según El Colombiano",
       "categoria": "Laboral",
       "importancia": 5,
-      "resumen": "Según Infobae, la ministra del Trabajo, Natalia López, se comprometió a dar a conocer este lunes 14 la cifra del alza para 2027; otras fuentes hablan del martes 15. Gremios proponen 6,77 % ($1.869.441) y centrales 16 % ($2.031.050). Si hay concertación, sería la primera en tres años, después de que el alza de 2026 se fijó por decreto.",
-      "por_que_importa": "La cifra impacta nóminas, contratos indexados y la inflación de 2027.",
+      "resumen": "Hoy, 15 de diciembre, vence el primer plazo legal para un acuerdo. Según El Colombiano, con fuentes no oficiales, las partes habrían fijado un rango de entre 10 % y 14 %, lo que dejaría el mínimo entre $1,92 y $1,99 millones. El Tiempo reporta que centrales y gremios volvieron a la mesa el lunes con cifras separadas por casi 10 puntos (16 % y 6,77 %). No hay anuncio oficial del porcentaje.",
+      "por_que_importa": "La cifra define costos laborales de 2027 y afecta la inflación y los pagos indexados.",
       "perspectivas": [
         {
-          "medio": "Infobae",
-          "enfoque": "Destaca la voluntad de acuerdo tras la reunión del viernes."
+          "medio": "El Colombiano",
+          "enfoque": "Adelanta el rango de 10 % a 14 % con fuentes no oficiales."
         },
         {
           "medio": "El Tiempo",
-          "enfoque": "Recoge el pronunciamiento del ministerio tras las propuestas."
+          "enfoque": "Subraya la distancia entre las propuestas formales."
         },
         {
-          "medio": "Focus Noticias",
-          "enfoque": "Habla de un acercamiento y de que el aumento se conocería este lunes."
+          "medio": "Semana",
+          "enfoque": "Presenta la semana como clave para un acuerdo por consenso."
         }
       ],
-      "coincidencias": "Que hay voluntad de acuerdo y que la cifra se conocerá esta semana.",
-      "diferencias": "El día del anuncio (lunes o martes) y si ya existe un acuerdo cerrado.",
-      "analisis": "Un acuerdo concertado dentro del rango daría certidumbre; una cifra cercana al 15 %, mencionada por la prensa la semana pasada, elevaría costos laborales.",
-      "implicaciones": "Áreas de nómina deben estar listas para actualizar presupuestos de inmediato.",
-      "que_vigilar": "El anuncio oficial del Ministerio del Trabajo y la firma del acuerdo.",
+      "coincidencias": "Que el anuncio es inminente y que habría consenso tras tres años de decretos.",
+      "diferencias": "El rango filtrado frente a las propuestas formales que siguen sobre la mesa.",
+      "analisis": "Un alza de 10 % a 14 % superaría holgadamente la inflación de 6,62 %, lo que presionaría costos y precios en 2027, según la lógica de la indexación.",
+      "implicaciones": "Las empresas deberían presupuestar al menos un 10 % mientras se conoce la cifra.",
+      "que_vigilar": "Anuncio oficial del Ministerio del Trabajo hoy.",
       "fuentes": [
         {
-          "medio": "Infobae",
-          "titulo": "Salario mínimo de 2027: concluyó reunión clave entre el Gobierno, centrales obreras y empresarios con voluntad de alcanzar un acuerdo",
-          "url": "https://www.infobae.com/colombia/2026/12/11/colombia-logro-acuerdo-para-fijar-el-salario-minimo-de-2027-concluyo-reunion-clave-entre-el-gobierno-centrales-obreras-y-empresarios/"
+          "medio": "El Colombiano",
+          "titulo": "Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe",
+          "url": "https://www.elcolombiano.com/negocios/aumento-incremento-salario-minimo-2026-2027-colombia-AA44776053"
         },
         {
           "medio": "El Tiempo",
-          "titulo": "Mintrabajo se pronunció tras propuestas de salario mínimo 2027",
-          "url": "https://www.eltiempo.com/economia/sectores/mintrabajo-se-pronuncio-tras-propuestas-de-salario-minimo-2027-en-las-que-sindicatos-piden-aumento-de-16-y-empresarios-de-6-77-alcanzar-acuerdo-3608519"
+          "titulo": "Salario mínimo 2027: centrales y gremios vuelven a la mesa con cifras separadas por casi un 10 %, a un día del primer plazo legal",
+          "url": "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-y-gremios-vuelven-a-la-mesa-con-cifras-separadas-por-casi-un-10-a-un-dia-del-primer-plazo-legal-para-un-acuerdo-3609069"
         },
         {
-          "medio": "Focus Noticias",
-          "titulo": "Salario mínimo 2027: Gobierno, empresarios y sindicatos logran acercamiento y este lunes se conocería el aumento",
-          "url": "https://focusnoticias.com/salario-minimo-2027-gobierno-empresarios-y-sindicatos-logran-acercamiento-y-este-lunes-se-conoceria-el-aumento/"
+          "medio": "Semana",
+          "titulo": "Empezó una semana clave para la definición del salario mínimo 2027",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/empezo-una-semana-clave-para-la-definicion-del-salario-minimo-de-2027-se-vence-el-primer-plazo-para-fijar-el-aumento-por-consenso/202653/"
         }
       ]
     },
     {
-      "titulo": "Catatumbo: ataque con drones deja seis militares muertos; la Defensoría restringe su presencia",
+      "titulo": "Catatumbo pide apoyo internacional ante ataques con drones, desplazamientos y reclutamiento",
       "categoria": "Orden público",
-      "importancia": 5,
-      "resumen": "Un ataque con drones cargados de explosivos en Ábrego (Norte de Santander) dejó seis militares muertos y cuatro heridos, según la Segunda División del Ejército citada por EFE. La Defensoría del Pueblo suspendió temporalmente su presencia fuera de sus sedes de Ocaña y Cúcuta por riesgos de seguridad. El ataque se suma a otro con drones el 9 de diciembre en El Tarra. Los responsables no han sido identificados oficialmente.",
-      "por_que_importa": "El uso creciente de drones explosivos eleva el riesgo para la fuerza pública, la población y la infraestructura en una región fronteriza clave.",
+      "importancia": 4,
+      "resumen": "Las autoridades de Norte de Santander buscan apoyo internacional para abrir un canal humanitario en el Catatumbo, según Infobae. El alto consejero de paz, Luis Fernando Niño, advirtió sobre ataques con drones, desplazamientos y reclutamiento forzado, y dijo que la ONU, la OEA y la Defensoría no pueden permanecer en algunos territorios por falta de garantías. El fin de semana, un ataque con drones en Ábrego dejó seis militares muertos.",
+      "por_que_importa": "La crisis humanitaria y de seguridad en la frontera afecta comercio, transporte y operaciones energéticas en la región.",
       "perspectivas": [
         {
-          "medio": "Infobae (EFE)",
-          "enfoque": "Reporta el balance oficial y la decisión de la Defensoría."
+          "medio": "Infobae",
+          "enfoque": "Pone el foco en la petición de apoyo internacional y el canal humanitario."
         },
         {
-          "medio": "The Objective",
-          "enfoque": "Enmarca el hecho como un ataque con drones contra el Ejército."
-        },
-        {
-          "medio": "El Comercio (Perú)",
-          "enfoque": "Lo presenta en clave regional latinoamericana."
+          "medio": "Pares",
+          "enfoque": "Destaca la urgencia humanitaria y las restricciones de la Defensoría."
         }
       ],
-      "coincidencias": "El número de víctimas y el uso de drones.",
-      "diferencias": "Solo un medio menciona una posible autoría del ELN, sin confirmación oficial.",
-      "analisis": "La seguidilla de ataques con drones en Catatumbo y Nariño muestra un cambio de táctica de los grupos armados que exige nuevas capacidades antidrones.",
-      "implicaciones": "Empresas en Norte de Santander deben reforzar seguridad y prever restricciones de movilidad.",
-      "que_vigilar": "Identificación de responsables y respuesta militar del Gobierno.",
+      "coincidencias": "El deterioro de la seguridad y las limitaciones de las organizaciones humanitarias.",
+      "diferencias": "Uno enfatiza la gestión institucional; el otro, la situación de las comunidades.",
+      "analisis": "Que organismos humanitarios no puedan operar indica un nivel de control armado muy alto en la zona.",
+      "implicaciones": "Empresas con operaciones en Norte de Santander deben revisar planes de contingencia.",
+      "que_vigilar": "Respuesta de organismos internacionales y nuevas operaciones militares.",
       "fuentes": [
         {
           "medio": "Infobae",
-          "titulo": "Mueren seis militares por un ataque con drones en el noreste de Colombia",
-          "url": "https://www.infobae.com/america/agencias/2026/12/13/mueren-seis-militares-por-un-ataque-con-drones-en-el-noreste-de-colombia/"
+          "titulo": "Catatumbo busca apoyo internacional ante ataques con drones, desplazamientos y reclutamiento",
+          "url": "https://www.infobae.com/colombia/2026/12/15/catatumbo-busca-apoyo-internacional-ante-ataques-con-drones-desplazamientos-y-reclutamiento/"
         },
         {
-          "medio": "The Objective",
-          "titulo": "Un ataque con drones explosivos contra el Ejército deja seis militares muertos en Colombia",
-          "url": "https://theobjective.com/internacional/2026-12-13/ataque-drones-militares-muertos-colombia/"
-        },
-        {
-          "medio": "El Comercio (Perú)",
-          "titulo": "Colombia: mueren seis militares por un ataque con drones en región del Catatumbo",
-          "url": "https://elcomercio.pe/mundo/latinoamerica/colombia-mueren-seis-militares-por-un-ataque-con-drones-en-region-del-catatumbo-ultimas-noticia"
+          "medio": "Pares",
+          "titulo": "El Catatumbo vive sus horas más urgentes",
+          "url": "https://www.pares.com.co/el-catatumbo-vivie-sus-horas-mas-urgentes/"
         }
       ]
     },
     {
-      "titulo": "Choque Gobierno–JEP: arresto de un día a la ministra de Minas por no asistir a audiencias",
-      "categoria": "Justicia",
+      "titulo": "Riesgo de racionamiento: un apagón restaría entre 0,2 y 1 punto al PIB de 2027, según análisis de Infobae",
+      "categoria": "Energía",
       "importancia": 4,
-      "resumen": "La JEP ordenó un día de arresto contra la ministra de Minas y Energía, María Nohemí Arboleda, por no asistir a dos jornadas de una audiencia sobre desaparición forzada; su despacho atribuyó la ausencia a un problema de comunicación interna. El presidente De la Espriella calificó la decisión de \"afrenta a la democracia\", según Minuto30. El vicepresidente Restrepo la llamó \"abiertamente desproporcionada\". La JEP sustentó la sanción en la necesidad de verificar avances estatales en la búsqueda de desaparecidos.",
-      "por_que_importa": "La tensión entre el Ejecutivo y la justicia transicional puede afectar la gobernabilidad y la agenda del sector minero-energético en plena crisis por El Niño.",
+      "resumen": "Un análisis de Infobae estima que un racionamiento eléctrico entre febrero y mayo de 2027 por El Niño restaría entre 0,2 y 1,0 puntos al PIB y podría retrasar los recortes de tasas del Banco de la República. El embalse nacional estaba cerca de 74,5 %–74,7 %, por debajo de la meta de 80 %. En paralelo, el dólar cerró el lunes en un promedio cercano a $3.503 y la TRM de hoy es $3.502,50.",
+      "por_que_importa": "La energía es un insumo crítico para la industria; un racionamiento elevaría costos y precios.",
       "perspectivas": [
         {
-          "medio": "Portafolio",
-          "enfoque": "Explica qué pasó y las reacciones del Gobierno."
+          "medio": "Infobae",
+          "enfoque": "Calcula el posible costo económico de un racionamiento."
         },
         {
-          "medio": "El País (Cali)",
-          "enfoque": "Se centra en la decisión de la JEP y su motivo."
-        },
-        {
-          "medio": "Minuto30",
-          "enfoque": "Destaca la dura reacción del presidente."
+          "medio": "FXStreet",
+          "enfoque": "Vincula el movimiento del peso con la semana de decisión del BanRep."
         }
       ],
-      "coincidencias": "El motivo formal de la sanción y el rechazo del Gobierno.",
-      "diferencias": "El énfasis: el deber de comparecer ante la justicia frente a la proporcionalidad de la medida.",
-      "analisis": "Para el Gobierno, la medida es desproporcionada; para la JEP, es un instrumento para hacer cumplir sus órdenes en casos de víctimas. El choque se suma a otras tensiones institucionales.",
-      "implicaciones": "Posible distracción de la cartera de Minas en un momento crítico para el suministro eléctrico.",
-      "que_vigilar": "Recursos contra la decisión y si la ministra cumple el arresto.",
+      "coincidencias": "Que el riesgo energético es real aunque no hay racionamiento decretado.",
+      "diferencias": "El grado de impacto económico estimado varía según el escenario.",
+      "analisis": "El riesgo energético se suma a la inflación y a la incertidumbre fiscal como factores que pueden mantener altas las tasas.",
+      "implicaciones": "Industria intensiva en energía: revisar contratos y planes de autogeneración.",
+      "que_vigilar": "Boletines de XM y la decisión del BanRep del 18 de diciembre.",
       "fuentes": [
         {
-          "medio": "Portafolio",
-          "titulo": "Gobierno cuestiona orden de arresto de la JEP contra la ministra de Minas: ¿qué pasó?",
-          "url": "https://www.portafolio.co/economia/gobierno/gobierno-cuestiona-orden-de-arresto-de-la-jep-contra-la-ministra-de-minas-que-paso-508193"
+          "medio": "Infobae",
+          "titulo": "Posible racionamiento eléctrico elevaría el costo de los productos y servicios en Colombia durante un intenso fenómeno de El Niño",
+          "url": "https://www.infobae.com/colombia/2026/12/14/posible-racionamiento-electrico-elevaria-el-costo-de-los-productos-y-servicios-en-colombia-durante-un-intenso-fenomeno-de-el-nino/"
         },
         {
-          "medio": "El País (Cali)",
-          "titulo": "La JEP ordenó el arresto de la ministra de Minas, María Nohemí Arboleda, por ausencia en audiencias",
-          "url": "https://www.elpais.com.co/politica/la-jep-ordeno-el-arresto-de-la-ministra-de-minas-maria-nohemi-arboleda-por-ausencia-en-audiencias-1112.html"
+          "medio": "FXStreet",
+          "titulo": "Precio del Dólar en Colombia hoy 14 de diciembre: el peso colombiano se deprecia al inicio de la semana de la decisión de tasas",
+          "url": "https://www.fxstreet.es/news/precio-del-dolar-en-colombia-hoy-14-de-diciembre-el-peso-colombiano-se-deprecia-al-inicio-de-la-semana-de-la-decision-de-tasas-del-banco-de-la-republica-202612141450"
         },
         {
-          "medio": "Minuto30",
-          "titulo": "De la Espriella llamó «vergüenza» el arresto de la ministra de Minas ordenado por la JEP",
-          "url": "https://www.minuto30.com/de-la-espriella-verguenza-arresto-ministra-minas-jep/464041/"
+          "medio": "Infobae",
+          "titulo": "Precio del dólar en Colombia: tuvo una nueva bajada, pero sigue caro y así cerró el 14 de diciembre de 2026",
+          "url": "https://www.infobae.com/colombia/2026/12/14/dolar-hoy-en-colombia-cotizacion-de-cierre-del-14-de-diciembre/"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "Cumbre del G20 en Miami: Trump y Xi cenarán el martes con la tregua comercial a punto de vencer",
+      "titulo": "G20 en Miami: Trump defiende a Putin (\"se necesitan dos para bailar tango\") y anuncia treguas de fiestas",
       "categoria": "Geopolítica",
       "importancia": 5,
-      "resumen": "El G20 se reúne el 14 y 15 de diciembre en Trump National Doral, en Miami. Según Reuters, Trump ofrecerá una cena a Xi Jinping al cierre de la cumbre; la Casa Blanca dijo que no se esperan grandes anuncios, según el SCMP. El tema central sería extender la tregua comercial EE. UU.–China, que vence el 10 de enero. Putin no asistirá; lo representará el canciller Serguéi Lavrov.",
-      "por_que_importa": "Una prórroga o ruptura de la tregua comercial afecta precios globales, cadenas de suministro y demanda de materias primas.",
+      "resumen": "En la apertura del G20 en Trump National Doral, Trump respondió a críticas europeas sobre Putin diciendo que \"se necesitan dos para bailar tango\", según France 24. Putin intervino por video, criticó las sanciones europeas y negó haber invadido Ucrania, según TIME. Zelenski no fue invitado. Trump dijo que Rusia y Ucrania acordaron treguas temporales en las fiestas. La cena Trump–Xi está prevista para hoy.",
+      "por_que_importa": "Las señales sobre Ucrania y la relación EE. UU.–China mueven energía, comercio y mercados.",
       "perspectivas": [
         {
-          "medio": "Reuters (vía Yahoo)",
-          "enfoque": "Informa la cena y su contexto comercial."
+          "medio": "France 24",
+          "enfoque": "Destaca la defensa de Trump a Putin frente a las críticas europeas."
         },
         {
-          "medio": "South China Morning Post",
-          "enfoque": "Subraya que la Casa Blanca rebaja expectativas."
+          "medio": "TIME",
+          "enfoque": "Pone el foco en las críticas de Putin a las sanciones y su negación de la invasión."
         },
         {
-          "medio": "The Hill",
-          "enfoque": "Destaca que será la cuarta reunión del año entre ambos líderes."
+          "medio": "MS NOW",
+          "enfoque": "Subraya la ausencia de Zelenski y el anuncio de treguas."
         }
       ],
-      "coincidencias": "Que el comercio y la tregua serán el eje del encuentro.",
-      "diferencias": "El nivel de expectativas: desde un posible anuncio de prórroga hasta ningún resultado concreto.",
-      "analisis": "Las tensiones por las restricciones a chips avanzados siguen abiertas y pueden pesar en la conversación.",
-      "implicaciones": "Una extensión de la tregua daría alivio a mercados emergentes y exportadores de materias primas.",
-      "que_vigilar": "Comunicado final del G20 y cualquier anuncio tras la cena del martes.",
+      "coincidencias": "Que Ucrania dominó la primera jornada.",
+      "diferencias": "El tono: unos medios resaltan la tensión con Europa; otros, el avance de las treguas.",
+      "analisis": "La división entre EE. UU. y Europa sobre Rusia es visible. Las treguas anunciadas no se han verificado de forma independiente.",
+      "implicaciones": "Volatilidad política en Europa; atención al resultado de la cena con Xi para la tregua comercial.",
+      "que_vigilar": "Comunicado final del G20 y resultados de la cena Trump–Xi.",
       "fuentes": [
         {
-          "medio": "Reuters (vía Yahoo)",
-          "titulo": "Trump to host Xi for dinner at end of Miami G20 summit",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-host-xi-dinner-end-163746548.html"
+          "medio": "France 24",
+          "titulo": "Trump says 'it takes two to tango' as he defends Putin at G20 over Ukraine war",
+          "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
         },
         {
-          "medio": "South China Morning Post",
-          "titulo": "Trump to host Xi for dinner at Miami G20 but no major announcements expected: White House",
-          "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says"
+          "medio": "TIME",
+          "titulo": "Putin Criticizes European Sanctions Against Russia, Denies Ukraine Invasion at G20",
+          "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
         },
         {
-          "medio": "The Hill",
-          "titulo": "Donald Trump, Xi Jinping to meet in Miami during G20",
-          "url": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/"
+          "medio": "MS NOW",
+          "titulo": "Live updates: World leaders arrive at G20 summit at Trump's Doral Miami golf club",
+          "url": "https://www.ms.now/liveblog/g20-summit-trump-miami-live-updates"
         }
       ]
     },
     {
-      "titulo": "Semana de bancos centrales: se esperan alzas del BCE, el Banco de Inglaterra y el Banco de Japón",
+      "titulo": "Wall Street cae más de 1 %: el S&P 500 queda 10,7 % debajo de su récord",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El lunes 14 el S&P 500 cayó 1,15 % a 6.984,58, el Dow 1,01 % y el Nasdaq 1,18 %, tras borrar un alza inicial. Los reportes de mercado atribuyen la caída a temores de una Fed más dura y de recesión. El S&P 500 queda 10,67 % por debajo de su máximo del 6 de octubre, zona de corrección técnica.",
+      "por_que_importa": "Una corrección prolongada reduce el apetito por riesgo y puede presionar el peso y los activos colombianos.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo Finance (AP)",
+          "enfoque": "Presenta las cifras de cierre de los principales índices."
+        },
+        {
+          "medio": "Bell Recap",
+          "enfoque": "Destaca la caída de bancos y tecnología."
+        },
+        {
+          "medio": "Stock Titan",
+          "enfoque": "Enfatiza el giro desde las ganancias iniciales."
+        }
+      ],
+      "coincidencias": "La magnitud de la caída.",
+      "diferencias": "El peso relativo de la Fed y de los temores de recesión.",
+      "analisis": "El mercado pasó de preocuparse por la IA a preocuparse por el ciclo económico.",
+      "implicaciones": "Mayor cautela de inversionistas internacionales frente a emergentes.",
+      "que_vigilar": "Decisiones de bancos centrales esta semana y datos de actividad en EE. UU.",
+      "fuentes": [
+        {
+          "medio": "Yahoo Finance",
+          "titulo": "How major US stock indexes fared Monday 12/14/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        },
+        {
+          "medio": "Bell Recap",
+          "titulo": "Stock Market Today: S&P 500 Falls 1.15% as Banks, Tech Slide",
+          "url": "https://bellrecap.com/stock-market-today-december-14-2026"
+        },
+        {
+          "medio": "Stock Titan",
+          "titulo": "Stock Market Today, December 14, 2026: Stocks Close Lower After Early Gains",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Arabia Saudita reporta a la OPEP una caída de 12 % en su producción; el crudo sigue cerca de mínimos",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "Arabia Saudita informó a la OPEP que produjo 9,30 millones de barriles diarios en noviembre, 12 % menos que en octubre, según Bloomberg. La OPEP también recortó su estimado de crecimiento de la demanda en 2026. El Brent cerró el lunes casi sin cambios en US$84,78 y el WTI en US$77,52, y el martes temprano bajaba por temores de exceso de oferta, según CNBC.",
+      "por_que_importa": "El precio del crudo determina buena parte de los ingresos fiscales y de exportación de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "Bloomberg",
+          "enfoque": "Informa la caída de producción reportada por Arabia Saudita."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Enfatiza que el crudo baja por exceso de oferta pese al recorte saudí."
+        },
+        {
+          "medio": "Arab News",
+          "enfoque": "Recoge la tensión entre menor producción y sobreoferta global."
+        }
+      ],
+      "coincidencias": "Que la menor producción saudí no ha bastado para subir los precios.",
+      "diferencias": "Algunos análisis señalan que el suministro saudí al mercado subió pese a la menor producción.",
+      "analisis": "El mercado pesa más las expectativas de paz en Medio Oriente y la sobreoferta de 2027 que los recortes puntuales.",
+      "implicaciones": "Un crudo cerca de US$85 reduce ingresos fiscales de Colombia frente a lo presupuestado.",
+      "que_vigilar": "Situación en Ormuz y próxima reunión de la OPEP+.",
+      "fuentes": [
+        {
+          "medio": "Bloomberg",
+          "titulo": "Saudi Arabia Reports 12% Drop in Oil Output to OPEC, Lowest Since August",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+          "url": "https://cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html"
+        },
+        {
+          "medio": "Arab News",
+          "titulo": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+          "url": "https://www.arabnews.com/energy/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-3016507"
+        }
+      ]
+    },
+    {
+      "titulo": "Semana de bancos centrales: BCE y Banco de Inglaterra el jueves, Banco de Japón y BanRep el viernes",
       "categoria": "Economía global",
       "importancia": 4,
-      "resumen": "Tras el alza de la Fed, el BCE (jueves 17) subiría su tasa de depósito de 2,50 % a 2,75 %, según la encuesta de Reuters citada por la prensa. El Banco de Inglaterra (jueves 17) podría subir de 4,00 % a 4,25 %, aunque es la decisión más incierta. El Banco de Japón (viernes 18) subiría de 1,25 % a 1,50 %, según los mercados de swaps.",
-      "por_que_importa": "Un endurecimiento global encarece el crédito y presiona a monedas emergentes como el peso.",
+      "resumen": "Tras el alza de la Fed, se espera que el BCE suba su tasa de depósito de 2,50 % a 2,75 % y el Banco de Japón de 1,25 % a 1,50 %, según encuestas y mercados citados por la prensa. La decisión del Banco de Inglaterra es la más incierta. El Banco de la República decide el viernes 18; Infobae cita pronósticos de que mantendría su tasa en 12,25 %.",
+      "por_que_importa": "Un endurecimiento global limita el margen del BanRep y encarece el financiamiento externo.",
       "perspectivas": [
         {
           "medio": "FXStreet",
-          "enfoque": "Enfatiza que el foco pasa a Europa y Asia con más alzas esperadas."
+          "enfoque": "Señala que el foco pasa a Europa y Asia con más alzas esperadas."
         },
         {
           "medio": "TalkMarkets",
-          "enfoque": "Combina la agenda de bancos centrales con el G20 y la tregua comercial."
+          "enfoque": "Conecta las decisiones con el G20 y la tregua comercial."
         }
       ],
-      "coincidencias": "Alzas probables en el BCE y el Banco de Japón.",
-      "diferencias": "El Banco de Inglaterra: unos esperan alza; otros analistas, una pausa.",
-      "analisis": "Un ciclo de alzas casi simultáneo en el G7 refleja inflación persistente tras el choque energético.",
-      "implicaciones": "El BanRep, que decide el 18, tendrá poco margen para bajar tasas.",
-      "que_vigilar": "Mensajes sobre el fin de los ciclos de alzas.",
+      "coincidencias": "Alzas probables del BCE y del Banco de Japón.",
+      "diferencias": "El Banco de Inglaterra: alza o pausa.",
+      "analisis": "Un endurecimiento simultáneo en economías avanzadas reduce el atractivo relativo de los activos emergentes.",
+      "implicaciones": "El crédito seguirá caro en Colombia en 2027.",
+      "que_vigilar": "Decisiones del 17 y 18 de diciembre.",
       "fuentes": [
         {
           "medio": "FXStreet",
@@ -263,104 +341,18 @@
           "url": "https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t"
         }
       ]
-    },
-    {
-      "titulo": "Israel–Irán: Eisenkot habría rechazado un plan de ataques; Trump dice que su postura es \"similar\" a la de Netanyahu",
-      "categoria": "Geopolítica",
-      "importancia": 4,
-      "resumen": "Según el Canal 14 israelí (vía Yahoo), el nuevo primer ministro Gadi Eisenkot rechazó un plan aprobado por EE. UU. para nuevos ataques a gran escala contra Irán. El 14 de diciembre, Trump dijo que la actitud de Eisenkot hacia Irán es \"similar\" a la de Netanyahu, según Middle East Monitor. AP informó que Trump recibirá a Eisenkot en Florida para conversaciones.",
-      "por_que_importa": "La línea de Israel frente a Irán incide en el riesgo en Ormuz y en el precio del petróleo.",
-      "perspectivas": [
-        {
-          "medio": "Yahoo (Canal 14)",
-          "enfoque": "Reporta el supuesto rechazo de Eisenkot al plan de ataques."
-        },
-        {
-          "medio": "Middle East Monitor",
-          "enfoque": "Destaca la lectura de Trump sobre la continuidad."
-        },
-        {
-          "medio": "PBS NewsHour (AP)",
-          "enfoque": "Informa sobre la próxima reunión en Florida."
-        }
-      ],
-      "coincidencias": "Que la política de Israel frente a Irán está en redefinición.",
-      "diferencias": "Si Eisenkot representa continuidad o ruptura frente a Netanyahu.",
-      "analisis": "Las señales son mixtas: su partido dijo antes que apoyaría una operación conjunta, y ahora se reporta lo contrario. Faltan definiciones oficiales.",
-      "implicaciones": "Volatilidad en el crudo según las señales que salgan de la reunión con Trump.",
-      "que_vigilar": "Reunión Trump–Eisenkot y la situación en Ormuz.",
-      "fuentes": [
-        {
-          "medio": "Yahoo News",
-          "titulo": "Eisenkot rejects reported US-approved Iran strike plan as Lapid reaches out to Ukraine - Channel 14",
-          "url": "https://www.yahoo.com/news/politics/articles/eisenkot-rejects-reported-us-approved-205112176.html"
-        },
-        {
-          "medio": "Middle East Monitor",
-          "titulo": "Trump says Israel's new premier Eisenkot's attitude on Iran 'similar' to Netanyahu",
-          "url": "https://www.middleeastmonitor.com/20261214-trump-says-israels-new-premier-eisenkots-attitude-on-iran-similar-to-netanyahu"
-        },
-        {
-          "medio": "PBS NewsHour",
-          "titulo": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
-          "url": "https://pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida"
-        }
-      ]
-    },
-    {
-      "titulo": "Mercados abren la semana al alza; el petróleo rebota tras su peor semana en meses",
-      "categoria": "Mercados",
-      "importancia": 4,
-      "resumen": "Las bolsas asiáticas subieron el lunes: el Nikkei ganó 2,1 % y el Kospi 1,9 %. Los futuros del S&P 500 avanzaban cerca de 0,7 %. El Brent subía 0,3 % a unos US$85 tras perder 7,5 % la semana pasada. Irán dijo que cinco tanqueros chocaron con minas en Ormuz el domingo, mientras el Comando Central de EE. UU. afirmó que ningún buque fue alcanzado.",
-      "por_que_importa": "El tono de los mercados globales influye en el peso y en los activos colombianos en una semana con decisiones clave.",
-      "perspectivas": [
-        {
-          "medio": "CNBC",
-          "enfoque": "Destaca el alza de futuros tras una semana perdedora."
-        },
-        {
-          "medio": "Euronews",
-          "enfoque": "Pone el foco en el rebote del petróleo desde mínimos de cuatro meses."
-        },
-        {
-          "medio": "Swissinfo (Bloomberg)",
-          "enfoque": "Enmarca el arranque en una semana cargada de eventos."
-        }
-      ],
-      "coincidencias": "Un arranque positivo tras la venta de la semana pasada.",
-      "diferencias": "Las versiones sobre Ormuz: Irán reporta tanqueros afectados; EE. UU. lo niega.",
-      "analisis": "El rebote es técnico mientras persisten las dudas sobre la financiación de la IA y las alzas de tasas.",
-      "implicaciones": "Volatilidad esperada en el dólar en Colombia ante decisiones locales y externas.",
-      "que_vigilar": "Cierre de Wall Street y movimientos del crudo ante noticias de Ormuz.",
-      "fuentes": [
-        {
-          "medio": "CNBC",
-          "titulo": "Stock futures rise following a losing week for traders: Live updates",
-          "url": "https://cnbc.com/2026/12/13/stock-market-today-live-updates.html"
-        },
-        {
-          "medio": "Euronews",
-          "titulo": "European stocks edge higher as oil rebounds from four-month lows",
-          "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
-        },
-        {
-          "medio": "Swissinfo",
-          "titulo": "Stocks Rise at Start of Event-Packed Week, Oil Up: Markets Wrap",
-          "url": "https://www.swissinfo.ch/eng/stocks-rise-at-start-of-event-packed-week,-oil-up:-markets-wrap/92535621"
-        }
-      ]
     }
   ],
-  "lectura_mercados": "Los mercados globales abrieron la semana al alza tras la fuerte venta de la semana pasada: Asia subió y los futuros de Wall Street avanzaban. El Brent rebotaba hacia US$85 tras caer 7,5 % la semana pasada. Los precios de la tabla corresponden al cierre del viernes 11 y a la TRM vigente hasta hoy ($3.507,07). La semana trae alzas esperadas en Europa y Japón, el G20, la Ley de Rescate, el salario mínimo y el BanRep el viernes 18.",
+  "lectura_mercados": "Wall Street cayó más de 1 % el lunes por temores a una Fed dura y a una recesión, y el S&P 500 entró en zona de corrección. El petróleo se mantuvo cerca de mínimos de cuatro meses pese a la menor producción saudí. El peso estuvo estable: la TRM de hoy es $3.502,50. La votación de la Ley de Rescate y la cifra del salario mínimo pueden mover el dólar y los TES esta semana, antes del BanRep del viernes.",
   "agenda": [
-    "Hoy, 14 de diciembre: anuncio de la Ley de Rescate en plenarias; mesa del salario mínimo; inicia el G20 en Miami.",
-    "15 de diciembre: votación de la Ley de Rescate; plazo para acuerdo del salario mínimo; cena Trump–Xi.",
+    "Hoy, 15 de diciembre: inicia el último debate de la Ley de Rescate; vence el plazo para acordar el salario mínimo; cena Trump–Xi en el G20.",
     "16 de diciembre: fin del periodo ordinario del Congreso.",
     "17 de diciembre: decisiones del BCE y del Banco de Inglaterra.",
-    "18 de diciembre: decisiones del Banco de Japón y del Banco de la República.",
+    "18 de diciembre: decisiones del Banco de Japón y del Banco de la República; posibles extraordinarias para la Ley de Rescate.",
+    "30 de diciembre: plazo para decretar el salario mínimo si no hay acuerdo.",
     "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
   ],
-  "balance_cobertura": "Los mercados de la tabla corresponden al cierre del viernes 11 de diciembre; los movimientos del lunes son de apertura y premercado. Las fuentes difieren sobre si la votación de la Ley de Rescate empieza el 14 o el 15, y sobre si la cifra del salario mínimo se conoce el lunes o el martes. No se confirmó la radicación de la ponencia para segundo debate. La autoría del ataque en Catatumbo no ha sido confirmada oficialmente. El supuesto rechazo de Eisenkot a un plan de ataques proviene del Canal 14 israelí y no fue confirmado por su oficina. Las versiones de Irán y EE. UU. sobre tanqueros afectados en Ormuz son contradictorias. Las expectativas de tasas de bancos centrales son de analistas y mercados, no decisiones.",
+  "balance_cobertura": "El rango de 10 % a 14 % para el salario mínimo proviene de fuentes no oficiales citadas por El Colombiano. No se encontró confirmación de un anuncio oficial de la cifra el 14 de diciembre. No hay cifra oficial actualizada de Hacienda sobre el recaudo de la Ley de Rescate; el estimado de $10 billones por la sobretasa es de la Andi. El análisis sobre el costo de un racionamiento es de Infobae, no de una entidad oficial. Las treguas en Ucrania anunciadas por Trump no se han verificado de forma independiente. El cierre del petróleo proviene de reportes de mercado secundarios. No se encontraron cierres confiables de oro, café ni COLCAP.",
   "mercados": [
     {
       "id": "trm",
@@ -368,11 +360,23 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3507.07,
-      "variacion_pct": -0.68,
+      "valor": 3502.5,
+      "variacion_pct": -0.13,
       "variacion_mes_pct": null,
-      "vigencia": "Vigente 12–14 dic",
-      "fuente": "Superfinanciera"
+      "vigencia": "Vigente 15 dic",
+      "fuente": "Superfinanciera (vía Colombia.com)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3503.0,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Promedio 14 dic",
+      "fuente": "Wilkinson PC"
     },
     {
       "id": "brent",
@@ -380,11 +384,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 84.77,
-      "variacion_pct": -6.0,
+      "valor": 84.78,
+      "variacion_pct": 0.01,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 11 dic",
-      "fuente": "EnergyNow / FinanceFeeds"
+      "vigencia": "Cierre 14 dic",
+      "fuente": "The Circuitry / Profile News"
     },
     {
       "id": "wti",
@@ -392,11 +396,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 77.2,
-      "variacion_pct": -5.75,
+      "valor": 77.52,
+      "variacion_pct": 0.41,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 11 dic",
-      "fuente": "EnergyNow / FinanceFeeds"
+      "vigencia": "Cierre 14 dic",
+      "fuente": "The Circuitry / Profile News"
     },
     {
       "id": "sp500",
@@ -404,11 +408,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 7066.17,
-      "variacion_pct": 0.28,
+      "valor": 6984.58,
+      "variacion_pct": -1.15,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 11 dic",
-      "fuente": "CEOeconomy / CNBC"
+      "vigencia": "Cierre 14 dic",
+      "fuente": "AP (vía Yahoo Finance)"
     },
     {
       "id": "nasdaq",
@@ -416,11 +420,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 23587.96,
-      "variacion_pct": 1.09,
+      "valor": 23308.75,
+      "variacion_pct": -1.18,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 11 dic",
-      "fuente": "CNBC"
+      "vigencia": "Cierre 14 dic",
+      "fuente": "AP (vía Yahoo Finance)"
     },
     {
       "id": "dow",
@@ -428,11 +432,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 48993.88,
-      "variacion_pct": -0.31,
+      "valor": 48499.55,
+      "variacion_pct": -1.01,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 11 dic",
-      "fuente": "CNBC"
+      "vigencia": "Cierre 14 dic",
+      "fuente": "AP (vía Yahoo Finance)"
     }
   ],
   "macro": [
@@ -506,7 +510,7 @@
       "fecha_dato": "Plazo: 15 dic 2026",
       "fuente": "Portafolio",
       "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
-      "comentario": "MinTrabajo reporta voluntad de acuerdo sin cifra; centrales 16 %, gremios 6,77 %. Mesa el lunes 14."
+      "comentario": "Primer plazo legal vence hoy; según El Colombiano, el alza estaría entre 10 % y 14 % (sin confirmación oficial)."
     },
     {
       "nombre": "Desempleo EE. UU.",
@@ -574,32 +578,22 @@
         "ok": true
       },
       {
-        "medio": "Valora Analitik",
+        "medio": "El Colombiano",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "FXStreet",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Forbes Colombia",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Semana",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "El Tiempo",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Focus Noticias",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "The Objective",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "El Comercio (Perú)",
+        "medio": "El Heraldo",
         "articulos": 1,
         "ok": true
       },
@@ -609,52 +603,52 @@
         "ok": true
       },
       {
-        "medio": "El País (Cali)",
+        "medio": "El Tiempo",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Minuto30",
+        "medio": "Semana",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Reuters (vía Yahoo)",
+        "medio": "Pares",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "South China Morning Post",
+        "medio": "France 24",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Hill",
+        "medio": "TIME",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "FXStreet",
+        "medio": "MS NOW",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "TalkMarkets",
+        "medio": "Yahoo Finance",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Yahoo News",
+        "medio": "Bell Recap",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Middle East Monitor",
+        "medio": "Stock Titan",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "PBS NewsHour",
+        "medio": "Bloomberg",
         "articulos": 1,
         "ok": true
       },
@@ -664,12 +658,12 @@
         "ok": true
       },
       {
-        "medio": "Euronews",
+        "medio": "Arab News",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Swissinfo",
+        "medio": "TalkMarkets",
         "articulos": 1,
         "ok": true
       }

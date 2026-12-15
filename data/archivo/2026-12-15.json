@@ -1,0 +1,673 @@
+{
+  "fecha": "2026-12-15",
+  "generado": "2026-12-15T10:39:39.149257Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Día clave en Colombia: arranca el último debate de la Ley de Rescate con la renta empresarial al 40 % y vence el plazo para acordar el salario mínimo; Wall Street cae y Trump defiende a Putin en el G20.",
+  "lo_esencial": [
+    "Firmada la ponencia, la Ley de Rescate empieza hoy su último debate; el periodo ordinario vence mañana.",
+    "Vence hoy el primer plazo del salario mínimo; según El Colombiano, el alza estaría entre 10 % y 14 %.",
+    "Norte de Santander pide apoyo internacional para un canal humanitario en el Catatumbo.",
+    "Trump defendió a Putin en el G20 de Miami y anunció treguas de fiestas en Ucrania; hoy cena con Xi.",
+    "Wall Street cayó más de 1 %; el S&P 500 queda 10,7 % debajo de su récord.",
+    "La TRM baja levemente a $3.502,50; el Brent sigue cerca de US$85."
+  ],
+  "colombia": [
+    {
+      "titulo": "Ley de Rescate: firmada la ponencia, hoy arranca el último debate con la renta empresarial al 40 % en juego",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "Según Forbes Colombia, la ponencia para segundo debate quedó firmada el lunes 14 y las plenarias de Cámara y Senado iniciarían hoy, martes 15, la discusión y votación. El ministro del Interior confirmó el cronograma, según El Heraldo. El texto mantiene una sobretasa que lleva la renta de grandes empresas del 35 % al 40 % entre 2027 y 2030. Según El Colombiano, el Gobierno convocó a congresistas a la Casa de Nariño para asegurar los votos. El periodo ordinario vence mañana, 16 de diciembre.",
+      "por_que_importa": "Lo que se apruebe define la carga tributaria de las grandes empresas y la credibilidad fiscal del país.",
+      "perspectivas": [
+        {
+          "medio": "Forbes Colombia",
+          "enfoque": "Destaca que la ley llega a plenarias con el recaudo aún por precisar."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Recoge la alerta de la Andi de que Colombia tendría la segunda renta empresarial más alta del mundo."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Informa el cronograma confirmado por el ministro del Interior."
+        }
+      ],
+      "coincidencias": "Que la votación se concentra entre el 15 y el 16 de diciembre.",
+      "diferencias": "La Andi advierte por la competitividad; el Gobierno insiste en la urgencia fiscal.",
+      "analisis": "La Andi estima unos $10 billones de recaudo adicional por la sobretasa. El Observatorio Fiscal de la Javeriana, según Forbes, critica que se suban impuestos a unas firmas mientras se mantienen beneficios a grandes proyectos. Es probable que Cámara y Senado aprueben textos distintos y se requiera conciliación.",
+      "implicaciones": "Las grandes empresas deben modelar una tarifa de 40 % desde 2027; posible efecto en decisiones de inversión.",
+      "que_vigilar": "Votaciones de hoy y mañana, conciliación y eventual convocatoria a extraordinarias hasta el 18.",
+      "fuentes": [
+        {
+          "medio": "Forbes Colombia",
+          "titulo": "Ponencia de Ley de Rescate quedó firmada y el Congreso empezaría a debatirla este martes",
+          "url": "https://forbes.co/actualidad/ponencia-de-ley-de-rescate-quedo-firmada-y-el-congreso-empezaria-a-debatirla-este-martes"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "Ministro del Interior confirmó que este lunes será presentada la ponencia de la Ley de Rescate para debatir el martes",
+          "url": "https://www.elheraldo.co/politica/2026/12/14/ministro-del-interior-confirmo-que-este-lunes-sera-presentada-la-ponencia-de-la-ley-de-rescate-para-debatir-el-martes/"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "Gobierno De la Espriella convoca a congresistas a la Casa de Nariño para salvar su reforma tributaria",
+          "url": "https://www.elcolombiano.com/negocios/reforma-tributaria-ley-rescate-ponentes-reunion-abelardo-CO44797445"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Ley de rescate económico, en recta final: Cámara y Senado la votan en plenarias desde el 14 de diciembre",
+          "url": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-economico-en-recta-final-camara-y-senado-la-votan-en-plenarias-desde-el-14-de-diciembre-508202"
+        }
+      ]
+    },
+    {
+      "titulo": "Salario mínimo 2027: vence hoy el primer plazo legal; el alza estaría entre 10 % y 14 %, según El Colombiano",
+      "categoria": "Laboral",
+      "importancia": 5,
+      "resumen": "Hoy, 15 de diciembre, vence el primer plazo legal para un acuerdo. Según El Colombiano, con fuentes no oficiales, las partes habrían fijado un rango de entre 10 % y 14 %, lo que dejaría el mínimo entre $1,92 y $1,99 millones. El Tiempo reporta que centrales y gremios volvieron a la mesa el lunes con cifras separadas por casi 10 puntos (16 % y 6,77 %). No hay anuncio oficial del porcentaje.",
+      "por_que_importa": "La cifra define costos laborales de 2027 y afecta la inflación y los pagos indexados.",
+      "perspectivas": [
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Adelanta el rango de 10 % a 14 % con fuentes no oficiales."
+        },
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Subraya la distancia entre las propuestas formales."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Presenta la semana como clave para un acuerdo por consenso."
+        }
+      ],
+      "coincidencias": "Que el anuncio es inminente y que habría consenso tras tres años de decretos.",
+      "diferencias": "El rango filtrado frente a las propuestas formales que siguen sobre la mesa.",
+      "analisis": "Un alza de 10 % a 14 % superaría holgadamente la inflación de 6,62 %, lo que presionaría costos y precios en 2027, según la lógica de la indexación.",
+      "implicaciones": "Las empresas deberían presupuestar al menos un 10 % mientras se conoce la cifra.",
+      "que_vigilar": "Anuncio oficial del Ministerio del Trabajo hoy.",
+      "fuentes": [
+        {
+          "medio": "El Colombiano",
+          "titulo": "Salario mínimo para 2027 se fijaría entre $1,92 millones y $1,99 millones; esto se sabe",
+          "url": "https://www.elcolombiano.com/negocios/aumento-incremento-salario-minimo-2026-2027-colombia-AA44776053"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Salario mínimo 2027: centrales y gremios vuelven a la mesa con cifras separadas por casi un 10 %, a un día del primer plazo legal",
+          "url": "https://www.eltiempo.com/economia/salario-minimo-2027-centrales-y-gremios-vuelven-a-la-mesa-con-cifras-separadas-por-casi-un-10-a-un-dia-del-primer-plazo-legal-para-un-acuerdo-3609069"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Empezó una semana clave para la definición del salario mínimo 2027",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/empezo-una-semana-clave-para-la-definicion-del-salario-minimo-de-2027-se-vence-el-primer-plazo-para-fijar-el-aumento-por-consenso/202653/"
+        }
+      ]
+    },
+    {
+      "titulo": "Catatumbo pide apoyo internacional ante ataques con drones, desplazamientos y reclutamiento",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "Las autoridades de Norte de Santander buscan apoyo internacional para abrir un canal humanitario en el Catatumbo, según Infobae. El alto consejero de paz, Luis Fernando Niño, advirtió sobre ataques con drones, desplazamientos y reclutamiento forzado, y dijo que la ONU, la OEA y la Defensoría no pueden permanecer en algunos territorios por falta de garantías. El fin de semana, un ataque con drones en Ábrego dejó seis militares muertos.",
+      "por_que_importa": "La crisis humanitaria y de seguridad en la frontera afecta comercio, transporte y operaciones energéticas en la región.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Pone el foco en la petición de apoyo internacional y el canal humanitario."
+        },
+        {
+          "medio": "Pares",
+          "enfoque": "Destaca la urgencia humanitaria y las restricciones de la Defensoría."
+        }
+      ],
+      "coincidencias": "El deterioro de la seguridad y las limitaciones de las organizaciones humanitarias.",
+      "diferencias": "Uno enfatiza la gestión institucional; el otro, la situación de las comunidades.",
+      "analisis": "Que organismos humanitarios no puedan operar indica un nivel de control armado muy alto en la zona.",
+      "implicaciones": "Empresas con operaciones en Norte de Santander deben revisar planes de contingencia.",
+      "que_vigilar": "Respuesta de organismos internacionales y nuevas operaciones militares.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Catatumbo busca apoyo internacional ante ataques con drones, desplazamientos y reclutamiento",
+          "url": "https://www.infobae.com/colombia/2026/12/15/catatumbo-busca-apoyo-internacional-ante-ataques-con-drones-desplazamientos-y-reclutamiento/"
+        },
+        {
+          "medio": "Pares",
+          "titulo": "El Catatumbo vive sus horas más urgentes",
+          "url": "https://www.pares.com.co/el-catatumbo-vivie-sus-horas-mas-urgentes/"
+        }
+      ]
+    },
+    {
+      "titulo": "Riesgo de racionamiento: un apagón restaría entre 0,2 y 1 punto al PIB de 2027, según análisis de Infobae",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "Un análisis de Infobae estima que un racionamiento eléctrico entre febrero y mayo de 2027 por El Niño restaría entre 0,2 y 1,0 puntos al PIB y podría retrasar los recortes de tasas del Banco de la República. El embalse nacional estaba cerca de 74,5 %–74,7 %, por debajo de la meta de 80 %. En paralelo, el dólar cerró el lunes en un promedio cercano a $3.503 y la TRM de hoy es $3.502,50.",
+      "por_que_importa": "La energía es un insumo crítico para la industria; un racionamiento elevaría costos y precios.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Calcula el posible costo económico de un racionamiento."
+        },
+        {
+          "medio": "FXStreet",
+          "enfoque": "Vincula el movimiento del peso con la semana de decisión del BanRep."
+        }
+      ],
+      "coincidencias": "Que el riesgo energético es real aunque no hay racionamiento decretado.",
+      "diferencias": "El grado de impacto económico estimado varía según el escenario.",
+      "analisis": "El riesgo energético se suma a la inflación y a la incertidumbre fiscal como factores que pueden mantener altas las tasas.",
+      "implicaciones": "Industria intensiva en energía: revisar contratos y planes de autogeneración.",
+      "que_vigilar": "Boletines de XM y la decisión del BanRep del 18 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Posible racionamiento eléctrico elevaría el costo de los productos y servicios en Colombia durante un intenso fenómeno de El Niño",
+          "url": "https://www.infobae.com/colombia/2026/12/14/posible-racionamiento-electrico-elevaria-el-costo-de-los-productos-y-servicios-en-colombia-durante-un-intenso-fenomeno-de-el-nino/"
+        },
+        {
+          "medio": "FXStreet",
+          "titulo": "Precio del Dólar en Colombia hoy 14 de diciembre: el peso colombiano se deprecia al inicio de la semana de la decisión de tasas",
+          "url": "https://www.fxstreet.es/news/precio-del-dolar-en-colombia-hoy-14-de-diciembre-el-peso-colombiano-se-deprecia-al-inicio-de-la-semana-de-la-decision-de-tasas-del-banco-de-la-republica-202612141450"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Precio del dólar en Colombia: tuvo una nueva bajada, pero sigue caro y así cerró el 14 de diciembre de 2026",
+          "url": "https://www.infobae.com/colombia/2026/12/14/dolar-hoy-en-colombia-cotizacion-de-cierre-del-14-de-diciembre/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "G20 en Miami: Trump defiende a Putin (\"se necesitan dos para bailar tango\") y anuncia treguas de fiestas",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "En la apertura del G20 en Trump National Doral, Trump respondió a críticas europeas sobre Putin diciendo que \"se necesitan dos para bailar tango\", según France 24. Putin intervino por video, criticó las sanciones europeas y negó haber invadido Ucrania, según TIME. Zelenski no fue invitado. Trump dijo que Rusia y Ucrania acordaron treguas temporales en las fiestas. La cena Trump–Xi está prevista para hoy.",
+      "por_que_importa": "Las señales sobre Ucrania y la relación EE. UU.–China mueven energía, comercio y mercados.",
+      "perspectivas": [
+        {
+          "medio": "France 24",
+          "enfoque": "Destaca la defensa de Trump a Putin frente a las críticas europeas."
+        },
+        {
+          "medio": "TIME",
+          "enfoque": "Pone el foco en las críticas de Putin a las sanciones y su negación de la invasión."
+        },
+        {
+          "medio": "MS NOW",
+          "enfoque": "Subraya la ausencia de Zelenski y el anuncio de treguas."
+        }
+      ],
+      "coincidencias": "Que Ucrania dominó la primera jornada.",
+      "diferencias": "El tono: unos medios resaltan la tensión con Europa; otros, el avance de las treguas.",
+      "analisis": "La división entre EE. UU. y Europa sobre Rusia es visible. Las treguas anunciadas no se han verificado de forma independiente.",
+      "implicaciones": "Volatilidad política en Europa; atención al resultado de la cena con Xi para la tregua comercial.",
+      "que_vigilar": "Comunicado final del G20 y resultados de la cena Trump–Xi.",
+      "fuentes": [
+        {
+          "medio": "France 24",
+          "titulo": "Trump says 'it takes two to tango' as he defends Putin at G20 over Ukraine war",
+          "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
+        },
+        {
+          "medio": "TIME",
+          "titulo": "Putin Criticizes European Sanctions Against Russia, Denies Ukraine Invasion at G20",
+          "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/"
+        },
+        {
+          "medio": "MS NOW",
+          "titulo": "Live updates: World leaders arrive at G20 summit at Trump's Doral Miami golf club",
+          "url": "https://www.ms.now/liveblog/g20-summit-trump-miami-live-updates"
+        }
+      ]
+    },
+    {
+      "titulo": "Wall Street cae más de 1 %: el S&P 500 queda 10,7 % debajo de su récord",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El lunes 14 el S&P 500 cayó 1,15 % a 6.984,58, el Dow 1,01 % y el Nasdaq 1,18 %, tras borrar un alza inicial. Los reportes de mercado atribuyen la caída a temores de una Fed más dura y de recesión. El S&P 500 queda 10,67 % por debajo de su máximo del 6 de octubre, zona de corrección técnica.",
+      "por_que_importa": "Una corrección prolongada reduce el apetito por riesgo y puede presionar el peso y los activos colombianos.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo Finance (AP)",
+          "enfoque": "Presenta las cifras de cierre de los principales índices."
+        },
+        {
+          "medio": "Bell Recap",
+          "enfoque": "Destaca la caída de bancos y tecnología."
+        },
+        {
+          "medio": "Stock Titan",
+          "enfoque": "Enfatiza el giro desde las ganancias iniciales."
+        }
+      ],
+      "coincidencias": "La magnitud de la caída.",
+      "diferencias": "El peso relativo de la Fed y de los temores de recesión.",
+      "analisis": "El mercado pasó de preocuparse por la IA a preocuparse por el ciclo económico.",
+      "implicaciones": "Mayor cautela de inversionistas internacionales frente a emergentes.",
+      "que_vigilar": "Decisiones de bancos centrales esta semana y datos de actividad en EE. UU.",
+      "fuentes": [
+        {
+          "medio": "Yahoo Finance",
+          "titulo": "How major US stock indexes fared Monday 12/14/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        },
+        {
+          "medio": "Bell Recap",
+          "titulo": "Stock Market Today: S&P 500 Falls 1.15% as Banks, Tech Slide",
+          "url": "https://bellrecap.com/stock-market-today-december-14-2026"
+        },
+        {
+          "medio": "Stock Titan",
+          "titulo": "Stock Market Today, December 14, 2026: Stocks Close Lower After Early Gains",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Arabia Saudita reporta a la OPEP una caída de 12 % en su producción; el crudo sigue cerca de mínimos",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "Arabia Saudita informó a la OPEP que produjo 9,30 millones de barriles diarios en noviembre, 12 % menos que en octubre, según Bloomberg. La OPEP también recortó su estimado de crecimiento de la demanda en 2026. El Brent cerró el lunes casi sin cambios en US$84,78 y el WTI en US$77,52, y el martes temprano bajaba por temores de exceso de oferta, según CNBC.",
+      "por_que_importa": "El precio del crudo determina buena parte de los ingresos fiscales y de exportación de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "Bloomberg",
+          "enfoque": "Informa la caída de producción reportada por Arabia Saudita."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Enfatiza que el crudo baja por exceso de oferta pese al recorte saudí."
+        },
+        {
+          "medio": "Arab News",
+          "enfoque": "Recoge la tensión entre menor producción y sobreoferta global."
+        }
+      ],
+      "coincidencias": "Que la menor producción saudí no ha bastado para subir los precios.",
+      "diferencias": "Algunos análisis señalan que el suministro saudí al mercado subió pese a la menor producción.",
+      "analisis": "El mercado pesa más las expectativas de paz en Medio Oriente y la sobreoferta de 2027 que los recortes puntuales.",
+      "implicaciones": "Un crudo cerca de US$85 reduce ingresos fiscales de Colombia frente a lo presupuestado.",
+      "que_vigilar": "Situación en Ormuz y próxima reunión de la OPEP+.",
+      "fuentes": [
+        {
+          "medio": "Bloomberg",
+          "titulo": "Saudi Arabia Reports 12% Drop in Oil Output to OPEC, Lowest Since August",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+          "url": "https://cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html"
+        },
+        {
+          "medio": "Arab News",
+          "titulo": "Oil slips on surplus concerns, even as Saudi Arabia cuts output",
+          "url": "https://www.arabnews.com/energy/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-3016507"
+        }
+      ]
+    },
+    {
+      "titulo": "Semana de bancos centrales: BCE y Banco de Inglaterra el jueves, Banco de Japón y BanRep el viernes",
+      "categoria": "Economía global",
+      "importancia": 4,
+      "resumen": "Tras el alza de la Fed, se espera que el BCE suba su tasa de depósito de 2,50 % a 2,75 % y el Banco de Japón de 1,25 % a 1,50 %, según encuestas y mercados citados por la prensa. La decisión del Banco de Inglaterra es la más incierta. El Banco de la República decide el viernes 18; Infobae cita pronósticos de que mantendría su tasa en 12,25 %.",
+      "por_que_importa": "Un endurecimiento global limita el margen del BanRep y encarece el financiamiento externo.",
+      "perspectivas": [
+        {
+          "medio": "FXStreet",
+          "enfoque": "Señala que el foco pasa a Europa y Asia con más alzas esperadas."
+        },
+        {
+          "medio": "TalkMarkets",
+          "enfoque": "Conecta las decisiones con el G20 y la tregua comercial."
+        }
+      ],
+      "coincidencias": "Alzas probables del BCE y del Banco de Japón.",
+      "diferencias": "El Banco de Inglaterra: alza o pausa.",
+      "analisis": "Un endurecimiento simultáneo en economías avanzadas reduce el atractivo relativo de los activos emergentes.",
+      "implicaciones": "El crédito seguirá caro en Colombia en 2027.",
+      "que_vigilar": "Decisiones del 17 y 18 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "FXStreet",
+          "titulo": "Focus turns to European and Asian central banks, with more hikes expected",
+          "url": "https://www.fxstreet.com/analysis/focus-turns-to-european-and-asian-central-banks-with-more-hikes-expected-202612140701"
+        },
+        {
+          "medio": "TalkMarkets",
+          "titulo": "Week Ahead: ECB, BOE, And BOJ To Hike, While G20 May Give Trump And Xi Opportunity To Extend Tariff Truce",
+          "url": "https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Wall Street cayó más de 1 % el lunes por temores a una Fed dura y a una recesión, y el S&P 500 entró en zona de corrección. El petróleo se mantuvo cerca de mínimos de cuatro meses pese a la menor producción saudí. El peso estuvo estable: la TRM de hoy es $3.502,50. La votación de la Ley de Rescate y la cifra del salario mínimo pueden mover el dólar y los TES esta semana, antes del BanRep del viernes.",
+  "agenda": [
+    "Hoy, 15 de diciembre: inicia el último debate de la Ley de Rescate; vence el plazo para acordar el salario mínimo; cena Trump–Xi en el G20.",
+    "16 de diciembre: fin del periodo ordinario del Congreso.",
+    "17 de diciembre: decisiones del BCE y del Banco de Inglaterra.",
+    "18 de diciembre: decisiones del Banco de Japón y del Banco de la República; posibles extraordinarias para la Ley de Rescate.",
+    "30 de diciembre: plazo para decretar el salario mínimo si no hay acuerdo.",
+    "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "El rango de 10 % a 14 % para el salario mínimo proviene de fuentes no oficiales citadas por El Colombiano. No se encontró confirmación de un anuncio oficial de la cifra el 14 de diciembre. No hay cifra oficial actualizada de Hacienda sobre el recaudo de la Ley de Rescate; el estimado de $10 billones por la sobretasa es de la Andi. El análisis sobre el costo de un racionamiento es de Infobae, no de una entidad oficial. Las treguas en Ucrania anunciadas por Trump no se han verificado de forma independiente. El cierre del petróleo proviene de reportes de mercado secundarios. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3502.5,
+      "variacion_pct": -0.13,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 15 dic",
+      "fuente": "Superfinanciera (vía Colombia.com)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3503.0,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Promedio 14 dic",
+      "fuente": "Wilkinson PC"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 84.78,
+      "variacion_pct": 0.01,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 14 dic",
+      "fuente": "The Circuitry / Profile News"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 77.52,
+      "variacion_pct": 0.41,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 14 dic",
+      "fuente": "The Circuitry / Profile News"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 6984.58,
+      "variacion_pct": -1.15,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 14 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 23308.75,
+      "variacion_pct": -1.18,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 14 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 48499.55,
+      "variacion_pct": -1.01,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 14 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "En negociación",
+      "fecha_dato": "Plazo: 15 dic 2026",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/salario-minimo-de-2027-se-perfila-entre-9-y-10-mientras-arranca-la-negociacion-entre-gobierno-y-sectores-503771",
+      "comentario": "Primer plazo legal vence hoy; según El Colombiano, el alza estaría entre 10 % y 14 % (sin confirmación oficial)."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 23,
+    "medios": [
+      {
+        "medio": "Infobae",
+        "articulos": 3,
+        "ok": true
+      },
+      {
+        "medio": "El Colombiano",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "FXStreet",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Forbes Colombia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Pares",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "France 24",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "TIME",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "MS NOW",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Finance",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bell Recap",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Stock Titan",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Arab News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "TalkMarkets",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
