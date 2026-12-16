@@ -1,0 +1,648 @@
+{
+  "fecha": "2026-12-16",
+  "generado": "2026-12-16T10:39:47.186685Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "El salario mínimo de 2027 sube 10,1 % por acuerdo, el primero en tres años; la Ley de Rescate se va a extraordinarias hasta el 21 de diciembre y Wall Street borra sus ganancias del año.",
+  "lo_esencial": [
+    "Salario mínimo 2027: alza de 10,1 % a $1.927.746 y auxilio de transporte +18,13 %; la CUT se apartó.",
+    "La Ley de Rescate empezó su último debate y el Gobierno convocó extraordinarias del 17 al 21 de diciembre.",
+    "Ecopetrol firmó un memorando para importar gas venezolano desde 2027; atentados contra dos oleoductos en Arauca.",
+    "El Dow y el Nasdaq borraron sus ganancias de 2026 tras un PPI subyacente más alto de lo esperado.",
+    "Irán amenaza con romper el bloqueo naval de EE. UU.; aun así, el Brent cayó a US$83,17.",
+    "Zelenski confirmó tres treguas de fiestas con Rusia; la TRM está en $3.505,18."
+  ],
+  "colombia": [
+    {
+      "titulo": "Hay acuerdo: el salario mínimo de 2027 sube 10,1 % y queda en $1.927.746",
+      "categoria": "Laboral",
+      "importancia": 5,
+      "resumen": "Gobierno, gremios y la mayoría de las centrales obreras acordaron el 15 de diciembre un alza de 10,1 % para 2027, la primera concertación en tres años. El mínimo queda en $1.927.746 y el auxilio de transporte sube 18,13 %, a unos $294.254, para un ingreso total cercano a $2.222.000. La CUT y la Confederación de Pensionados se apartaron del acuerdo; según Semana, la CUT mantuvo una propuesta de 14,4 %. El presidente De la Espriella celebró el consenso.",
+      "por_que_importa": "Define los costos laborales de 2027 y los pagos indexados al mínimo; el alza supera en 3,48 puntos la inflación de noviembre (6,62 %).",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Destaca la cifra y la celebración presidencial del consenso."
+        },
+        {
+          "medio": "Portafolio",
+          "enfoque": "Enfatiza que es el primer acuerdo tras tres años de decretos."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Recoge el rechazo de la CUT y de los pensionados."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Reúne el respaldo de gremios como Camacol, Andesco y Asocaña."
+        }
+      ],
+      "coincidencias": "El 10,1 %, el valor del mínimo y que hubo consenso sin la CUT.",
+      "diferencias": "Gremios lo ven como un acuerdo responsable; la CUT y los pensionados dicen que no recoge sus expectativas.",
+      "analisis": "Un alza real de 3,5 puntos sobre la inflación mejora el ingreso de los trabajadores, pero puede presionar costos y precios en 2027, según la lógica de indexación. Acopi pidió una agenda de productividad para las mipymes.",
+      "implicaciones": "Actualizar presupuestos de nómina con 10,1 % y el auxilio de transporte con 18,13 %; revisar contratos indexados.",
+      "que_vigilar": "Expedición del decreto y efecto en la inflación de enero y en la decisión del BanRep del viernes.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Salario mínimo 2027 en Colombia: el incremento será del 10,10% y el auxilio de transporte quedará con un aumento del 18,13%",
+          "url": "https://www.eltiempo.com/economia/sectores/discusion-del-salario-minimo-2027-en-colombia-ultimas-noticias-pronunciamientos-y-decisiones-en-el-ultimo-dia-del-primer-plazo-para-concertar-3609390"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Salario mínimo 2027: tras tres años sin consenso, Gobierno, empresarios y sindicatos acuerdan un alza de 10,1%",
+          "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "\"Salario mínimo 2027 no recoge las expectativas de los trabajadores\": CUT y Confederación de Pensionados se apartan del acuerdo",
+          "url": "https://www.elcolombiano.com/negocios/salario-minimo-2027-cut-pensionados-rechazan-acuerdo-HP44872050"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Más gremios respaldan el alza del 10,1 % para el salario mínimo de 2027",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/mas-gremios-respaldan-el-alza-del-101-para-el-salario-minimo-de-2027-asi-reaccionaron-los-sectores/202654/"
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "titulo": "Salario mínimo en Colombia subirá 10,1% en 2027: De la Espriella anuncia acuerdo",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-en-colombia-subira-101-en-2027-de-la-espriella-anuncia-acuerdo-con-empresarios-y-trabajadores/"
+        }
+      ]
+    },
+    {
+      "titulo": "Ley de Rescate: arrancó el último debate y el Gobierno convocó sesiones extraordinarias hasta el 21 de diciembre",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "Las plenarias de Senado y Cámara iniciaron el martes 15 el último debate; en el Senado se votaron 25 impedimentos y en la Cámara la discusión arrancó hacia las 7:30 p. m., según El Heraldo y Semana. No se reportó una votación final. El Gobierno expidió un decreto que convoca a sesiones extraordinarias del 17 al 21 de diciembre para la Ley de Rescate y el proyecto de autonomía presupuestal del CNE, según El Tiempo y La FM.",
+      "por_que_importa": "Más tiempo legislativo reduce el riesgo de que la ley se hunda por falta de calendario, pero prolonga la incertidumbre tributaria.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Informa el decreto de extraordinarias y su alcance."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Cubre en detalle el avance lento del debate, con cuatro ponencias en la Cámara."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Describe el inicio de las plenarias en ambas cámaras."
+        }
+      ],
+      "coincidencias": "Que no hubo votación final el 15 y que el trámite se extiende.",
+      "diferencias": "Algunas notas tempranas decían que las extraordinarias no se habían decretado; las posteriores confirman el decreto.",
+      "analisis": "La votación de impedimentos consumió horas, señal de un debate difícil. Cámara y Senado votarán por separado, lo que hace probable una conciliación.",
+      "implicaciones": "Las empresas deben esperar la definición de renta, patrimonio y otros tributos para finales de diciembre.",
+      "que_vigilar": "Votación del articulado y conciliación antes del 21 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Gobierno expide decreto para que Congreso se vaya a sesiones extraordinarias hasta el 21 de diciembre",
+          "url": "https://www.eltiempo.com/politica/congreso/gobierno-expide-decreto-para-que-congreso-se-vaya-a-sesiones-extraordinarias-hasta-el-21-de-diciembre-para-debatir-ley-de-rescate-y-proyecto-del-cne-3609686"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Avanza el último debate de la Ley de Rescate en la Cámara: hay 4 ponencias",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/avanza-el-ultimo-debate-de-la-ley-de-rescate-economico-en-la-camara-hay-4-ponencias-pero-aun-no-se-votan/202601/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "Este martes se debate la Ley de Rescate en las plenarias de Senado y Cámara",
+          "url": "https://www.elheraldo.co/politica/2026/12/15/este-martes-se-debate-la-ley-de-rescate-en-las-plenarias-de-senado-y-camara/"
+        },
+        {
+          "medio": "La FM",
+          "titulo": "Gobierno citó a sesiones extra en el Congreso por Ley de Rescate Económico",
+          "url": "https://www.lafm.com.co/politica/citan-sesiones-extra-congreso-ley-de-rescate-420386"
+        }
+      ]
+    },
+    {
+      "titulo": "Ecopetrol firma memorando para importar gas venezolano desde 2027; atentados contra dos oleoductos en Arauca",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "Según IntelliNews, Ecopetrol firmó en Caracas un memorando de entendimiento con PDVSA para comprar gas venezolano desde 2027 y cubrir el déficit de oferta interna; el acuerdo requiere aprobación de EE. UU. Por otro lado, su filial Cenit reportó atentados contra los oleoductos Bicentenario y Caño Limón-Coveñas en Arauca, según Resumen Latinoamericano; el Caño Limón suma 14 atentados en 2026.",
+      "por_que_importa": "El abastecimiento de gas es clave para la industria y para la generación térmica en plena amenaza de El Niño.",
+      "perspectivas": [
+        {
+          "medio": "IntelliNews",
+          "enfoque": "Se centra en el acuerdo de gas y la necesidad de aval estadounidense."
+        },
+        {
+          "medio": "Resumen Latinoamericano",
+          "enfoque": "Reporta los atentados con base en información de Cenit."
+        }
+      ],
+      "coincidencias": "La presión sobre la infraestructura y la oferta de hidrocarburos.",
+      "diferencias": "No se encontró cobertura de los grandes diarios colombianos sobre ambos hechos en la búsqueda.",
+      "analisis": "Importar gas de Venezuela diversifica el suministro, pero depende de sanciones de EE. UU. y de la relación bilateral.",
+      "implicaciones": "Industria y generadores deberían seguir la evolución del contrato y del precio del gas importado.",
+      "que_vigilar": "Respuesta de EE. UU. al acuerdo y daños en los oleoductos.",
+      "fuentes": [
+        {
+          "medio": "IntelliNews",
+          "titulo": "Colombia's Ecopetrol to import Venezuelan gas from 2027",
+          "url": "https://intellinews.com/colombias-ecopetrol-to-import-venezuelan-gas-from-2027"
+        },
+        {
+          "medio": "Resumen Latinoamericano",
+          "titulo": "Colombia. Dos oleoductos de Ecopetrol sufren atentados",
+          "url": "https://resumenlatinoamericano.org/2026/12/15/colombia-dos-oleoductos-de-ecopetrol-sufren-atentados"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Wall Street sigue cayendo: el Dow y el Nasdaq borran sus ganancias de 2026 tras un PPI subyacente caliente",
+      "categoria": "Mercados",
+      "importancia": 5,
+      "resumen": "El 15 de diciembre el S&P 500 cayó 1,30 % a 6.893,46, su menor cierre desde abril; el Dow perdió 786 puntos (−1,62 %) y quedó en negativo para el año, igual que el Nasdaq (−0,87 %). El índice de precios al productor bajó 0,1 % en noviembre, pero el subyacente subió 0,4 %, el doble de lo esperado, según CNBC, lo que avivó temores de otra alza de la Fed en enero.",
+      "por_que_importa": "Una corrección que se profundiza reduce el apetito por riesgo y puede presionar el peso y los activos colombianos.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Explica el dato del PPI y su detalle por componentes."
+        },
+        {
+          "medio": "investingLive",
+          "enfoque": "Destaca que el Dow y el Nasdaq borraron sus ganancias del año."
+        },
+        {
+          "medio": "Babypips",
+          "enfoque": "Contrasta el PPI general a la baja con el subyacente al alza."
+        }
+      ],
+      "coincidencias": "La caída de los índices y el papel del PPI subyacente.",
+      "diferencias": "Si la Fed subirá en enero: es una expectativa de mercado, no un anuncio.",
+      "analisis": "El S&P 500 ya cae 6,1 % en diciembre. La inflación de productores en 5,7 % anual mantiene la presión sobre la Fed.",
+      "implicaciones": "Más cautela de inversionistas frente a emergentes; posible presión al alza del dólar.",
+      "que_vigilar": "Decisiones del BCE y Banco de Inglaterra el jueves y datos de inflación PCE.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "PPI November 2026: Wholesale prices fell 0.1%, but core excluding food and energy rose 0.4%",
+          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
+        },
+        {
+          "medio": "investingLive",
+          "titulo": "investingLive Americas FX news wrap 15 Dec: Dow and Nasdaq erase their 2026 gains",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+        },
+        {
+          "medio": "Babypips",
+          "titulo": "U.S. PPI Nov. 2026: Core Rises 0.4% as Headline Falls 0.1%",
+          "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls"
+        }
+      ]
+    },
+    {
+      "titulo": "Irán amenaza con romper el bloqueo naval de EE. UU.; el petróleo cae a mínimos de cuatro meses",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "El alto funcionario de seguridad iraní Mohsen Rezaei dijo que están en marcha pasos para romper el bloqueo naval de EE. UU. a puertos iraníes y amenazó con atacar bases usadas por EE. UU. o Israel, según Democracy Now y Foreign Exchanges. La Guardia Revolucionaria dijo que ocho tanqueros chocaron con minas en Ormuz. Aun así, el Brent cayó 1,9 % a US$83,17, su menor cierre desde agosto, por expectativas de sobreoferta en 2027.",
+      "por_que_importa": "Un choque directo en Ormuz podría disparar el crudo; por ahora el mercado prioriza la sobreoferta.",
+      "perspectivas": [
+        {
+          "medio": "Democracy Now",
+          "enfoque": "Recoge las amenazas iraníes y el ataque con drones a una base en Kuwait."
+        },
+        {
+          "medio": "Foreign Exchanges",
+          "enfoque": "Contrasta las versiones iraní y estadounidense sobre las exportaciones de crudo."
+        },
+        {
+          "medio": "The Private Banker",
+          "enfoque": "Explica por qué el petróleo cae pese a los incidentes en Ormuz."
+        }
+      ],
+      "coincidencias": "La escalada retórica de Irán y la persistencia de incidentes en Ormuz.",
+      "diferencias": "Irán dice que sigue vendiendo petróleo; el secretario del Tesoro de EE. UU. dice que ya no puede exportar.",
+      "analisis": "Commerzbank, citado por la prensa, advierte que el Brent podría volver a US$100–115 si el conflicto escala. Las cifras de tanqueros afectados provienen de Irán y no han sido verificadas.",
+      "implicaciones": "Para Colombia, un crudo bajo reduce ingresos fiscales; un repunte súbito aumentaría la volatilidad.",
+      "que_vigilar": "Cualquier acción iraní contra el bloqueo y la respuesta de EE. UU.",
+      "fuentes": [
+        {
+          "medio": "Democracy Now",
+          "titulo": "Headlines for December 15, 2026",
+          "url": "https://www.democracynow.org/2026/12/15/headlines"
+        },
+        {
+          "medio": "Foreign Exchanges",
+          "titulo": "World roundup: December 15 2026",
+          "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"
+        },
+        {
+          "medio": "The Private Banker",
+          "titulo": "Oil Settles at Four-Month Lows as Glut Expectations for 2027 Outweigh Hormuz Tanker Incidents",
+          "url": "https://leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/"
+        }
+      ]
+    },
+    {
+      "titulo": "Trump y Xi cierran el G20 con una cena; reportan un acuerdo interino sin detalles",
+      "categoria": "Comercio",
+      "importancia": 4,
+      "resumen": "Trump ofreció a Xi Jinping una cena privada en Trump National Doral al cierre del G20, según CBS. Un blog en vivo de NBC News reportó que funcionarios de ambos países firmaron un acuerdo interino al margen de la cumbre, sin detallar su contenido. La tregua comercial vence el 10 de enero; Trump había dicho que se extendería, pero China no lo confirmó.",
+      "por_que_importa": "La relación comercial EE. UU.–China afecta precios globales y la demanda de materias primas.",
+      "perspectivas": [
+        {
+          "medio": "NBC News",
+          "enfoque": "Informa el acuerdo interino firmado al margen del G20."
+        },
+        {
+          "medio": "CBS News",
+          "enfoque": "Destaca la cena y las bajas expectativas oficiales."
+        },
+        {
+          "medio": "Fox News",
+          "enfoque": "Pone el foco en la tregua comercial como tema central."
+        }
+      ],
+      "coincidencias": "Que la cena se realizó y que la tregua es el eje.",
+      "diferencias": "Solo NBC reporta un acuerdo interino; otros medios no lo confirman.",
+      "analisis": "Sin términos públicos, el alcance del acuerdo es incierto. Persisten diferencias sobre aranceles, chips, tierras raras y Taiwán.",
+      "implicaciones": "Una prórroga de la tregua sería positiva para mercados emergentes.",
+      "que_vigilar": "Publicación de los términos y confirmación china.",
+      "fuentes": [
+        {
+          "medio": "NBC News",
+          "titulo": "Trump caps off G20 leaders' summit with Xi dinner",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+        },
+        {
+          "medio": "CBS News",
+          "titulo": "Miami G20 Summit: Key moments, global talks and the impact on South Florida",
+          "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
+        },
+        {
+          "medio": "Fox News",
+          "titulo": "Trump G20 summit in Miami puts Xi Jinping trade truce talks in focus",
+          "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
+        }
+      ]
+    },
+    {
+      "titulo": "Ucrania: Zelenski confirma tres treguas de fiestas y se anuncia el mayor canje de prisioneros",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Zelenski dijo que se acordaron tres treguas con Rusia: Navidad occidental, Año Nuevo y Navidad ortodoxa. Autoridades de Bielorrusia dijeron haber mediado el mayor intercambio de prisioneros desde la invasión, con más de 3.400 personas. En el G20, líderes europeos como Giorgia Meloni rebatieron a Putin, mientras Trump lo defendió. Ataques rusos dejaron muertos en Kiev y Dnipró.",
+      "por_que_importa": "Las treguas son la primera señal concreta de pausa en meses, aunque no implican paz.",
+      "perspectivas": [
+        {
+          "medio": "Democracy Now",
+          "enfoque": "Resume las treguas, el canje y los ataques del día."
+        },
+        {
+          "medio": "Just Security",
+          "enfoque": "Ofrece un resumen de los hechos legales y de seguridad del día."
+        }
+      ],
+      "coincidencias": "Las treguas acordadas y la continuidad de ataques.",
+      "diferencias": "El alcance real de las treguas está por verse.",
+      "analisis": "Pausas cortas y canjes pueden generar confianza, pero las posiciones territoriales siguen lejanas.",
+      "implicaciones": "Efecto limitado en mercados salvo que se amplíen las treguas.",
+      "que_vigilar": "Cumplimiento de la tregua de Navidad del 24 al 26 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Democracy Now",
+          "titulo": "Headlines for December 15, 2026",
+          "url": "https://www.democracynow.org/2026/12/15/headlines"
+        },
+        {
+          "medio": "Just Security",
+          "titulo": "Early Edition: December 15, 2026",
+          "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Wall Street encadenó otra caída: el S&P 500 marcó su menor cierre desde abril y el Dow y el Nasdaq quedaron en negativo para el año, por un PPI subyacente caliente que revive el temor a más alzas de la Fed. El petróleo tocó mínimos de cuatro meses por sobreoferta esperada en 2027, pese a la tensión en Ormuz. El peso se mantuvo estable cerca de $3.505. El alza del mínimo de 10,1 % y la incertidumbre fiscal pesarán en la decisión del BanRep del viernes.",
+  "agenda": [
+    "16 de diciembre: continúa el último debate de la Ley de Rescate; fin del periodo ordinario.",
+    "17 de diciembre: decisiones del BCE y del Banco de Inglaterra; inician las sesiones extraordinarias.",
+    "18 de diciembre: decisiones del Banco de Japón y del Banco de la República.",
+    "21 de diciembre: fin de las sesiones extraordinarias del Congreso.",
+    "24 a 26 de diciembre: tregua de Navidad en Ucrania.",
+    "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "La sección Colombia tiene tres temas: el de energía se basa en IntelliNews y Resumen Latinoamericano, sin confirmación de los grandes diarios colombianos en las búsquedas. El valor exacto del auxilio de transporte varía en pesos entre medios ($294.254 a $294.256). Las fuentes difieren sobre la cifra que defendía la CUT al final (14,4 % o 16 %). No hubo votación final de la Ley de Rescate el 15 de diciembre. El acuerdo interino EE. UU.–China solo lo reporta NBC News, sin términos públicos. Las cifras de tanqueros afectados en Ormuz provienen de Irán y no están verificadas. Los cierres de Wall Street y del petróleo provienen de reportes de mercado secundarios cuyas cifras coinciden entre sí. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3505.18,
+      "variacion_pct": 0.08,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 16 dic",
+      "fuente": "Superfinanciera (vía La República / Wilkinson PC)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3506.0,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 15 dic",
+      "fuente": "Wilkinson PC"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 83.17,
+      "variacion_pct": -1.9,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 15 dic",
+      "fuente": "The Private Banker / The Circuitry"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 76.08,
+      "variacion_pct": -1.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 15 dic",
+      "fuente": "The Private Banker / The Circuitry"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 6893.46,
+      "variacion_pct": -1.3,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 15 dic",
+      "fuente": "Reportes de mercado"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 23106.43,
+      "variacion_pct": -0.87,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 15 dic",
+      "fuente": "Reportes de mercado"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 47713.51,
+      "variacion_pct": -1.62,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 15 dic",
+      "fuente": "Reportes de mercado"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "Banco de Inglaterra",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
+      "comentario": "Alza de 0,25 pp, votación 8–1 (un voto por +0,5 pp)."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Acuerdo del 15 dic 2026",
+      "fuente": "MinTrabajo (vía Portafolio)",
+      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366",
+      "comentario": "Auxilio de transporte +18,13 % (unos $294.254). Primer acuerdo en tres años; la CUT se apartó."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 22,
+    "medios": [
+      {
+        "medio": "El Tiempo",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Democracy Now",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Colombiano",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg Línea",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La FM",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "IntelliNews",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Resumen Latinoamericano",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "investingLive",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Babypips",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Foreign Exchanges",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Private Banker",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CBS News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Fox News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Just Security",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
