@@ -1,333 +1,385 @@
 {
-  "fecha": "2026-12-16",
-  "generado": "2026-12-16T10:39:47.186685Z",
+  "fecha": "2026-12-17",
+  "generado": "2026-12-17T10:39:40.132849Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "El salario mínimo de 2027 sube 10,1 % por acuerdo, el primero en tres años; la Ley de Rescate se va a extraordinarias hasta el 21 de diciembre y Wall Street borra sus ganancias del año.",
+  "titular_del_dia": "Colombia cierra un acuerdo arancelario con EE. UU. que liberaría el 81 % de sus exportaciones; la Ley de Rescate avanza artículo por artículo y el BanRep decide mañana.",
   "lo_esencial": [
-    "Salario mínimo 2027: alza de 10,1 % a $1.927.746 y auxilio de transporte +18,13 %; la CUT se apartó.",
-    "La Ley de Rescate empezó su último debate y el Gobierno convocó extraordinarias del 17 al 21 de diciembre.",
-    "Ecopetrol firmó un memorando para importar gas venezolano desde 2027; atentados contra dos oleoductos en Arauca.",
-    "El Dow y el Nasdaq borraron sus ganancias de 2026 tras un PPI subyacente más alto de lo esperado.",
-    "Irán amenaza con romper el bloqueo naval de EE. UU.; aun así, el Brent cayó a US$83,17.",
-    "Zelenski confirmó tres treguas de fiestas con Rusia; la TRM está en $3.505,18."
+    "Acuerdo comercial con EE. UU.: flores, confecciones, palma, esmeraldas y artesanías tendrían arancel cero, según el Gobierno.",
+    "Ley de Rescate: el Senado aprobó 33 artículos y eliminó 13 (incluidos SOAT y combustibles); la Cámara aprobó la ponencia 105-40.",
+    "Colombia rompió relaciones diplomáticas con Cuba y Nicaragua.",
+    "El BanRep decide mañana; la mayoría de analistas espera que mantenga la tasa en 12,25 %.",
+    "El Brent rebotó 3,6 % a US$86,18; la TRM baja a $3.476,11.",
+    "El G20 cerró con una declaración que omite el clima y la guerra en Ucrania; hoy deciden el BCE y el Banco de Inglaterra."
   ],
   "colombia": [
     {
-      "titulo": "Hay acuerdo: el salario mínimo de 2027 sube 10,1 % y queda en $1.927.746",
-      "categoria": "Laboral",
+      "titulo": "Acuerdo comercial con EE. UU.: el 81 % de las exportaciones quedaría libre del arancel recíproco",
+      "categoria": "Comercio exterior",
       "importancia": 5,
-      "resumen": "Gobierno, gremios y la mayoría de las centrales obreras acordaron el 15 de diciembre un alza de 10,1 % para 2027, la primera concertación en tres años. El mínimo queda en $1.927.746 y el auxilio de transporte sube 18,13 %, a unos $294.254, para un ingreso total cercano a $2.222.000. La CUT y la Confederación de Pensionados se apartaron del acuerdo; según Semana, la CUT mantuvo una propuesta de 14,4 %. El presidente De la Espriella celebró el consenso.",
-      "por_que_importa": "Define los costos laborales de 2027 y los pagos indexados al mínimo; el alza supera en 3,48 puntos la inflación de noviembre (6,62 %).",
+      "resumen": "El presidente De la Espriella anunció el 16 de diciembre el cierre de la negociación de un acuerdo comercial recíproco con EE. UU. Según su anuncio, el 81 % del valor de las exportaciones a ese país quedaría exento del arancel recíproco, frente al 69 % actual. Flores, confecciones, aceite de palma, esmeraldas y artesanías tendrían arancel cero, y exportaciones por unos US$2.100 millones dejarían de pagar el 12,5 %. Según la prensa, citando a la USTR, Colombia se comprometió a eliminar aranceles y cuotas pendientes a importaciones agrícolas estadounidenses. No hay fecha de entrada en vigor.",
+      "por_que_importa": "EE. UU. es el principal destino de las exportaciones colombianas; menos aranceles mejoran la competitividad de sectores intensivos en empleo.",
       "perspectivas": [
         {
           "medio": "El Tiempo",
-          "enfoque": "Destaca la cifra y la celebración presidencial del consenso."
-        },
-        {
-          "medio": "Portafolio",
-          "enfoque": "Enfatiza que es el primer acuerdo tras tres años de decretos."
-        },
-        {
-          "medio": "El Colombiano",
-          "enfoque": "Recoge el rechazo de la CUT y de los pensionados."
-        },
-        {
-          "medio": "Semana",
-          "enfoque": "Reúne el respaldo de gremios como Camacol, Andesco y Asocaña."
-        }
-      ],
-      "coincidencias": "El 10,1 %, el valor del mínimo y que hubo consenso sin la CUT.",
-      "diferencias": "Gremios lo ven como un acuerdo responsable; la CUT y los pensionados dicen que no recoge sus expectativas.",
-      "analisis": "Un alza real de 3,5 puntos sobre la inflación mejora el ingreso de los trabajadores, pero puede presionar costos y precios en 2027, según la lógica de indexación. Acopi pidió una agenda de productividad para las mipymes.",
-      "implicaciones": "Actualizar presupuestos de nómina con 10,1 % y el auxilio de transporte con 18,13 %; revisar contratos indexados.",
-      "que_vigilar": "Expedición del decreto y efecto en la inflación de enero y en la decisión del BanRep del viernes.",
-      "fuentes": [
-        {
-          "medio": "El Tiempo",
-          "titulo": "Salario mínimo 2027 en Colombia: el incremento será del 10,10% y el auxilio de transporte quedará con un aumento del 18,13%",
-          "url": "https://www.eltiempo.com/economia/sectores/discusion-del-salario-minimo-2027-en-colombia-ultimas-noticias-pronunciamientos-y-decisiones-en-el-ultimo-dia-del-primer-plazo-para-concertar-3609390"
-        },
-        {
-          "medio": "Portafolio",
-          "titulo": "Salario mínimo 2027: tras tres años sin consenso, Gobierno, empresarios y sindicatos acuerdan un alza de 10,1%",
-          "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366"
-        },
-        {
-          "medio": "El Colombiano",
-          "titulo": "\"Salario mínimo 2027 no recoge las expectativas de los trabajadores\": CUT y Confederación de Pensionados se apartan del acuerdo",
-          "url": "https://www.elcolombiano.com/negocios/salario-minimo-2027-cut-pensionados-rechazan-acuerdo-HP44872050"
-        },
-        {
-          "medio": "Semana",
-          "titulo": "Más gremios respaldan el alza del 10,1 % para el salario mínimo de 2027",
-          "url": "https://www.semana.com/economia/macroeconomia/articulo/mas-gremios-respaldan-el-alza-del-101-para-el-salario-minimo-de-2027-asi-reaccionaron-los-sectores/202654/"
+          "enfoque": "Destaca la cifra de más del 80 % de exportaciones sin impuestos."
         },
         {
           "medio": "Bloomberg Línea",
-          "titulo": "Salario mínimo en Colombia subirá 10,1% en 2027: De la Espriella anuncia acuerdo",
-          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/salario-minimo-en-colombia-subira-101-en-2027-de-la-espriella-anuncia-acuerdo-con-empresarios-y-trabajadores/"
+          "enfoque": "Identifica a los sectores ganadores y aclara que no reemplaza el TLC de 2012."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Enumera los productos con arancel cero."
+        },
+        {
+          "medio": "Infobae (EFE)",
+          "enfoque": "Presenta el anuncio con la cifra del 81 % y el contexto del arancel de Trump."
+        }
+      ],
+      "coincidencias": "Los productos beneficiados y que el marco aún debe cerrarse en las próximas semanas.",
+      "diferencias": "El énfasis en los beneficios para exportadores frente a los compromisos de apertura agrícola de Colombia.",
+      "analisis": "Las cifras del 81 % y del 69 % provienen del anuncio presidencial y no han sido verificadas de forma independiente. La apertura a productos agrícolas de EE. UU. puede generar presión sobre productores locales, un punto que se discutirá cuando se conozca el texto.",
+      "implicaciones": "Floricultores, confeccionistas y palmicultores podrían ganar márgenes en 2027; el agro importador-competidor debe evaluar el impacto.",
+      "que_vigilar": "Texto final, fecha de entrada en vigor y reacción de gremios agrícolas.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Presidente De La Espriella anuncia acuerdo entre Colombia y EE. UU. para eliminar aranceles: más del 80 % de las exportaciones entraría sin impuestos",
+          "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/abelardo-de-la-espriella-anuncia-acuerdo-entre-colombia-y-ee-uu-para-eliminar-aranceles-mas-del-80-de-las-exportaciones-entraria-sin-impuestos-3609881"
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "titulo": "Los mayores ganadores del acuerdo comercial que De La Espriella cerró con Estados Unidos",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/los-mayores-ganadores-del-acuerdo-comercial-que-de-la-espriella-cerro-con-estados-unidos/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "De la Espriella anunció acuerdo comercial con EE. UU.: flores, confecciones y aceite de palma tendrán arancel cero",
+          "url": "https://www.elheraldo.co/economia/2026/12/16/de-la-espriella-anuncio-acuerdo-comercial-con-ee-uu-flores-confecciones-y-aceite-de-palma-tendrian-arancel-cero/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "De la Espriella anuncia acuerdo comercial con EEUU que eximirá de aranceles al 81% de las exportaciones",
+          "url": "https://www.infobae.com/america/agencias/2026/12/17/de-la-espriella-anuncia-acuerdo-comercial-con-eeuu-que-eximira-de-aranceles-al-81-de-las-exportaciones/"
         }
       ]
     },
     {
-      "titulo": "Ley de Rescate: arrancó el último debate y el Gobierno convocó sesiones extraordinarias hasta el 21 de diciembre",
+      "titulo": "Ley de Rescate avanza: el Senado aprobó 33 artículos y eliminó 13; la Cámara aprobó la ponencia 105-40",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "Las plenarias de Senado y Cámara iniciaron el martes 15 el último debate; en el Senado se votaron 25 impedimentos y en la Cámara la discusión arrancó hacia las 7:30 p. m., según El Heraldo y Semana. No se reportó una votación final. El Gobierno expidió un decreto que convoca a sesiones extraordinarias del 17 al 21 de diciembre para la Ley de Rescate y el proyecto de autonomía presupuestal del CNE, según El Tiempo y La FM.",
-      "por_que_importa": "Más tiempo legislativo reduce el riesgo de que la ley se hunda por falta de calendario, pero prolonga la incertidumbre tributaria.",
+      "resumen": "En la segunda jornada de debate, el Senado aprobó 33 artículos y eliminó 13, entre ellos los relacionados con SOAT, combustibles y cajas de compensación, según El Tiempo. La plenaria de la Cámara aprobó la ponencia mayoritaria por 105 votos a 40 y negó una propuesta para eliminar un paquete de artículos, según El Heraldo y Semana. Según Infobae, la Cámara suma 18 artículos aprobados. El debate sigue hoy, dentro de las sesiones extraordinarias que van hasta el 21.",
+      "por_que_importa": "Cada artículo aprobado o eliminado cambia el recaudo y la carga tributaria de 2027.",
       "perspectivas": [
         {
           "medio": "El Tiempo",
-          "enfoque": "Informa el decreto de extraordinarias y su alcance."
+          "enfoque": "Detalla lo aprobado y eliminado en el Senado."
         },
         {
-          "medio": "Semana",
-          "enfoque": "Cubre en detalle el avance lento del debate, con cuatro ponencias en la Cámara."
+          "medio": "Infobae",
+          "enfoque": "Lleva la cuenta de artículos aprobados en cada cámara."
         },
         {
           "medio": "El Heraldo",
-          "enfoque": "Describe el inicio de las plenarias en ambas cámaras."
+          "enfoque": "Destaca la votación de la ponencia en la Cámara."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Informa la derrota de las ponencias de archivo presentadas por el Pacto Histórico."
         }
       ],
-      "coincidencias": "Que no hubo votación final el 15 y que el trámite se extiende.",
-      "diferencias": "Algunas notas tempranas decían que las extraordinarias no se habían decretado; las posteriores confirman el decreto.",
-      "analisis": "La votación de impedimentos consumió horas, señal de un debate difícil. Cámara y Senado votarán por separado, lo que hace probable una conciliación.",
-      "implicaciones": "Las empresas deben esperar la definición de renta, patrimonio y otros tributos para finales de diciembre.",
-      "que_vigilar": "Votación del articulado y conciliación antes del 21 de diciembre.",
+      "coincidencias": "Que la ley avanza pero sin aprobación final.",
+      "diferencias": "Los conteos de artículos aprobados en la Cámara varían entre medios (18 o 30).",
+      "analisis": "La eliminación de artículos sobre combustibles y SOAT en el Senado es coherente con el anuncio presidencial de no desmontar esos subsidios. Cámara y Senado están aprobando textos distintos, lo que anticipa una conciliación.",
+      "implicaciones": "El recaudo final será menor que el planteado inicialmente; empresas deben seguir el texto artículo por artículo.",
+      "que_vigilar": "Votación del articulado restante, en especial renta empresarial, y la conciliación antes del 21.",
       "fuentes": [
         {
           "medio": "El Tiempo",
-          "titulo": "Gobierno expide decreto para que Congreso se vaya a sesiones extraordinarias hasta el 21 de diciembre",
-          "url": "https://www.eltiempo.com/politica/congreso/gobierno-expide-decreto-para-que-congreso-se-vaya-a-sesiones-extraordinarias-hasta-el-21-de-diciembre-para-debatir-ley-de-rescate-y-proyecto-del-cne-3609686"
+          "titulo": "Senado aprobó 33 artículos de la ley de rescate fiscal y eliminó 13 en la segunda jornada de debate",
+          "url": "https://www.eltiempo.com/politica/congreso/senado-aprobo-33-articulos-de-la-ley-de-rescate-fiscal-y-elimino-13-en-la-segunda-jornada-de-debate-soat-combustibles-y-cajas-de-compensacion-salen-3609958"
         },
         {
-          "medio": "Semana",
-          "titulo": "Avanza el último debate de la Ley de Rescate en la Cámara: hay 4 ponencias",
-          "url": "https://www.semana.com/economia/macroeconomia/articulo/avanza-el-ultimo-debate-de-la-ley-de-rescate-economico-en-la-camara-hay-4-ponencias-pero-aun-no-se-votan/202601/"
+          "medio": "Infobae",
+          "titulo": "Así va la Ley de Rescate Económico: Senado aprueba 33 artículos y Cámara suma 18; el debate sigue este jueves",
+          "url": "https://www.infobae.com/colombia/2026/12/17/asi-va-la-ley-de-rescate-economico-senado-aprueba-33-articulos-y-camara-suma-18-el-debate-sigue-este-jueves/"
         },
         {
           "medio": "El Heraldo",
-          "titulo": "Este martes se debate la Ley de Rescate en las plenarias de Senado y Cámara",
-          "url": "https://www.elheraldo.co/politica/2026/12/15/este-martes-se-debate-la-ley-de-rescate-en-las-plenarias-de-senado-y-camara/"
+          "titulo": "Plenaria de la Cámara aprueba la ponencia positiva de la Ley de Rescate por 105 votos a favor y 40 en contra",
+          "url": "https://www.elheraldo.co/politica/2026/12/16/plenaria-de-la-camara-aprueba-la-ponencia-positiva-de-la-ley-de-rescate-por-105-votos-a-favor-y-40-en-contra/"
         },
         {
-          "medio": "La FM",
-          "titulo": "Gobierno citó a sesiones extra en el Congreso por Ley de Rescate Económico",
-          "url": "https://www.lafm.com.co/politica/citan-sesiones-extra-congreso-ley-de-rescate-420386"
+          "medio": "Semana",
+          "titulo": "Derrotan ponencias de archivo de la Ley de Rescate en el Congreso, presentadas por el Pacto Histórico",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/derrotan-ponencias-de-archivo-de-la-ley-de-rescate-en-el-congreso-presentadas-por-el-pacto-historico/202648/"
         }
       ]
     },
     {
-      "titulo": "Ecopetrol firma memorando para importar gas venezolano desde 2027; atentados contra dos oleoductos en Arauca",
-      "categoria": "Energía",
+      "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua",
+      "categoria": "Política exterior",
       "importancia": 4,
-      "resumen": "Según IntelliNews, Ecopetrol firmó en Caracas un memorando de entendimiento con PDVSA para comprar gas venezolano desde 2027 y cubrir el déficit de oferta interna; el acuerdo requiere aprobación de EE. UU. Por otro lado, su filial Cenit reportó atentados contra los oleoductos Bicentenario y Caño Limón-Coveñas en Arauca, según Resumen Latinoamericano; el Caño Limón suma 14 atentados en 2026.",
-      "por_que_importa": "El abastecimiento de gas es clave para la industria y para la generación térmica en plena amenaza de El Niño.",
+      "resumen": "El presidente De la Espriella anunció el 14 de diciembre la ruptura formal de relaciones con Cuba y Nicaragua, a cuyos gobiernos calificó de autoritarios, y dio 24 horas a sus delegaciones para salir del país, según El Tiempo. Ya había ordenado cerrar las embajadas colombianas en La Habana y Managua. Al Jazeera señala que la medida llega mientras Washington intensifica la presión sobre Cuba; el gobierno cubano había acusado antes a Bogotá de \"subordinación\" a EE. UU.",
+      "por_que_importa": "Marca un giro de política exterior alineado con EE. UU., en la misma semana del acuerdo comercial con Washington.",
       "perspectivas": [
         {
-          "medio": "IntelliNews",
-          "enfoque": "Se centra en el acuerdo de gas y la necesidad de aval estadounidense."
+          "medio": "El Tiempo",
+          "enfoque": "Presenta la decisión y la frase presidencial \"va contra los tiranos\"."
         },
         {
-          "medio": "Resumen Latinoamericano",
-          "enfoque": "Reporta los atentados con base en información de Cenit."
+          "medio": "Al Jazeera",
+          "enfoque": "Contextualiza la medida con la presión de EE. UU. sobre Cuba."
+        },
+        {
+          "medio": "teleSUR",
+          "enfoque": "Recoge los argumentos de derechos humanos invocados por el Gobierno."
         }
       ],
-      "coincidencias": "La presión sobre la infraestructura y la oferta de hidrocarburos.",
-      "diferencias": "No se encontró cobertura de los grandes diarios colombianos sobre ambos hechos en la búsqueda.",
-      "analisis": "Importar gas de Venezuela diversifica el suministro, pero depende de sanciones de EE. UU. y de la relación bilateral.",
-      "implicaciones": "Industria y generadores deberían seguir la evolución del contrato y del precio del gas importado.",
-      "que_vigilar": "Respuesta de EE. UU. al acuerdo y daños en los oleoductos.",
+      "coincidencias": "La ruptura formal y la expulsión de los diplomáticos.",
+      "diferencias": "El encuadre: defensa de la democracia según el Gobierno; alineamiento con EE. UU. según sus críticos citados por la prensa, como el gobierno cubano.",
+      "analisis": "Cuba ha sido garante en procesos de paz con el ELN; la ruptura cierra ese canal. No se encontró respuesta oficial de La Habana o Managua en la cobertura.",
+      "implicaciones": "Impacto comercial limitado; posible efecto en la diplomacia regional y en futuros diálogos de paz.",
+      "que_vigilar": "Respuesta de Cuba y Nicaragua y reacción de países de la región.",
       "fuentes": [
         {
-          "medio": "IntelliNews",
-          "titulo": "Colombia's Ecopetrol to import Venezuelan gas from 2027",
-          "url": "https://intellinews.com/colombias-ecopetrol-to-import-venezuelan-gas-from-2027"
+          "medio": "El Tiempo",
+          "titulo": "Colombia rompe relaciones diplomáticas con Cuba y Nicaragua y da 24 horas a sus equipos para salir del país",
+          "url": "https://www.eltiempo.com/politica/gobierno/colombia-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua-y-da-24-horas-a-sus-equipos-para-salir-del-pais-esta-decision-va-contra-los-tiranos-3609364"
         },
         {
-          "medio": "Resumen Latinoamericano",
-          "titulo": "Colombia. Dos oleoductos de Ecopetrol sufren atentados",
-          "url": "https://resumenlatinoamericano.org/2026/12/15/colombia-dos-oleoductos-de-ecopetrol-sufren-atentados"
+          "medio": "Al Jazeera",
+          "titulo": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+          "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+        },
+        {
+          "medio": "teleSUR",
+          "titulo": "Gobierno de Colombia rompe relaciones con Cuba y Nicaragua",
+          "url": "https://www.telesurtv.net/gobierno-de-colombia-rompe-relaciones-con-cuba-y-nicaragua/"
+        }
+      ]
+    },
+    {
+      "titulo": "BanRep decide mañana: analistas esperan que mantenga la tasa en 12,25 %; el dólar baja a $3.476",
+      "categoria": "Economía",
+      "importancia": 4,
+      "resumen": "Según una encuesta de Citi citada por Forbes Colombia, 15 de 20 analistas esperan que el Banco de la República mantenga su tasa en 12,25 % el viernes 18. El Nuevo Siglo reporta que hay quienes plantean un alza de 25 puntos por la inflación de 6,62 %. El dólar cerró el miércoles con un promedio de $3.476,29, y la TRM de hoy bajó a $3.476,11, su menor nivel en dos semanas. El Gobierno anunció además un recorte adicional del gasto de $3,2 billones.",
+      "por_que_importa": "La tasa del BanRep define el costo del crédito para empresas y hogares en 2027.",
+      "perspectivas": [
+        {
+          "medio": "Forbes Colombia",
+          "enfoque": "Presenta el consenso de analistas por mantener la tasa."
+        },
+        {
+          "medio": "El Nuevo Siglo",
+          "enfoque": "Expone el argumento para un alza por la inflación."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Relaciona el movimiento del dólar con el debate de la Ley de Rescate."
+        }
+      ],
+      "coincidencias": "Que el escenario base es mantener la tasa.",
+      "diferencias": "Si la inflación y el alza del mínimo justifican un aumento.",
+      "analisis": "El alza del mínimo de 10,1 % y la inflación de 6,62 % juegan a favor de mantener o subir; el recorte de gasto y el acuerdo comercial, a favor de la calma cambiaria.",
+      "implicaciones": "Crédito caro al menos durante el primer semestre de 2027.",
+      "que_vigilar": "Comunicado y votación de la junta del BanRep el viernes.",
+      "fuentes": [
+        {
+          "medio": "Forbes Colombia",
+          "titulo": "Analistas esperan que el Banco de la República mantenga la tasa en 12,25% en diciembre",
+          "url": "https://forbes.co/economia-y-finanzas/analistas-esperan-que-el-banco-de-la-republica-mantenga-la-tasa-en-1225-en-diciembre"
+        },
+        {
+          "medio": "El Nuevo Siglo",
+          "titulo": "Banco de la República subiría 0,25% los intereses por alta inflación",
+          "url": "https://www.elnuevosiglo.com.co/economia/banco-de-la-republica-subiria-o25-los-intereses-por-alta-inflacion"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Precio del dólar en Colombia: así cerró el 16 de diciembre de 2026 en medio del segundo debate de la Ley de Rescate",
+          "url": "https://www.infobae.com/colombia/2026/12/16/dolar-hoy-en-colombia-cotizacion-de-cierre-del-16-de-diciembre/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "De la Espriella anunció nuevo recorte de $3,2 billones y reiteró su meta de reducir en un 40 % el tamaño del Estado",
+          "url": "https://www.elheraldo.co/colombia/2026/12/15/de-la-espriella-anuncio-nuevo-recorte-de-32-billones-y-reitero-su-meta-de-reducir-40-el-tamano-del-estado/"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "Wall Street sigue cayendo: el Dow y el Nasdaq borran sus ganancias de 2026 tras un PPI subyacente caliente",
+      "titulo": "El petróleo rebota 3,6 % por una caída inesperada de inventarios y ataques a tanqueros; Irán amenaza el bloqueo",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "El Brent cerró en US$86,18 (+3,6 %), su mayor alza diaria desde el 5 de noviembre, y el WTI en US$78,34 (+3 %), según Reuters vía Yahoo Finance, por una caída inesperada de inventarios en EE. UU. y nuevos ataques a tanqueros en el Golfo. El jefe de seguridad iraní Mohsen Rezaei dijo que están en marcha pasos para romper el bloqueo naval de EE. UU.; la afirmación no fue verificada de forma independiente. El secretario del Tesoro, Scott Bessent, dijo que las compras chinas de petróleo iraní son \"cero\".",
+      "por_que_importa": "El crudo es la principal fuente de divisas e ingresos fiscales de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "Reuters (vía Yahoo Finance)",
+          "enfoque": "Atribuye el alza a inventarios y ataques en el Golfo."
+        },
+        {
+          "medio": "China Daily",
+          "enfoque": "Recoge la declaración iraní sobre romper el bloqueo."
+        },
+        {
+          "medio": "Political.org",
+          "enfoque": "Destaca las afirmaciones de Bessent sobre el fin de las exportaciones iraníes."
+        }
+      ],
+      "coincidencias": "La tensión en el Golfo sigue alta.",
+      "diferencias": "Irán dice que vende petróleo; EE. UU. dice que no hay crudo iraní en el mar.",
+      "analisis": "El mercado oscila entre la sobreoferta esperada para 2027 y el riesgo de escalada. Un día de alza no cambia la tendencia, pero muestra la sensibilidad al Golfo.",
+      "implicaciones": "Volatilidad en ingresos petroleros y en la tasa de cambio.",
+      "que_vigilar": "Cualquier acción iraní contra el bloqueo y datos de inventarios.",
+      "fuentes": [
+        {
+          "medio": "Reuters (vía Yahoo Finance)",
+          "titulo": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
+          "url": "https://finance.yahoo.com/energy/articles/oil-prices-edge-higher-us-020410136.html"
+        },
+        {
+          "medio": "China Daily",
+          "titulo": "Steps underway by Iran to 'break' US blockade: top security official",
+          "url": "https://global.chinadaily.com.cn/a/202612/16/WS6b21f18ae4b03ebf851a28d8.html"
+        },
+        {
+          "medio": "Political.org",
+          "titulo": "Bessent Declares Iran's Regime 'Dead,' Says No Iranian Oil Is on the Water",
+          "url": "https://political.org/2026/12/16/bessent-declares-irans-regime-dead-says-no-iranian-oil-is-on-the-water-for-first-time-since-1912/"
+        }
+      ]
+    },
+    {
+      "titulo": "Declaración de Doral del G20 omite el cambio climático y la guerra en Ucrania",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "La declaración final del G20 en Miami se centra en crecimiento, seguridad energética y desregulación, y no menciona el cambio climático ni nombra la guerra en Ucrania, según CNBC. Adopta el término \"Super Inteligencia\" para la IA, con una nota que dice que se usa \"por respeto a la Presidencia\", y deja las reglas de IA a cada país. Brasil no la respaldó, según Latin Times.",
+      "por_que_importa": "Refleja el giro de la agenda multilateral bajo la presidencia de EE. UU. y la falta de consenso sobre clima y Ucrania.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Destaca la inclusión de la terminología de Trump sobre IA y las omisiones."
+        },
+        {
+          "medio": "Latin Times",
+          "enfoque": "Subraya que Brasil no respaldó el texto."
+        },
+        {
+          "medio": "Nacionale",
+          "enfoque": "Resume lo acordado y lo que quedó fuera."
+        }
+      ],
+      "coincidencias": "Las omisiones de clima y Ucrania.",
+      "diferencias": "El número exacto de miembros que respaldaron el texto varía entre fuentes.",
+      "analisis": "Para sus defensores, el texto prioriza crecimiento y energía; para críticos citados por la prensa, como expertos en clima, es un retroceso.",
+      "implicaciones": "Menor presión multilateral sobre metas climáticas; posible impacto en financiamiento verde.",
+      "que_vigilar": "Reacciones de la UE y la próxima presidencia del G20.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "Trump's AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+          "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+        },
+        {
+          "medio": "Latin Times",
+          "titulo": "G20 Issues Doral Declaration Without Brazil—Dropping Climate Change and Redefining Energy and Trade Priorities",
+          "url": "https://www.latintimes.com/g20-issues-doral-declaration-without-brazil-dropping-climate-change-redefining-energy-trade-602867"
+        },
+        {
+          "medio": "Nacionale",
+          "titulo": "What did Trump's G20 summit agree? A Doral Declaration with no Ukraine, no climate and no global AI rules",
+          "url": "https://www.nacionale.com/en/articles/donald-trump-g20-summit-what-was-agreed-doral-declaration-super-intelligence-ukraine"
+        }
+      ]
+    },
+    {
+      "titulo": "Wall Street rebota con los fabricantes de chips: S&P 500 +1,2 %, Nasdaq +1,5 %",
       "categoria": "Mercados",
-      "importancia": 5,
-      "resumen": "El 15 de diciembre el S&P 500 cayó 1,30 % a 6.893,46, su menor cierre desde abril; el Dow perdió 786 puntos (−1,62 %) y quedó en negativo para el año, igual que el Nasdaq (−0,87 %). El índice de precios al productor bajó 0,1 % en noviembre, pero el subyacente subió 0,4 %, el doble de lo esperado, según CNBC, lo que avivó temores de otra alza de la Fed en enero.",
-      "por_que_importa": "Una corrección que se profundiza reduce el apetito por riesgo y puede presionar el peso y los activos colombianos.",
-      "perspectivas": [
-        {
-          "medio": "CNBC",
-          "enfoque": "Explica el dato del PPI y su detalle por componentes."
-        },
-        {
-          "medio": "investingLive",
-          "enfoque": "Destaca que el Dow y el Nasdaq borraron sus ganancias del año."
-        },
-        {
-          "medio": "Babypips",
-          "enfoque": "Contrasta el PPI general a la baja con el subyacente al alza."
-        }
-      ],
-      "coincidencias": "La caída de los índices y el papel del PPI subyacente.",
-      "diferencias": "Si la Fed subirá en enero: es una expectativa de mercado, no un anuncio.",
-      "analisis": "El S&P 500 ya cae 6,1 % en diciembre. La inflación de productores en 5,7 % anual mantiene la presión sobre la Fed.",
-      "implicaciones": "Más cautela de inversionistas frente a emergentes; posible presión al alza del dólar.",
-      "que_vigilar": "Decisiones del BCE y Banco de Inglaterra el jueves y datos de inflación PCE.",
-      "fuentes": [
-        {
-          "medio": "CNBC",
-          "titulo": "PPI November 2026: Wholesale prices fell 0.1%, but core excluding food and energy rose 0.4%",
-          "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html"
-        },
-        {
-          "medio": "investingLive",
-          "titulo": "investingLive Americas FX news wrap 15 Dec: Dow and Nasdaq erase their 2026 gains",
-          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
-        },
-        {
-          "medio": "Babypips",
-          "titulo": "U.S. PPI Nov. 2026: Core Rises 0.4% as Headline Falls 0.1%",
-          "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls"
-        }
-      ]
-    },
-    {
-      "titulo": "Irán amenaza con romper el bloqueo naval de EE. UU.; el petróleo cae a mínimos de cuatro meses",
-      "categoria": "Geopolítica",
-      "importancia": 5,
-      "resumen": "El alto funcionario de seguridad iraní Mohsen Rezaei dijo que están en marcha pasos para romper el bloqueo naval de EE. UU. a puertos iraníes y amenazó con atacar bases usadas por EE. UU. o Israel, según Democracy Now y Foreign Exchanges. La Guardia Revolucionaria dijo que ocho tanqueros chocaron con minas en Ormuz. Aun así, el Brent cayó 1,9 % a US$83,17, su menor cierre desde agosto, por expectativas de sobreoferta en 2027.",
-      "por_que_importa": "Un choque directo en Ormuz podría disparar el crudo; por ahora el mercado prioriza la sobreoferta.",
-      "perspectivas": [
-        {
-          "medio": "Democracy Now",
-          "enfoque": "Recoge las amenazas iraníes y el ataque con drones a una base en Kuwait."
-        },
-        {
-          "medio": "Foreign Exchanges",
-          "enfoque": "Contrasta las versiones iraní y estadounidense sobre las exportaciones de crudo."
-        },
-        {
-          "medio": "The Private Banker",
-          "enfoque": "Explica por qué el petróleo cae pese a los incidentes en Ormuz."
-        }
-      ],
-      "coincidencias": "La escalada retórica de Irán y la persistencia de incidentes en Ormuz.",
-      "diferencias": "Irán dice que sigue vendiendo petróleo; el secretario del Tesoro de EE. UU. dice que ya no puede exportar.",
-      "analisis": "Commerzbank, citado por la prensa, advierte que el Brent podría volver a US$100–115 si el conflicto escala. Las cifras de tanqueros afectados provienen de Irán y no han sido verificadas.",
-      "implicaciones": "Para Colombia, un crudo bajo reduce ingresos fiscales; un repunte súbito aumentaría la volatilidad.",
-      "que_vigilar": "Cualquier acción iraní contra el bloqueo y la respuesta de EE. UU.",
-      "fuentes": [
-        {
-          "medio": "Democracy Now",
-          "titulo": "Headlines for December 15, 2026",
-          "url": "https://www.democracynow.org/2026/12/15/headlines"
-        },
-        {
-          "medio": "Foreign Exchanges",
-          "titulo": "World roundup: December 15 2026",
-          "url": "https://www.foreignexchanges.news/p/world-roundup-december-15-2026"
-        },
-        {
-          "medio": "The Private Banker",
-          "titulo": "Oil Settles at Four-Month Lows as Glut Expectations for 2027 Outweigh Hormuz Tanker Incidents",
-          "url": "https://leprivatebanker.com/2026/12/15/oil-settles-at-four-month-lows-as-glut-expectations-for-2027-outweigh-hormuz-tanker-incidents/"
-        }
-      ]
-    },
-    {
-      "titulo": "Trump y Xi cierran el G20 con una cena; reportan un acuerdo interino sin detalles",
-      "categoria": "Comercio",
       "importancia": 4,
-      "resumen": "Trump ofreció a Xi Jinping una cena privada en Trump National Doral al cierre del G20, según CBS. Un blog en vivo de NBC News reportó que funcionarios de ambos países firmaron un acuerdo interino al margen de la cumbre, sin detallar su contenido. La tregua comercial vence el 10 de enero; Trump había dicho que se extendería, pero China no lo confirmó.",
-      "por_que_importa": "La relación comercial EE. UU.–China afecta precios globales y la demanda de materias primas.",
+      "resumen": "El S&P 500 subió 1,17 % a 6.974,08, el Nasdaq 1,48 % y el Dow 0,43 % el 16 de diciembre, impulsados por los fabricantes de chips; AMD subió cerca de 9,3 %. El rebote siguió a la sesión del martes, cuando el Dow quedó en negativo para el año.",
+      "por_que_importa": "Un respiro en Wall Street favorece el apetito por riesgo y la tasa de cambio en Colombia.",
       "perspectivas": [
         {
-          "medio": "NBC News",
-          "enfoque": "Informa el acuerdo interino firmado al margen del G20."
+          "medio": "CEOeconomy",
+          "enfoque": "Destaca el liderazgo de los fabricantes de chips."
         },
         {
-          "medio": "CBS News",
-          "enfoque": "Destaca la cena y las bajas expectativas oficiales."
-        },
-        {
-          "medio": "Fox News",
-          "enfoque": "Pone el foco en la tregua comercial como tema central."
+          "medio": "TradingView",
+          "enfoque": "Lo describe como compras tras la caída (\"buy the dip\")."
         }
       ],
-      "coincidencias": "Que la cena se realizó y que la tregua es el eje.",
-      "diferencias": "Solo NBC reporta un acuerdo interino; otros medios no lo confirman.",
-      "analisis": "Sin términos públicos, el alcance del acuerdo es incierto. Persisten diferencias sobre aranceles, chips, tierras raras y Taiwán.",
-      "implicaciones": "Una prórroga de la tregua sería positiva para mercados emergentes.",
-      "que_vigilar": "Publicación de los términos y confirmación china.",
+      "coincidencias": "El rebote amplio liderado por tecnología.",
+      "diferencias": "Si es un rebote técnico o un cambio de tendencia.",
+      "analisis": "Persisten los temores por la Fed y la financiación de la IA; un día positivo no despeja la corrección.",
+      "implicaciones": "Alivio temporal para activos de riesgo.",
+      "que_vigilar": "Decisiones del BCE y del Banco de Inglaterra hoy.",
       "fuentes": [
         {
-          "medio": "NBC News",
-          "titulo": "Trump caps off G20 leaders' summit with Xi dinner",
-          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621"
+          "medio": "CEOeconomy",
+          "titulo": "S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
         },
         {
-          "medio": "CBS News",
-          "titulo": "Miami G20 Summit: Key moments, global talks and the impact on South Florida",
-          "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/"
-        },
-        {
-          "medio": "Fox News",
-          "titulo": "Trump G20 summit in Miami puts Xi Jinping trade truce talks in focus",
-          "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
+          "medio": "TradingView",
+          "titulo": "US MARKET CLOSE: Investors buy the dip as Dow, S&P 500 and Nasdaq rebound on December 16",
+          "url": "https://www.tradingview.com/news/binance_news:0d0ed813a094b:0-us-market-close-investors-buy-the-dip-as-dow-s-p-500-and-nasdaq-rebound-on-december-16/"
         }
       ]
     },
     {
-      "titulo": "Ucrania: Zelenski confirma tres treguas de fiestas y se anuncia el mayor canje de prisioneros",
-      "categoria": "Geopolítica",
+      "titulo": "Hoy deciden el BCE y el Banco de Inglaterra; se espera alza del BCE a 2,75 %",
+      "categoria": "Economía global",
       "importancia": 4,
-      "resumen": "Zelenski dijo que se acordaron tres treguas con Rusia: Navidad occidental, Año Nuevo y Navidad ortodoxa. Autoridades de Bielorrusia dijeron haber mediado el mayor intercambio de prisioneros desde la invasión, con más de 3.400 personas. En el G20, líderes europeos como Giorgia Meloni rebatieron a Putin, mientras Trump lo defendió. Ataques rusos dejaron muertos en Kiev y Dnipró.",
-      "por_que_importa": "Las treguas son la primera señal concreta de pausa en meses, aunque no implican paz.",
+      "resumen": "Según las previas citadas por la prensa, el BCE subiría su tasa de depósito de 2,50 % a 2,75 %, con 73 de 73 economistas encuestados por Reuters esperando el movimiento. El Banco de Inglaterra es más incierto: una encuesta de Reuters mostró a 34 de 60 economistas esperando un alza a 4,25 %. Además, Rusia y Ucrania intercambiaron 500 prisioneros cada uno en Bielorrusia, primera fase del mayor canje de la guerra.",
+      "por_que_importa": "El endurecimiento global encarece el financiamiento y reduce el margen del BanRep.",
       "perspectivas": [
         {
-          "medio": "Democracy Now",
-          "enfoque": "Resume las treguas, el canje y los ataques del día."
+          "medio": "Morningstar",
+          "enfoque": "Analiza qué esperar del BCE."
         },
         {
-          "medio": "Just Security",
-          "enfoque": "Ofrece un resumen de los hechos legales y de seguridad del día."
+          "medio": "TIOmarkets",
+          "enfoque": "Presenta el Banco de Inglaterra como una decisión ajustada."
         }
       ],
-      "coincidencias": "Las treguas acordadas y la continuidad de ataques.",
-      "diferencias": "El alcance real de las treguas está por verse.",
-      "analisis": "Pausas cortas y canjes pueden generar confianza, pero las posiciones territoriales siguen lejanas.",
-      "implicaciones": "Efecto limitado en mercados salvo que se amplíen las treguas.",
-      "que_vigilar": "Cumplimiento de la tregua de Navidad del 24 al 26 de diciembre.",
+      "coincidencias": "Alza casi segura del BCE.",
+      "diferencias": "El Banco de Inglaterra: alza o pausa.",
+      "analisis": "La atención está en si el BCE señala el fin de su ciclo de alzas.",
+      "implicaciones": "Un euro más fuerte y tasas más altas en Europa afectan el comercio y los flujos hacia emergentes.",
+      "que_vigilar": "Comunicados y conferencias de prensa de ambos bancos.",
       "fuentes": [
         {
-          "medio": "Democracy Now",
-          "titulo": "Headlines for December 15, 2026",
-          "url": "https://www.democracynow.org/2026/12/15/headlines"
+          "medio": "Morningstar",
+          "titulo": "ECB Rate Decision: What to Expect on Dec. 17",
+          "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17"
         },
         {
-          "medio": "Just Security",
-          "titulo": "Early Edition: December 15, 2026",
-          "url": "https://www.justsecurity.org/178846/early-edition-december-15-2026/"
+          "medio": "TIOmarkets",
+          "titulo": "BoE Interest Rate Decision December 2026: Hike to 4.25%?",
+          "url": "https://tiomarkets.com/article/boe-interest-rate-decision-december-2026-preview"
+        },
+        {
+          "medio": "The Boston Report",
+          "titulo": "Morning Briefing, Dec. 16: Iran Order, Prisoner Swap",
+          "url": "https://thebostonreport.com/2026/12/16/morning-briefing-december-16-2026/"
         }
       ]
     }
   ],
-  "lectura_mercados": "Wall Street encadenó otra caída: el S&P 500 marcó su menor cierre desde abril y el Dow y el Nasdaq quedaron en negativo para el año, por un PPI subyacente caliente que revive el temor a más alzas de la Fed. El petróleo tocó mínimos de cuatro meses por sobreoferta esperada en 2027, pese a la tensión en Ormuz. El peso se mantuvo estable cerca de $3.505. El alza del mínimo de 10,1 % y la incertidumbre fiscal pesarán en la decisión del BanRep del viernes.",
+  "lectura_mercados": "Wall Street rebotó con fuerza liderado por los chips, y el petróleo tuvo su mejor día en seis semanas por la caída de inventarios en EE. UU. y la tensión en el Golfo. El peso se fortaleció: el dólar promedió $3.476 y la TRM de hoy es la más baja en dos semanas, en un día de anuncio comercial con EE. UU. y avance de la Ley de Rescate. Hoy deciden el BCE y el Banco de Inglaterra; mañana, el Banco de Japón y el BanRep.",
   "agenda": [
-    "16 de diciembre: continúa el último debate de la Ley de Rescate; fin del periodo ordinario.",
-    "17 de diciembre: decisiones del BCE y del Banco de Inglaterra; inician las sesiones extraordinarias.",
+    "Hoy, 17 de diciembre: decisiones del BCE y del Banco de Inglaterra; continúa el debate de la Ley de Rescate.",
     "18 de diciembre: decisiones del Banco de Japón y del Banco de la República.",
     "21 de diciembre: fin de las sesiones extraordinarias del Congreso.",
     "24 a 26 de diciembre: tregua de Navidad en Ucrania.",
+    "30 de diciembre: plazo para expedir el decreto del salario mínimo de 2027.",
     "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
   ],
-  "balance_cobertura": "La sección Colombia tiene tres temas: el de energía se basa en IntelliNews y Resumen Latinoamericano, sin confirmación de los grandes diarios colombianos en las búsquedas. El valor exacto del auxilio de transporte varía en pesos entre medios ($294.254 a $294.256). Las fuentes difieren sobre la cifra que defendía la CUT al final (14,4 % o 16 %). No hubo votación final de la Ley de Rescate el 15 de diciembre. El acuerdo interino EE. UU.–China solo lo reporta NBC News, sin términos públicos. Las cifras de tanqueros afectados en Ormuz provienen de Irán y no están verificadas. Los cierres de Wall Street y del petróleo provienen de reportes de mercado secundarios cuyas cifras coinciden entre sí. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "balance_cobertura": "Las cifras del acuerdo comercial (81 % frente a 69 %, US$2.100 millones) provienen del anuncio presidencial y no fueron verificadas de forma independiente; no hay texto ni fecha de vigencia. Los conteos de artículos aprobados de la Ley de Rescate en la Cámara difieren entre medios (18 o 30). La ruptura con Cuba y Nicaragua ocurrió el 14 de diciembre; no se encontró respuesta oficial de esos gobiernos. Las afirmaciones iraníes sobre romper el bloqueo no fueron verificadas. El número de miembros del G20 que respaldó la declaración varía entre fuentes. Las expectativas sobre bancos centrales son de analistas, no decisiones. No se encontraron cierres confiables de oro, café ni COLCAP.",
   "mercados": [
     {
       "id": "trm",
@@ -335,11 +387,11 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3505.18,
-      "variacion_pct": 0.08,
+      "valor": 3476.11,
+      "variacion_pct": -0.83,
       "variacion_mes_pct": null,
-      "vigencia": "Vigente 16 dic",
-      "fuente": "Superfinanciera (vía La República / Wilkinson PC)"
+      "vigencia": "Vigente 17 dic",
+      "fuente": "Superfinanciera (vía Colombia.com / Wilkinson PC)"
     },
     {
       "id": "usdcop",
@@ -347,11 +399,11 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3506.0,
+      "valor": 3476.29,
       "variacion_pct": null,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 15 dic",
-      "fuente": "Wilkinson PC"
+      "vigencia": "Promedio 16 dic",
+      "fuente": "Infobae"
     },
     {
       "id": "brent",
@@ -359,11 +411,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 83.17,
-      "variacion_pct": -1.9,
+      "valor": 86.18,
+      "variacion_pct": 3.62,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 15 dic",
-      "fuente": "The Private Banker / The Circuitry"
+      "vigencia": "Cierre 16 dic",
+      "fuente": "Reuters (vía Yahoo Finance)"
     },
     {
       "id": "wti",
@@ -371,11 +423,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 76.08,
-      "variacion_pct": -1.86,
+      "valor": 78.34,
+      "variacion_pct": 2.97,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 15 dic",
-      "fuente": "The Private Banker / The Circuitry"
+      "vigencia": "Cierre 16 dic",
+      "fuente": "Reuters (vía Yahoo Finance)"
     },
     {
       "id": "sp500",
@@ -383,11 +435,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 6893.46,
-      "variacion_pct": -1.3,
+      "valor": 6974.08,
+      "variacion_pct": 1.17,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 15 dic",
-      "fuente": "Reportes de mercado"
+      "vigencia": "Cierre 16 dic",
+      "fuente": "CEOeconomy / Portfolio Terminal"
     },
     {
       "id": "nasdaq",
@@ -395,11 +447,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 23106.43,
-      "variacion_pct": -0.87,
+      "valor": 23448.5,
+      "variacion_pct": 1.48,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 15 dic",
-      "fuente": "Reportes de mercado"
+      "vigencia": "Cierre 16 dic",
+      "fuente": "CEOeconomy / Portfolio Terminal"
     },
     {
       "id": "dow",
@@ -407,11 +459,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 47713.51,
-      "variacion_pct": -1.62,
+      "valor": 47916.42,
+      "variacion_pct": 0.43,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 15 dic",
-      "fuente": "Reportes de mercado"
+      "vigencia": "Cierre 16 dic",
+      "fuente": "CEOeconomy / Portfolio Terminal"
     }
   ],
   "macro": [
@@ -545,31 +597,21 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 22,
+    "total_articulos": 26,
     "medios": [
       {
         "medio": "El Tiempo",
-        "articulos": 2,
+        "articulos": 3,
         "ok": true
       },
       {
-        "medio": "Semana",
-        "articulos": 2,
+        "medio": "El Heraldo",
+        "articulos": 3,
         "ok": true
       },
       {
-        "medio": "Democracy Now",
-        "articulos": 2,
-        "ok": true
-      },
-      {
-        "medio": "Portafolio",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "El Colombiano",
-        "articulos": 1,
+        "medio": "Infobae",
+        "articulos": 3,
         "ok": true
       },
       {
@@ -578,22 +620,42 @@
         "ok": true
       },
       {
-        "medio": "El Heraldo",
+        "medio": "Semana",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "La FM",
+        "medio": "Al Jazeera",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "IntelliNews",
+        "medio": "teleSUR",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Resumen Latinoamericano",
+        "medio": "Forbes Colombia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Nuevo Siglo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Reuters (vía Yahoo Finance)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "China Daily",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Political.org",
         "articulos": 1,
         "ok": true
       },
@@ -603,42 +665,37 @@
         "ok": true
       },
       {
-        "medio": "investingLive",
+        "medio": "Latin Times",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Babypips",
+        "medio": "Nacionale",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Foreign Exchanges",
+        "medio": "CEOeconomy",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Private Banker",
+        "medio": "TradingView",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "NBC News",
+        "medio": "Morningstar",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "CBS News",
+        "medio": "TIOmarkets",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Fox News",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Just Security",
+        "medio": "The Boston Report",
         "articulos": 1,
         "ok": true
       }
