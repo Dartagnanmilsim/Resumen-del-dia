@@ -1,0 +1,662 @@
+{
+  "fecha": "2026-12-18",
+  "generado": "2026-12-18T10:39:38.266312Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "El Senado aprueba la Ley de Rescate y el BanRep decide hoy su tasa; Irán ataca un número récord de tanqueros y el Brent se acerca a US$90.",
+  "lo_esencial": [
+    "El Senado aprobó la Ley de Rescate (56-24, 148 de 161 artículos); falta la Cámara y la conciliación antes del 21 de diciembre.",
+    "El BanRep decide hoy su tasa; la mayoría de analistas espera que la mantenga en 12,25 %.",
+    "La TRM baja a $3.459,43, en medio del acuerdo comercial con EE. UU. aún sin fecha de firma.",
+    "Irán atacó el mayor número de tanqueros en un día desde el inicio de la guerra; el Brent subió 4 % a US$89,66.",
+    "Wall Street tuvo su mejor día en semanas, con Nvidia +12 %.",
+    "El BCE subió a 2,75 %, el Banco de Inglaterra mantuvo en 4 % y el Banco de Japón subió a 1,5 %."
+  ],
+  "colombia": [
+    {
+      "titulo": "El Senado aprobó la Ley de Rescate; falta terminar en la Cámara y conciliar, con el recaudo final aún sin cifra",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "En la madrugada del 18 de diciembre, la plenaria del Senado aprobó la Ley de Rescate por 56 votos a 24, con 148 de los 161 artículos, según El Tiempo. Eliminó, entre otros, los artículos sobre SOAT, combustibles, cajas de compensación e IVA de 19 % a eventos culturales y deportivos. La Cámara levantó su sesión del jueves con 68 artículos aprobados y 11 eliminados. Según La Silla Vacía, hay 11 artículos con textos distintos entre ambas cámaras y el ministro de Hacienda, Miguel Gómez Martínez, dijo que el Gobierno aún no tiene el cálculo definitivo del recaudo.",
+      "por_que_importa": "Es el mayor ajuste fiscal planteado en la historia del país, según el Gobierno; su versión final define impuestos de 2027 y la credibilidad fiscal.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Informa la aprobación en el Senado y el avance de la Cámara."
+        },
+        {
+          "medio": "La Silla Vacía",
+          "enfoque": "Destaca que el hueco fiscal quedó abierto pese a la aprobación."
+        },
+        {
+          "medio": "Portafolio",
+          "enfoque": "Detalla los artículos eliminados, incluidos SOAT y combustibles."
+        },
+        {
+          "medio": "La República",
+          "enfoque": "Sigue en vivo la aprobación del articulado completo."
+        }
+      ],
+      "coincidencias": "Que el Senado aprobó y que faltan la Cámara y la conciliación antes del 21 de diciembre.",
+      "diferencias": "Los conteos de votos y artículos varían entre medios por la votación en bloques.",
+      "analisis": "La eliminación de varios artículos de recaudo reduce el tamaño del ajuste. Sin cifra oficial de Hacienda, el efecto real sobre el déficit sigue siendo incierto.",
+      "implicaciones": "Las empresas deben esperar el texto conciliado para ajustar su planeación tributaria de 2027.",
+      "que_vigilar": "Votación final en la Cámara, conciliación y cálculo oficial de recaudo.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Ley de rescate fiscal y reforma tributaria: Senado dio luz verde en su debate final la totalidad de la ley con 148 artículos aprobados de los 161",
+          "url": "https://eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-medio-del-debate-en-el-congreso-3610276"
+        },
+        {
+          "medio": "La Silla Vacía",
+          "titulo": "Senado aprobó la Ley de Rescate, pero el hueco fiscal quedó abierto",
+          "url": "https://www.lasillavacia.com/silla-nacional/senado-aprobo-la-ley-de-rescate-pero-el-hueco-fiscal-quedo-abierto/"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Así avanza la Ley de Rescate este 17 de diciembre: ayer eliminaron 13 artículos, incluyendo de Soat y combustibles",
+          "url": "https://www.portafolio.co/economia/reforma-tributaria/asi-avanza-la-ley-de-rescate-este-17-de-diciembre-ayer-eliminaron-13-articulos-incluyendo-de-soat-y-combustibles-508539"
+        },
+        {
+          "medio": "La República",
+          "titulo": "Congreso avanza en la aprobación del articulado completo de la Ley de Rescate Económico",
+          "url": "https://www.larepublica.co/economia/congreso-avanza-en-la-aprobacion-del-articulado-completo-de-la-ley-de-rescate-economico-4549176"
+        }
+      ]
+    },
+    {
+      "titulo": "BanRep decide hoy su tasa; el dólar baja a $3.459 en la TRM, mínimo en semanas",
+      "categoria": "Economía",
+      "importancia": 5,
+      "resumen": "La junta del Banco de la República decide hoy su tasa de política, hoy en 12,25 %. Según una encuesta de Citi citada por Forbes Colombia, la mayoría de analistas espera que se mantenga. El dólar cerró el jueves en $3.458,75 en el mercado spot y la TRM de hoy es $3.459,43, 0,48 % menos que la anterior.",
+      "por_que_importa": "La decisión define el costo del crédito para empresas y hogares en el inicio de 2027.",
+      "perspectivas": [
+        {
+          "medio": "Forbes Colombia",
+          "enfoque": "Presenta el consenso de analistas por mantener la tasa."
+        },
+        {
+          "medio": "Wilkinson PC",
+          "enfoque": "Reporta la caída del dólar y su cierre del jueves."
+        }
+      ],
+      "coincidencias": "Que el escenario base es mantener la tasa.",
+      "diferencias": "Algunos analistas plantean un alza por la inflación de 6,62 % y el aumento del mínimo de 10,1 %.",
+      "analisis": "El fortalecimiento del peso, ayudado por el acuerdo comercial con EE. UU. y el mayor apetito global por riesgo, reduce presiones inflacionarias importadas.",
+      "implicaciones": "Un mantenimiento confirmaría crédito caro en el primer semestre; un alza sorprendería al mercado.",
+      "que_vigilar": "Comunicado, votación de la junta y rueda de prensa del gerente.",
+      "fuentes": [
+        {
+          "medio": "Forbes Colombia",
+          "titulo": "Analistas esperan que el Banco de la República mantenga la tasa en 12,25% en diciembre",
+          "url": "https://forbes.co/economia-y-finanzas/analistas-esperan-que-el-banco-de-la-republica-mantenga-la-tasa-en-1225-en-diciembre"
+        },
+        {
+          "medio": "Wilkinson PC",
+          "titulo": "Dólar en Colombia baja $17 este jueves y cierra con promedio de $3.459",
+          "url": "https://www.wilkinsonpc.com.co/noticias/dolar-en-colombia-baja-17-este-jueves-y-cierra-con-promedio-de-3-459-2026.html"
+        },
+        {
+          "medio": "Colombia.com",
+          "titulo": "Precio del dólar hoy en Colombia: cotización de este viernes 18 de diciembre de 2026",
+          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-viernes-18-de-diciembre-de-2026-617216"
+        }
+      ]
+    },
+    {
+      "titulo": "Acuerdo comercial con EE. UU.: la Casa Blanca habla de cierre \"sustancial\", sin fecha de firma; Colombia aceptaría estándares de EE. UU.",
+      "categoria": "Comercio exterior",
+      "importancia": 4,
+      "resumen": "La Casa Blanca anunció la conclusión \"sustancial\" de la negociación del acuerdo de comercio recíproco con Colombia, sin fecha de firma, según Moncloa.com. A cambio de menores aranceles a exportaciones colombianas, Colombia eliminaría aranceles y cuotas restantes a importaciones agrícolas de EE. UU. y, según ese análisis, aceptaría estándares estadounidenses en autos, fármacos y dispositivos médicos. Por separado, Colombia y El Salvador firmarían un acuerdo comercial el 21 de diciembre, según Infobae.",
+      "por_que_importa": "Los compromisos de apertura definirán quién gana y quién pierde dentro del país.",
+      "perspectivas": [
+        {
+          "medio": "Moncloa.com",
+          "enfoque": "Enfatiza que no hay fecha de firma y detalla las contrapartidas colombianas."
+        },
+        {
+          "medio": "Progreso Hispano News",
+          "enfoque": "Presenta el acuerdo como un cierre bilateral de comercio recíproco."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Informa el acuerdo paralelo con El Salvador."
+        }
+      ],
+      "coincidencias": "Que el texto no es público y que hay compromisos de apertura agrícola.",
+      "diferencias": "El énfasis en los beneficios para exportadores frente a las obligaciones regulatorias.",
+      "analisis": "Aceptar estándares de EE. UU. en autos y fármacos podría facilitar importaciones y cambiar reglas para fabricantes locales; el detalle depende del texto final.",
+      "implicaciones": "Sectores agrícolas, farmacéutico y automotor deben seguir de cerca el texto.",
+      "que_vigilar": "Publicación del texto y fecha de firma.",
+      "fuentes": [
+        {
+          "medio": "Moncloa.com",
+          "titulo": "La Casa Blanca anuncia el acuerdo comercial EE. UU. Colombia: amplía el acceso a mercados sin fecha de firma",
+          "url": "https://www.moncloa.com/2026/12/17/acuerdo-comercial-eeuu-colombia-3488585"
+        },
+        {
+          "medio": "Progreso Hispano News",
+          "titulo": "EE.UU. y Colombia cierran acuerdo de comercio recíproco",
+          "url": "https://progresohispanonews.com/2026/12/17/ee-uu-y-colombia-cierran-acuerdo-de-comercio-reciproco/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Salvador y Colombia sellarán un acuerdo comercial antes de terminar diciembre",
+          "url": "https://www.infobae.com/el-salvador/2026/12/17/el-salvador-y-colombia-sellaran-un-acuerdo-comercial-antes-de-terminar-diciembre/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Irán ataca el mayor número de tanqueros en un día desde el inicio de la guerra; el Brent sube 4 % a US$89,66",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Al menos ocho tanqueros fueron atacados en el Golfo en 24 horas, la cifra diaria más alta de la guerra según reportes basados en Reuters; Al Jazeera dice que seis llevaban crudo. CNBC, con base en reportes británicos, cuenta al menos cinco. Hubo ataques cerca de Basora (Irak) y frente a Fujairah (Emiratos). Irak condenó los ataques contra buques contratados por su petrolera estatal. El Brent subió 4 % a US$89,66 y el WTI a US$81,51.",
+      "por_que_importa": "La escalada eleva el riesgo de interrupciones de suministro y la volatilidad del crudo, clave para las finanzas de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Lo presenta como el día con más tanqueros atacados desde el inicio de la guerra."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Vincula la escalada con la caída de ingresos petroleros de Irán por el bloqueo."
+        },
+        {
+          "medio": "Gulf News",
+          "enfoque": "Pone el foco en la tensión regional en Ormuz."
+        }
+      ],
+      "coincidencias": "La escalada y su efecto en el precio del crudo.",
+      "diferencias": "El número de tanqueros atacados varía entre cinco y ocho según la fuente; la mayoría de los ataques no fue reivindicada.",
+      "analisis": "Analistas citados por CNBC esperan que Irán siga escalando mientras caen sus ingresos petroleros. El petróleo subió más de 7 % en dos días.",
+      "implicaciones": "Mejores precios para el crudo colombiano a corto plazo, pero más riesgo para fletes, seguros y costos de combustibles.",
+      "que_vigilar": "Respuesta de EE. UU. y nuevos incidentes en Ormuz.",
+      "fuentes": [
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Iran attacks most tankers in single day since start of war",
+          "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+        },
+        {
+          "medio": "Gulf News",
+          "titulo": "US-Iran war: Strait of Hormuz tensions rise as tanker attacks fuel regional concerns",
+          "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+        }
+      ]
+    },
+    {
+      "titulo": "Wall Street vive su mejor día en semanas: Nasdaq +4,1 % y Nvidia +12 %",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El S&P 500 subió 3,19 % a 7.196,60, el Nasdaq 4,14 % y el Dow 2,21 %, que volvió a terreno positivo en el año. Nvidia ganó cerca de 12 %. Reuters atribuye el alza a que el secretario de Comercio, Howard Lutnick, defendió su actuación en el escándalo de desvío de chips; Benzinga la atribuye a que Trump dejó abierta la puerta a vender a China chips de IA de gama baja.",
+      "por_que_importa": "Un mayor apetito por riesgo favorece a monedas emergentes como el peso.",
+      "perspectivas": [
+        {
+          "medio": "Reuters (vía Investing.com)",
+          "enfoque": "Vincula el alza a la audiencia de Lutnick."
+        },
+        {
+          "medio": "Benzinga",
+          "enfoque": "Destaca las declaraciones de Trump sobre chips para China."
+        },
+        {
+          "medio": "Yahoo Finance",
+          "enfoque": "Resalta que se disiparon los temores sobre Nvidia y la IA."
+        }
+      ],
+      "coincidencias": "Nvidia y los chips lideraron el rebote.",
+      "diferencias": "El detonante principal: la audiencia de Lutnick o las palabras de Trump.",
+      "analisis": "La volatilidad es extrema: en una semana el mercado pasó de corrección a fuerte rebote.",
+      "implicaciones": "Mayor apetito por activos de riesgo; menor presión sobre el peso.",
+      "que_vigilar": "Datos de inflación PCE y la continuidad del rebote.",
+      "fuentes": [
+        {
+          "medio": "Reuters (vía Investing.com)",
+          "titulo": "Trading Day: Nvidia supercharges Wall Street surge",
+          "url": "https://investing.com/news/economy-news/trading-day-nvidia-supercharges-wall-street-surge-5093771"
+        },
+        {
+          "medio": "Benzinga",
+          "titulo": "Nvidia Jumps 10%, Chip Stocks Lift S&P 500: Stock Market Today",
+          "url": "https://www.benzinga.com/markets/equities/26/12/64265499/stock-market-today-nvidia-trump-china-chips-sp500-best-day"
+        },
+        {
+          "medio": "Yahoo Finance",
+          "titulo": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
+          "url": "https://uk.finance.yahoo.com/news/nvidia-catapults-us-stocks-lutnick-182525575.html"
+        }
+      ]
+    },
+    {
+      "titulo": "El BCE sube su tasa a 2,75 %; el Banco de Inglaterra sorprende y la mantiene en 4 %",
+      "categoria": "Economía global",
+      "importancia": 4,
+      "resumen": "El BCE subió su tasa de depósito 0,25 puntos a 2,75 %, como se esperaba, con ajustes importantes a su previsión de inflación, según Morningstar. El Banco de Inglaterra mantuvo su tasa en 4 % en una votación ajustada de 5 a 4, contra la expectativa de un alza, según Matrix News y Morningstar.",
+      "por_que_importa": "Las decisiones de los grandes bancos centrales influyen en el dólar, los flujos de capital y el costo del financiamiento externo.",
+      "perspectivas": [
+        {
+          "medio": "Morningstar",
+          "enfoque": "Destaca la sorpresa del Banco de Inglaterra y los ajustes del BCE."
+        },
+        {
+          "medio": "Matrix News",
+          "enfoque": "Resume ambas decisiones."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Había anticipado alzas en ambos bancos."
+        }
+      ],
+      "coincidencias": "El alza del BCE.",
+      "diferencias": "El Banco de Inglaterra contradijo las previsiones de la mayoría.",
+      "analisis": "La pausa británica muestra que no todos los bancos centrales seguirán a la Fed con la misma intensidad.",
+      "implicaciones": "Movimientos en euro y libra que pueden afectar a exportadores e importadores colombianos.",
+      "que_vigilar": "Actas del Banco de Inglaterra y señales del BCE para 2027.",
+      "fuentes": [
+        {
+          "medio": "Morningstar",
+          "titulo": "ECB Rate Decision: What to Expect on Dec. 17",
+          "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17"
+        },
+        {
+          "medio": "Matrix News",
+          "titulo": "Bank of England holds rates at 4% as ECB raises its key rate",
+          "url": "https://web.matrixnews.in/news/g6o7t6cxyt7oy/bank-of-england-holds-rates-at-4-percent-as-ecb-raises-its-key-rate"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Bank of England and ECB expected to raise rates Thursday",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+        }
+      ]
+    },
+    {
+      "titulo": "El Banco de Japón sube su tasa a 1,5 %, máximo desde 1995",
+      "categoria": "Economía global",
+      "importancia": 3,
+      "resumen": "El Banco de Japón subió su tasa 0,25 puntos a 1,5 % en votación de 7 a 2, con vigencia desde el 21 de diciembre. Es la tercera alza del año y el ritmo de endurecimiento más rápido desde 1989, según Bloomberg. El gobernador Kazuo Ueda dijo que evaluarán un alza en cada reunión, incluida la de enero.",
+      "por_que_importa": "Tasas más altas en Japón pueden reducir flujos de inversión hacia mercados emergentes.",
+      "perspectivas": [
+        {
+          "medio": "The Japan Times",
+          "enfoque": "Destaca el máximo de 31 años."
+        },
+        {
+          "medio": "Bloomberg",
+          "enfoque": "Enfatiza el ritmo de alzas más rápido desde 1989."
+        },
+        {
+          "medio": "Babypips",
+          "enfoque": "Señala que Ueda no se comprometió con nuevas alzas."
+        }
+      ],
+      "coincidencias": "El tamaño del alza y su carácter esperado.",
+      "diferencias": "La lectura sobre la guía futura.",
+      "analisis": "El fin de la era de tasas casi cero en Japón cambia el costo de financiamiento global.",
+      "implicaciones": "Posible menor liquidez para emergentes.",
+      "que_vigilar": "Movimientos del yen y reunión de enero.",
+      "fuentes": [
+        {
+          "medio": "The Japan Times",
+          "titulo": "Bank of Japan takes rates to a 31-year high",
+          "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
+        },
+        {
+          "medio": "Bloomberg",
+          "titulo": "BOJ Live News: Japan Raises Rates, Most Hikes Since 1989",
+          "url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision"
+        },
+        {
+          "medio": "Babypips",
+          "titulo": "BOJ Hiked to 1.50% as Expected, But Ueda Stays Mum on Further Tightening",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Jornada de fuerte apetito por riesgo: Wall Street subió más de 3 % impulsado por Nvidia, y el petróleo sumó más de 7 % en dos días por la escalada iraní contra tanqueros. El peso se fortaleció: la TRM de hoy es $3.459,43. Entre bancos centrales, el BCE y el Banco de Japón subieron tasas y el Banco de Inglaterra sorprendió con una pausa. Hoy, la atención local está en el BanRep y en el cierre de la Ley de Rescate.",
+  "agenda": [
+    "Hoy, 18 de diciembre: decisión del Banco de la República; la Cámara continúa la votación de la Ley de Rescate.",
+    "21 de diciembre: fin de las sesiones extraordinarias; firma prevista del acuerdo comercial Colombia–El Salvador.",
+    "24 a 26 de diciembre: tregua de Navidad en Ucrania.",
+    "30 de diciembre: plazo para expedir el decreto del salario mínimo de 2027.",
+    "10 de enero de 2027: vence la tregua comercial EE. UU.–China.",
+    "Enero de 2027: nueva reunión del Banco de Japón, que no descarta otra alza."
+  ],
+  "balance_cobertura": "La sección Colombia tiene tres temas. Los conteos de votos y artículos de la Ley de Rescate varían entre medios por la votación en bloques; Hacienda no tiene aún cálculo oficial del recaudo. Los detalles del acuerdo con EE. UU. sobre estándares en autos y fármacos provienen de un análisis de Moncloa.com y no del texto oficial, que no es público. El número de tanqueros atacados varía entre cinco y ocho según la fuente. El detonante del alza de Wall Street difiere entre Reuters y Benzinga. La decisión del Banco de Inglaterra proviene de reportes secundarios; no se consultó el comunicado oficial. Los cierres de petróleo y bolsas provienen de reportes de mercado secundarios. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3459.43,
+      "variacion_pct": -0.48,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 18 dic",
+      "fuente": "Superfinanciera (vía Colombia.com)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3458.75,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 17 dic",
+      "fuente": "Wilkinson PC"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 89.66,
+      "variacion_pct": 4.04,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 17 dic",
+      "fuente": "CNBC / reportes de mercado"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.51,
+      "variacion_pct": 4.05,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 17 dic",
+      "fuente": "Reportes de mercado"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7196.6,
+      "variacion_pct": 3.19,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 17 dic",
+      "fuente": "Yahoo Finance / Portfolio Terminal"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24420.18,
+      "variacion_pct": 4.14,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 17 dic",
+      "fuente": "Yahoo Finance / Portfolio Terminal"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 48973.79,
+      "variacion_pct": 2.21,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 17 dic",
+      "fuente": "Yahoo Finance / Portfolio Terminal"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,25 %",
+      "fecha_dato": "Decisión del 30 oct 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/october-2026",
+      "comentario": "Votación 4–3; tres codirectores pedían +0,25 pp. Próxima decisión: 18 dic."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Acuerdo del 15 dic 2026",
+      "fuente": "MinTrabajo (vía Portafolio)",
+      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366",
+      "comentario": "Auxilio de transporte +18,13 % (unos $294.254). Primer acuerdo en tres años; la CUT se apartó."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 22,
+    "medios": [
+      {
+        "medio": "CNBC",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La Silla Vacía",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Forbes Colombia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Wilkinson PC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Colombia.com",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Moncloa.com",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Progreso Hispano News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Infobae",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Gulf News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Reuters (vía Investing.com)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Benzinga",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Finance",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Morningstar",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Matrix News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Japan Times",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Babypips",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
