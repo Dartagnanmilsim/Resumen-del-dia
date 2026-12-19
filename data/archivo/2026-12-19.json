@@ -1,0 +1,612 @@
+{
+  "fecha": "2026-12-19",
+  "generado": "2026-12-19T10:39:11.992487Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "El BanRep sorprende y sube la tasa a 12,50 %, la Ley de Rescate pasa ambas cámaras y va a conciliación; el petróleo cierra la semana cerca de US$90 por los ataques a tanqueros.",
+  "lo_esencial": [
+    "El BanRep subió la tasa a 12,50 %, contra lo que esperaba la mayoría de analistas.",
+    "La Cámara aprobó la Ley de Rescate (102-40) y revivió el impuesto a la riqueza; la conciliación será el lunes 21.",
+    "La TRM baja a $3.445,69; el peso cerró una semana de fortalecimiento.",
+    "Ocho países exigieron en Berlín el fin de los ataques iraníes a buques; Teherán los calificó de provocativos.",
+    "El Brent ganó más de 6 % en la semana y cerró en US$90,01.",
+    "Wall Street encadenó tres días de alzas; la UE respaldó a Zelenski con un préstamo propuesto de €45.000 millones."
+  ],
+  "colombia": [
+    {
+      "titulo": "Sorpresa del BanRep: sube la tasa a 12,50 % por la inflación y el alza del salario mínimo",
+      "categoria": "Economía",
+      "importancia": 5,
+      "resumen": "La junta del Banco de la República subió el 18 de diciembre su tasa de política 25 puntos básicos, a 12,50 %, por mayoría: cuatro votos a favor, dos por mantenerla y uno por bajarla 50 puntos, según el comunicado oficial. El gerente Leonardo Villar citó la inflación de noviembre (6,6 %) y las presiones del salario mínimo de 2027. Según una encuesta de Anif citada por la prensa, 11 de 16 entidades esperaban que la tasa se mantuviera.",
+      "por_que_importa": "Encarece el crédito para empresas y hogares y señala que el Emisor no ve pronto el fin de la presión inflacionaria.",
+      "perspectivas": [
+        {
+          "medio": "Banco de la República",
+          "enfoque": "Justifica el alza por la inflación y los riesgos de 2027."
+        },
+        {
+          "medio": "La República",
+          "enfoque": "Lo presenta como la decisión de la última reunión del año."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Destaca el alza a 12,5 %."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Informa la decisión y su contexto inflacionario."
+        }
+      ],
+      "coincidencias": "El tamaño del alza y su vínculo con la inflación y el salario mínimo.",
+      "diferencias": "Portafolio publicó inicialmente que la tasa se mantenía, en contradicción con el comunicado oficial.",
+      "analisis": "La votación dividida (de alza a recorte) muestra desacuerdo en la junta. El alza del mínimo de 10,1 % y la incertidumbre fiscal pesaron más que el fortalecimiento del peso.",
+      "implicaciones": "Las empresas deben prever tasas de crédito más altas en el primer semestre de 2027; los CDT ganarán algo de rentabilidad.",
+      "que_vigilar": "Minutas de la junta y el dato de inflación de diciembre, en enero.",
+      "fuentes": [
+        {
+          "medio": "Banco de la República",
+          "titulo": "The Board of Directors of Banco de la República decided by majority vote to increase the monetary policy interest rate by 25 bps to 12.5%",
+          "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026"
+        },
+        {
+          "medio": "La República",
+          "titulo": "En su última reunión del año, Banco de la República subió las tasas a 12,50%",
+          "url": "https://www.larepublica.co/economia/en-su-ultima-reunion-del-ano-banco-de-la-republica-subio-las-tasas-a-12-50-4549921"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "Banco de la República subió las tasas de interés a 12,5%",
+          "url": "https://www.elcolombiano.com/negocios/aumento-tasa-de-interes-banco-de-la-republica-diciembre-DF45044744"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "Banco de la República aumentó la tasa de interés a 12,50 %",
+          "url": "https://www.elheraldo.co/economia/2026/12/18/banco-de-la-republica-aumento-la-tasa-de-interes-a-1250/"
+        }
+      ]
+    },
+    {
+      "titulo": "Ley de Rescate aprobada en Cámara y Senado: pasa a conciliación el 21 de diciembre; la Cámara revivió el impuesto a la riqueza",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "La plenaria de la Cámara aprobó la Ley de Rescate el 18 de diciembre por 102 votos a 40, según El Tiempo, tras la aprobación del Senado en la madrugada del mismo día. Según Semana, la Cámara revivió el impuesto a la riqueza que antes había hundido. Los textos tienen diferencias y la conciliación está prevista para el lunes 21, último día de extraordinarias. La ley incluye una tarifa de renta de 40 % para empresas con altas utilidades y, según la prensa, un cobro por kilovatio hora en la factura de energía desde julio de 2027.",
+      "por_que_importa": "Define la carga tributaria de 2027 para empresas y personas.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Informa la votación y las reacciones tras la aprobación en ambas corporaciones."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Destaca que la Cámara revivió el impuesto a la riqueza y los posibles reparos de la Corte Constitucional."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Celebra en su titular \"¡Habemus tributaria!\"."
+        },
+        {
+          "medio": "La FM",
+          "enfoque": "Explica qué sigue en la conciliación."
+        }
+      ],
+      "coincidencias": "Que la ley pasó ambas cámaras y debe conciliarse.",
+      "diferencias": "Los conteos de artículos aprobados varían entre medios (144 o 148).",
+      "analisis": "La conciliación definirá si sobrevive el impuesto a la riqueza. Después vendrán la sanción presidencial y la revisión de la Corte Constitucional, que puede tumbar artículos.",
+      "implicaciones": "Empresas y personas de altos ingresos deben esperar el texto conciliado para su planeación de 2027.",
+      "que_vigilar": "Conciliación del lunes 21 y votación del informe en ambas plenarias.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Ley de rescate fiscal y reforma tributaria: últimas noticias, reacciones y decisiones tras la aprobación en ambas corporaciones",
+          "url": "https://www.eltiempo.com/politica/congreso/ley-de-rescate-fiscal-y-reforma-tributaria-ultimas-noticias-reacciones-y-decisiones-en-el-congreso-tras-la-aprobacion-en-ambas-corporaciones-3610592"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Cámara aprobó Ley de Rescate. Ahora viene la conciliación y los reparos que pueda hacer la Corte Constitucional",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/camara-aprobo-ley-de-rescate-y-revivio-impuesto-a-la-riqueza-sigue-conciliacion-con-el-texto-del-senado/202638/"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "¡Habemus tributaria! Cámara de Representantes aprobó la iniciativa",
+          "url": "https://www.elcolombiano.com/negocios/camara-representantes-aprobo-reforma-fiscal-DG45074799"
+        },
+        {
+          "medio": "La FM",
+          "titulo": "Ley de Rescate Económico: ¿qué sigue tras la votación en Senado y Cámara?",
+          "url": "https://www.lafm.com.co/economia/ley-rescate-economico-conciliacion-diferencias-senado-camara-420703"
+        }
+      ]
+    },
+    {
+      "titulo": "El peso se fortalece: la TRM del fin de semana baja a $3.445,69",
+      "categoria": "Mercados",
+      "importancia": 3,
+      "resumen": "La Superintendencia Financiera fijó la TRM en $3.445,69 para el 19 al 21 de diciembre, 0,40 % menos que la del viernes ($3.459,43). En la semana, la TRM bajó desde $3.507 por el apetito global por riesgo, el acuerdo comercial anunciado con EE. UU. y el avance de la Ley de Rescate. El alza de tasas del BanRep también hace más atractivos los activos en pesos.",
+      "por_que_importa": "Un dólar más barato reduce costos de importación y deuda en dólares, pero resta ingresos a exportadores.",
+      "perspectivas": [
+        {
+          "medio": "Colombia.com",
+          "enfoque": "Informa la TRM vigente y su variación."
+        },
+        {
+          "medio": "Wilkinson PC",
+          "enfoque": "Detalla la publicación de la nueva TRM."
+        }
+      ],
+      "coincidencias": "El valor de la TRM.",
+      "diferencias": "Las causas del movimiento no están detalladas en estas fuentes; la lectura sobre factores es del informe.",
+      "analisis": "La combinación de tasas locales más altas y menor aversión global al riesgo favorece al peso en el corto plazo.",
+      "implicaciones": "Importadores pueden aprovechar para cubrir pagos de 2027; exportadores pierden margen en pesos.",
+      "que_vigilar": "Apertura del martes 22, tras el festivo de conciliación, y resultado de la Ley de Rescate.",
+      "fuentes": [
+        {
+          "medio": "Colombia.com",
+          "titulo": "Precio del dólar hoy en Colombia: cotización de este sábado 19 de diciembre de 2026",
+          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-sabado-19-de-diciembre-de-2026-617394"
+        },
+        {
+          "medio": "Wilkinson PC",
+          "titulo": "Tenemos la nueva TRM, se acaba de publicar la tasa oficial del dólar",
+          "url": "https://www.wilkinsonpc.com.co/noticias/tenemos-la-nueva-trm-se-acaba-de-publicar-la-tasa-oficial-del-dolar-1617-2026.html"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Ocho países exigen en Berlín el fin de los ataques a buques; Irán los califica de \"provocativos\"",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Cancilleres de Alemania, Francia, Reino Unido, Italia, Egipto, Pakistán, Arabia Saudita y Turquía pidieron en Berlín navegación libre por Ormuz y Bab al-Mandab y el fin de los ataques a buques comerciales, tras el día con más tanqueros atacados desde el inicio de la guerra. El canciller iraní Abbas Araghchi calificó la reunión de \"provocativa\" y \"escalatoria\". Según la prensa, Irán dijo que los ataques seguirán hasta que EE. UU. acepte un \"acuerdo digno\".",
+      "por_que_importa": "La seguridad marítima en el Golfo define el precio del petróleo y los fletes globales.",
+      "perspectivas": [
+        {
+          "medio": "Eurasia Review",
+          "enfoque": "Destaca la participación de Arabia Saudita y el llamado a la libre navegación."
+        },
+        {
+          "medio": "Political.org",
+          "enfoque": "Contrapone la declaración con la respuesta iraní."
+        },
+        {
+          "medio": "SBS News",
+          "enfoque": "Resume la declaración conjunta."
+        }
+      ],
+      "coincidencias": "El llamado a detener los ataques y la escalada de los últimos días.",
+      "diferencias": "El conteo de tanqueros atacados proviene de fuentes de seguridad marítima anónimas.",
+      "analisis": "La coalición mezcla potencias europeas y países de la región, lo que eleva la presión diplomática sobre Irán, sin medidas concretas por ahora.",
+      "implicaciones": "Persiste la prima de riesgo en el crudo y los seguros marítimos.",
+      "que_vigilar": "Nuevos ataques y la reunión del grupo en Egipto a inicios de 2027.",
+      "fuentes": [
+        {
+          "medio": "Eurasia Review",
+          "titulo": "Eight Nations, Including Saudi Arabia, Call For Freedom Of Navigation In Hormuz And Bab Al-Mandeb",
+          "url": "https://www.eurasiareview.com/19122026-eight-nations-including-saudi-arabia-call-for-freedom-of-navigation-in-hormuz-and-bab-al-mandeb/"
+        },
+        {
+          "medio": "Political.org",
+          "titulo": "Eight Nations Meeting in Berlin Call for End to Attacks on Gulf Shipping; Iran Calls Talks 'Provocative'",
+          "url": "https://political.org/2026/12/18/eight-nations-meeting-in-berlin-call-for-end-to-attacks-on-gulf-shipping-iran-calls-talks-provocative/"
+        },
+        {
+          "medio": "SBS News",
+          "titulo": "8 Nations, Including Germany and Saudi Arabia, Urge End to Attacks on Commercial Ships in Strait of Hormuz",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900327"
+        }
+      ]
+    },
+    {
+      "titulo": "El petróleo gana más de 5 % en la semana por los ataques a tanqueros; el Brent cierra en US$90",
+      "categoria": "Energía",
+      "importancia": 4,
+      "resumen": "El Brent cerró el viernes en US$90,01 y el WTI en US$81,25, con alzas semanales de cerca de 6,2 % y 5,25 %, según EnergyNow. Su mayor ganancia semanal en dos meses se debió al temor a interrupciones en el Golfo, después de tocar un mínimo de cuatro meses el 15 de diciembre.",
+      "por_que_importa": "Un crudo cerca de US$90 mejora ingresos fiscales y de exportación de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "EnergyNow",
+          "enfoque": "Atribuye el rebote semanal a los ataques a tanqueros."
+        },
+        {
+          "medio": "The Nation (Tailandia)",
+          "enfoque": "Destaca el alza semanal de 6,2 % del Brent."
+        }
+      ],
+      "coincidencias": "El alza semanal y su causa.",
+      "diferencias": "Leves diferencias en el cierre del Brent (US$90,01 a US$90,02).",
+      "analisis": "El mercado pasó de temer sobreoferta a temer interrupciones en solo una semana.",
+      "implicaciones": "Mayor volatilidad para presupuestos atados al crudo.",
+      "que_vigilar": "Ataques en el Golfo y conversaciones EE. UU.–Irán.",
+      "fuentes": [
+        {
+          "medio": "EnergyNow",
+          "titulo": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns",
+          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+        },
+        {
+          "medio": "The Nation (Tailandia)",
+          "titulo": "Brent rises 6.2% in week to Dec 18 after tanker attacks",
+          "url": "https://www.nationthailand.com/news/world/40074805"
+        }
+      ]
+    },
+    {
+      "titulo": "Wall Street encadena tres días de alzas: el S&P 500 gana 3,3 % en la semana",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El viernes el S&P 500 subió 1,46 % a 7.301,33, el Nasdaq 1,92 % y el Dow 1,23 %. En la semana, el S&P 500 ganó 3,33 %, el Nasdaq 5,51 % y el Dow 1,19 %, sus mejores tres días desde abril de 2025 según Beinsure. La jornada coincidió con el vencimiento trimestral de derivados.",
+      "por_que_importa": "La recuperación del apetito por riesgo beneficia a activos emergentes y al peso.",
+      "perspectivas": [
+        {
+          "medio": "CEOeconomy",
+          "enfoque": "Destaca el cierre semanal positivo."
+        },
+        {
+          "medio": "Beinsure",
+          "enfoque": "Resalta los mejores tres días desde abril de 2025."
+        }
+      ],
+      "coincidencias": "La fuerte recuperación tras la corrección.",
+      "diferencias": "Una fuente reporta cierres levemente distintos para el Nasdaq y el Dow.",
+      "analisis": "La volatilidad sigue alta; en una semana se pasó de corrección a rebote fuerte.",
+      "implicaciones": "Menor presión sobre el peso y los TES.",
+      "que_vigilar": "Datos de inflación PCE y la última semana del año.",
+      "fuentes": [
+        {
+          "medio": "CEOeconomy",
+          "titulo": "S&P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        },
+        {
+          "medio": "Beinsure",
+          "titulo": "S&P 500 and Nasdaq Composite recorded strongest three-day gains since April 2025",
+          "url": "https://beinsure.com/news/sp-500-and-nasdaq-composite-recorded-strongest-three-day-gains-since-april-2025/"
+        }
+      ]
+    },
+    {
+      "titulo": "La UE respalda a Zelenski tras las críticas de Trump y plantea un préstamo de €45.000 millones para 2027",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Líderes de la UE dieron un respaldo público a Zelenski en Bruselas tras las críticas de Trump en el G20, según AP (vía Yahoo). Von der Leyen propuso un préstamo de €45.000 millones para Ucrania en 2027 y se firmó un pacto de industria de defensa. Según el Kyiv Independent, la UE liberó €3.000 millones tras reformas. Zelenski dijo que Ucrania necesita US$115.000 millones de financiamiento externo en 2027.",
+      "por_que_importa": "Muestra una brecha creciente entre Europa y EE. UU. sobre Ucrania.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo News (AP)",
+          "enfoque": "Encuadra el respaldo europeo frente al acercamiento de EE. UU. a Putin."
+        },
+        {
+          "medio": "Kyiv Independent",
+          "enfoque": "Destaca los fondos liberados y el pacto de defensa."
+        }
+      ],
+      "coincidencias": "El respaldo financiero y político europeo.",
+      "diferencias": "Las cifras de financiamiento varían según se hable de préstamos nuevos o fondos ya comprometidos.",
+      "analisis": "Europa asume un rol mayor en el financiamiento de Ucrania mientras Washington se distancia.",
+      "implicaciones": "Más gasto de defensa europeo; efecto limitado en mercados latinoamericanos.",
+      "que_vigilar": "Aprobación del préstamo y cumplimiento de las treguas de fiestas.",
+      "fuentes": [
+        {
+          "medio": "Yahoo News (AP)",
+          "titulo": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
+          "url": "https://www.yahoo.com/news/world/articles/european-union-leaders-rally-behind-104526946.html"
+        },
+        {
+          "medio": "Kyiv Independent",
+          "titulo": "EU signs Defense Industry Pact with Ukraine, unlocks 3 billion euros following implementation of reforms",
+          "url": "https://kyivindependent.com/eu-greenlights-3-billion-euros-for-ukraine-during-zelensky-visit-to-brussels/"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Edición de sábado con cierres del viernes 18. Wall Street cerró una semana positiva tras su peor racha reciente, y el petróleo tuvo su mayor alza semanal en dos meses por la escalada en el Golfo. En Colombia, el alza sorpresiva del BanRep y la aprobación de la Ley de Rescate en ambas cámaras acompañaron un peso más fuerte: la TRM del fin de semana es $3.445,69. La conciliación del lunes definirá el texto tributario final.",
+  "agenda": [
+    "21 de diciembre: conciliación de la Ley de Rescate y fin de las sesiones extraordinarias; firma del acuerdo comercial Colombia–El Salvador.",
+    "24 a 26 de diciembre: tregua de Navidad en Ucrania.",
+    "30 de diciembre: plazo para expedir el decreto del salario mínimo de 2027.",
+    "31 de diciembre a 2 de enero: tregua de Año Nuevo en Ucrania.",
+    "Inicios de 2027: nueva reunión del grupo de ocho países sobre Ormuz, en Egipto.",
+    "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "Edición de sábado: los mercados corresponden al cierre del viernes 18. Portafolio publicó inicialmente que el BanRep mantenía la tasa, lo que contradice el comunicado oficial del Emisor; se usa el comunicado. Los conteos de artículos aprobados de la Ley de Rescate varían entre medios. La sección Colombia tiene tres temas; el tema cambiario se apoya en portales de cotizaciones y la explicación de sus causas es análisis del informe. El conteo de tanqueros atacados proviene de fuentes de seguridad marítima anónimas. No se encontraron reportes verificados de una tregua vigente en Ucrania. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3445.69,
+      "variacion_pct": -0.4,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 19–21 dic",
+      "fuente": "Superfinanciera"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.01,
+      "variacion_pct": 0.39,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "EnergyNow"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.25,
+      "variacion_pct": -0.32,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "EnergyNow"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7301.33,
+      "variacion_pct": 1.46,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "CEOeconomy"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24888.18,
+      "variacion_pct": 1.92,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "CEOeconomy"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 49574.63,
+      "variacion_pct": 1.23,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "CEOeconomy"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Acuerdo del 15 dic 2026",
+      "fuente": "MinTrabajo (vía Portafolio)",
+      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366",
+      "comentario": "Auxilio de transporte +18,13 % (unos $294.254). Primer acuerdo en tres años; la CUT se apartó."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 19,
+    "medios": [
+      {
+        "medio": "El Colombiano",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Banco de la República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Heraldo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La FM",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Colombia.com",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Wilkinson PC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Eurasia Review",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Political.org",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "SBS News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "EnergyNow",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Nation (Tailandia)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CEOeconomy",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Beinsure",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo News (AP)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Kyiv Independent",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
