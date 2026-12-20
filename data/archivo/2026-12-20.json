@@ -1,0 +1,585 @@
+{
+  "fecha": "2026-12-20",
+  "generado": "2026-12-20T10:39:35.369857Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "La Ley de Rescate entra a conciliación con el impuesto al patrimonio en disputa; el dólar cae a $3.429 tras el alza del BanRep y el Golfo vive su peor racha de ataques a buques.",
+  "lo_esencial": [
+    "La Ley de Rescate entra a conciliación; el impuesto al patrimonio revivido por la Cámara es el principal punto de choque.",
+    "El Senado sesiona hoy a las 8:00 p. m. y la votación final sería el lunes 21.",
+    "Tras el alza del BanRep a 12,50 %, el dólar cerró el viernes en $3.429 (−0,78 %).",
+    "De la Espriella reapareció en cápsula blindada; Israel y Ucrania ofrecen cooperación en seguridad.",
+    "Un tanquero ligado a Arabia Saudita se hundió frente a Yibuti tras el récord de ataques en el Golfo.",
+    "Rusia atacó Cherkasy y Zaporiyia mientras avanza el mayor canje de prisioneros."
+  ],
+  "colombia": [
+    {
+      "titulo": "Ley de Rescate: arranca la conciliación con el impuesto al patrimonio como principal punto de choque",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "Tras la aprobación en la Cámara (102-40), la ley pasa a conciliación. Según La República, el Senado convocó una sesión este domingo 20 a las 8:00 p. m. para anunciar el informe de conciliación; los textos unificados se votarían el lunes 21, último día de extraordinarias. La Cámara revivió un impuesto al patrimonio para fortunas superiores a unos $4.000 millones, con tarifas de 0,5 % a 1,5 % hasta 2030, según Infobae y EFE. Álvaro Uribe lo rechazó (\"espanta la riqueza\") y la senadora María Clara Posada, del Centro Democrático, condicionó su apoyo a que se elimine.",
+      "por_que_importa": "La versión conciliada definirá cuánto recauda la ley y qué pagarán empresas y personas de altos ingresos desde 2027.",
+      "perspectivas": [
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Detalla las diferencias entre los textos de Senado y Cámara."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Recoge las críticas de Uribe y del Centro Democrático al impuesto al patrimonio."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Explica el alcance del impuesto revivido y la postura de la senadora Posada."
+        },
+        {
+          "medio": "La República",
+          "enfoque": "Informa la convocatoria del Senado para el domingo."
+        }
+      ],
+      "coincidencias": "Que el impuesto al patrimonio y otras diferencias (tabaco, IVA a paquetes turísticos) deben resolverse en la conciliación.",
+      "diferencias": "El umbral exacto del impuesto al patrimonio varía entre medios ($3.771 millones o $4.000 millones); los defensores lo ven como fuente de recaudo y sus críticos, como desincentivo a la inversión.",
+      "analisis": "El apoyo de la bancada del Centro Democrático puede depender de este punto, lo que hace probable que el impuesto se negocie o se elimine. Sin cifra oficial de Hacienda, el tamaño final del ajuste sigue siendo incierto.",
+      "implicaciones": "Personas con patrimonios altos y empresas deben seguir la conciliación para su planeación de 2027.",
+      "que_vigilar": "Informe de conciliación del domingo y votación del lunes 21.",
+      "fuentes": [
+        {
+          "medio": "El Heraldo",
+          "titulo": "Ley de Rescate Fiscal: estas son las diferencias entre los textos aprobados en Senado y Cámara que deberán conciliar",
+          "url": "https://www.elheraldo.co/politica/2026/12/19/ley-de-rescate-fiscal-estas-son-las-diferencias-entre-los-textos-aprobados-en-senado-y-camara-que-deberan-conciliar/"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "Ley de Rescate: Álvaro Uribe y Centro Democrático critican impuesto al patrimonio revivido por la Cámara",
+          "url": "https://www.elcolombiano.com/negocios/alvaro-uribe-centro-democratico-critica-impuesto-patrimonio-ley-rescate-KJ45081182"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "María Clara Posada pidió la eliminación del impuesto al patrimonio para apoyar la Ley de Rescate Económico",
+          "url": "https://www.infobae.com/colombia/2026/12/19/maria-clara-posada-pidio-la-eliminacion-del-impuesto-al-patrimonio-para-apoyar-la-ley-de-rescate-economico-que-ira-a-conciliacion-no-tiene-sentido/"
+        },
+        {
+          "medio": "La República",
+          "titulo": "Senado convocó a sesión el domingo para avanzar en la conciliación de la Ley de Rescate",
+          "url": "https://www.larepublica.co/economia/senado-convoco-a-sesion-el-domingo-para-avanzar-en-la-conciliacion-de-la-ley-de-rescate-4550647"
+        }
+      ]
+    },
+    {
+      "titulo": "Tras el alza sorpresiva del BanRep, el dólar cae a $3.429 y los CDT ganan atractivo",
+      "categoria": "Economía",
+      "importancia": 4,
+      "resumen": "El dólar cerró el viernes en $3.429, con una caída de 0,78 %, tras la decisión del Banco de la República de subir su tasa a 12,50 %, según Minuto30. La nueva tasa rige desde el lunes 21 y el alza acumulada en 2026 llega a 325 puntos básicos. Según la prensa, Corficolombiana vio en la decisión una señal positiva del compromiso con el control de la inflación. La TRM del fin de semana es $3.445,69.",
+      "por_que_importa": "Tasas más altas encarecen el crédito pero fortalecen el peso y mejoran la rentabilidad del ahorro.",
+      "perspectivas": [
+        {
+          "medio": "Minuto30",
+          "enfoque": "Destaca la caída del dólar y las expectativas de más baja."
+        },
+        {
+          "medio": "Portafolio",
+          "enfoque": "Explica qué significa el alza para quienes tienen CDT."
+        },
+        {
+          "medio": "Wilkinson PC",
+          "enfoque": "Analiza el impacto en dólar y créditos."
+        }
+      ],
+      "coincidencias": "Que el alza fortaleció al peso y encarece el crédito.",
+      "diferencias": "No se encontraron en la búsqueda reacciones del Gobierno o del Ministerio de Hacienda a la decisión.",
+      "analisis": "El Emisor priorizó contener la inflación ante el alza del salario mínimo. La caída del dólar reduce presiones de precios importados.",
+      "implicaciones": "Empresas endeudadas en pesos verán créditos más caros; importadores se benefician del dólar más bajo.",
+      "que_vigilar": "Tasas de los bancos comerciales y apertura del dólar el lunes.",
+      "fuentes": [
+        {
+          "medio": "Minuto30",
+          "titulo": "Dólar cerró en $3.429 y ven más caída tras alza de tasas",
+          "url": "https://www.minuto30.com/dolar-cerro-3429-analistas-caida-alza-tasas-banco-republica/2465279/"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Banco de la República sube las tasas de interés a 12,50%: ¿qué significa para quienes tienen CDT?",
+          "url": "https://www.portafolio.co/economia/banco-de-la-republica-sube-las-tasas-a-12-50-que-significa-para-quienes-tienen-cdt-508626"
+        },
+        {
+          "medio": "Wilkinson PC",
+          "titulo": "Banco de la República sube tasa de interés a 12,50%: impacto en dólar y créditos",
+          "url": "https://www.wilkinsonpc.com.co/noticias/banco-de-la-republica-sube-tasa-de-interes-a-12-50-impacto-en-dolar-y-creditos-2026.html"
+        }
+      ]
+    },
+    {
+      "titulo": "De la Espriella reaparece en cápsula blindada; Israel y Ucrania ofrecen cooperación en seguridad",
+      "categoria": "Seguridad",
+      "importancia": 4,
+      "resumen": "El presidente volvió a usar una cápsula de vidrio blindado en un acto en Fundación (Magdalena) el 18 de diciembre, alegando motivos de seguridad tras el ataque con dron en Pasto, según EFE vía Infobae. Afirmó que las fuerzas de seguridad evitan entre 30 y 40 acciones terroristas al día, sin dar detalles. Según Publimetro, hay cinco capturados por el ataque de Pasto y el presidente conversó con Zelenski sobre un posible escudo antidrones. El Gobierno de Israel dijo haber ofrecido su experiencia en seguridad, según El Universal.",
+      "por_que_importa": "La amenaza con drones y la respuesta del Gobierno marcan la agenda de seguridad y posibles compras de defensa.",
+      "perspectivas": [
+        {
+          "medio": "Infobae (EFE)",
+          "enfoque": "Informa el uso de la cápsula y las declaraciones presidenciales."
+        },
+        {
+          "medio": "El Heraldo",
+          "enfoque": "Recoge la frase \"me toca moverme con un batallón\"."
+        },
+        {
+          "medio": "El Universal",
+          "enfoque": "Detalla la oferta de seguridad de Israel."
+        }
+      ],
+      "coincidencias": "Que el presidente mantiene medidas extremas de seguridad tras el episodio de Pasto.",
+      "diferencias": "Según EFE, algunos políticos opositores niegan que hubiera un ataque contra el presidente, lo que genera controversia.",
+      "analisis": "La cifra de 30 a 40 acciones evitadas al día no fue sustentada públicamente. La cooperación antidrones con Ucrania e Israel apunta a una nueva prioridad de gasto en defensa.",
+      "implicaciones": "Posibles contratos de tecnología antidrones; el clima de seguridad sigue siendo un factor de riesgo regional.",
+      "que_vigilar": "Avances judiciales en el caso de Pasto y anuncios de cooperación en defensa.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "De la Espriella vuelve a aparecer en público tras una cápsula blindada por seguridad",
+          "url": "https://www.infobae.com/america/agencias/2026/12/18/de-la-espriella-vuelve-a-aparecer-en-publico-tras-una-capsula-blindada-por-seguridad/"
+        },
+        {
+          "medio": "El Heraldo",
+          "titulo": "Detrás de un vidrio blindado en Fundación, De la Espriella habló de su seguridad: \"Me toca moverme con un batallón\"",
+          "url": "https://www.elheraldo.co/colombia/2026/12/18/detras-de-un-vidrio-blindado-en-fundacion-de-la-espriella-hablo-de-su-seguridad-me-toca-moverme-con-un-batallon/"
+        },
+        {
+          "medio": "El Universal",
+          "titulo": "¿Qué le ofreció Israel a Colombia?: la propuesta de seguridad que recibió De la Espriella",
+          "url": "https://www.eluniversal.com.co/mundo/2026/12/18/que-le-ofrecio-israel-a-colombia-la-propuesta-de-seguridad-que-recibio-de-la-espriella/"
+        },
+        {
+          "medio": "Publimetro",
+          "titulo": "De la Espriella volvió a aparecer detrás de una cabina blindada y reveló la advertencia que recibió antes de su visita a Magdalena",
+          "url": "https://www.publimetro.co/noticias/2026/12/18/de-la-espriella-volvio-a-aparecer-detras-de-una-cabina-blindada-y-revelo-la-advertencia-que-recibio-antes-de-su-visita-a-magdalena/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Golfo: tras el récord de ataques a tanqueros, un buque ligado a Arabia Saudita se hunde frente a Yibuti; Irán niega negociaciones serias",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Según The Defense Post y The New Arab, Irán atacó al menos ocho tanqueros en 24 horas, cerca de Basora, Fujairah y Ormuz. El tanquero MT Lilac, vinculado a Arabia Saudita, se hundió frente a Yibuti con siete tripulantes desaparecidos, probablemente atacado por los hutíes, según reportes. El canciller iraní Abbas Araghchi dijo a Reuters que hay intercambio de mensajes con EE. UU. pero no un proceso de negociación serio.",
+      "por_que_importa": "La escalada marítima mantiene alta la prima de riesgo del petróleo y los costos de fletes y seguros.",
+      "perspectivas": [
+        {
+          "medio": "The Defense Post",
+          "enfoque": "Destaca el récord diario de ataques."
+        },
+        {
+          "medio": "The New Arab",
+          "enfoque": "Vincula la intensificación con el alza del petróleo."
+        },
+        {
+          "medio": "U.S. News (Reuters)",
+          "enfoque": "Recoge la postura iraní sobre las negociaciones."
+        }
+      ],
+      "coincidencias": "La escalada y la falta de avances diplomáticos.",
+      "diferencias": "Analistas citados por la prensa atribuyen la escalada al bloqueo de EE. UU.; Irán condiciona el diálogo a pasos concretos de Washington.",
+      "analisis": "Según Dryad Global, citado por la prensa, Irán seguirá atacando para presionar a los países del Golfo a pedir a EE. UU. que levante el bloqueo.",
+      "implicaciones": "Volatilidad del crudo y riesgo para cadenas logísticas que dependen del Golfo.",
+      "que_vigilar": "Nuevos ataques y cualquier movimiento diplomático de Catar y Pakistán.",
+      "fuentes": [
+        {
+          "medio": "The Defense Post",
+          "titulo": "Tanker Attacks Hit One-Day High as Iran Targets Gulf Oil Routes: Report",
+          "url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/"
+        },
+        {
+          "medio": "The New Arab",
+          "titulo": "Iran intensifies attacks on tankers in Gulf, oil prices rises",
+          "url": "https://www.newarab.com/news/iran-intensifies-attacks-tankers-gulf-oil-prices-rises"
+        },
+        {
+          "medio": "U.S. News",
+          "titulo": "Iran Says No Serious Negotiation Process With US Underway",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-17/iran-says-no-serious-negotiation-process-with-us-underway"
+        }
+      ]
+    },
+    {
+      "titulo": "Ucrania: ataques rusos en Cherkasy y Zaporiyia mientras avanza el mayor canje de prisioneros",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Ataques rusos con misiles balísticos y drones contra la región de Cherkasy dejaron un muerto y siete heridos, y otro ataque en Zaporiyia mató a una persona, según Euronews (19 de diciembre). Esta semana Rusia y Ucrania intercambiaron 500 prisioneros cada uno, primera fase del mayor canje de la guerra, según NPR.",
+      "por_que_importa": "Los combates continúan pese a las treguas de fiestas anunciadas; un fin de la guerra cambiaría el mapa energético europeo.",
+      "perspectivas": [
+        {
+          "medio": "Euronews",
+          "enfoque": "Informa los ataques y el balance de víctimas."
+        },
+        {
+          "medio": "NPR",
+          "enfoque": "Destaca el canje de prisioneros como gesto de distensión."
+        }
+      ],
+      "coincidencias": "Los combates siguen mientras hay gestos humanitarios.",
+      "diferencias": "Uno enfatiza la violencia; el otro, los canjes.",
+      "analisis": "Las treguas de fiestas serán la prueba de si los gestos se traducen en reducción de la violencia.",
+      "implicaciones": "Efecto limitado en mercados latinoamericanos.",
+      "que_vigilar": "Cumplimiento de la tregua de Navidad (24 a 26 de diciembre).",
+      "fuentes": [
+        {
+          "medio": "Euronews",
+          "titulo": "One killed and seven injured after Russia hits central Ukraine with ballistic missiles and jet-powered drones",
+          "url": "https://euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
+        },
+        {
+          "medio": "NPR",
+          "titulo": "World News and International Headlines",
+          "url": "https://npr.org/sections/world"
+        }
+      ]
+    },
+    {
+      "titulo": "Balance semanal: el petróleo sube más de 5 % y Wall Street recupera terreno",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El Brent cerró el viernes en US$90,01 (+6,2 % en la semana) y el WTI en US$81,25, por los ataques a tanqueros, según EnergyNow. El S&P 500 subió 3,33 % en la semana y el Nasdaq 5,51 %, con tres días seguidos de alzas, según CEOeconomy. Entre bancos centrales, la Fed y el BCE subieron tasas en diciembre, el Banco de Japón llegó a 1,5 % y el Banco de Inglaterra hizo una pausa.",
+      "por_que_importa": "La combinación de crudo más caro y mayor apetito por riesgo favorece los ingresos y la moneda de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "EnergyNow",
+          "enfoque": "Atribuye el alza del crudo a los ataques en el Golfo."
+        },
+        {
+          "medio": "CEOeconomy",
+          "enfoque": "Destaca la recuperación de Wall Street."
+        }
+      ],
+      "coincidencias": "Una semana de alta volatilidad con cierre positivo.",
+      "diferencias": "Si el rebote bursátil es sostenible es materia de debate entre analistas.",
+      "analisis": "La última semana del año suele tener bajo volumen, lo que puede amplificar movimientos.",
+      "implicaciones": "Revisar supuestos de crudo y tasas para presupuestos de 2027.",
+      "que_vigilar": "Datos de inflación PCE de EE. UU. y la situación en el Golfo.",
+      "fuentes": [
+        {
+          "medio": "EnergyNow",
+          "titulo": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns",
+          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+        },
+        {
+          "medio": "CEOeconomy",
+          "titulo": "S&P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Edición de domingo con cierres del viernes 18. El peso se fortaleció con el alza sorpresiva del BanRep: el dólar cerró en $3.429 y la TRM vigente es $3.445,69. El petróleo cerró la semana cerca de US$90 por la escalada en el Golfo y Wall Street encadenó tres días de alzas. El lunes, la conciliación de la Ley de Rescate será el principal factor local.",
+  "agenda": [
+    "Hoy, 20 de diciembre (8:00 p. m.): sesión del Senado para anunciar la conciliación de la Ley de Rescate.",
+    "21 de diciembre: votación de la conciliación y fin de las sesiones extraordinarias; firma del acuerdo comercial Colombia–El Salvador; entra en vigor la tasa de 12,50 %.",
+    "24 a 26 de diciembre: tregua de Navidad en Ucrania.",
+    "30 de diciembre: plazo para expedir el decreto del salario mínimo de 2027.",
+    "1 de enero de 2027: entrada en vigor prevista de la Ley de Rescate.",
+    "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "Edición de domingo: los mercados corresponden al cierre del viernes 18 y varios temas se apoyan en notas del 17 al 19 de diciembre. El umbral del impuesto al patrimonio varía entre medios. No se encontraron reacciones del Gobierno o de Hacienda al alza del BanRep. La cifra presidencial de 30 a 40 acciones terroristas evitadas al día no fue sustentada públicamente; algunos opositores, según EFE, niegan que hubiera un ataque contra el presidente en Pasto. Las causas del hundimiento del MT Lilac son preliminares. No se encontraron noticias verificadas fechadas el 19 o 20 de diciembre sobre negociaciones EE. UU.–Irán. La fuente de NPR sobre el canje es una página de sección. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3445.69,
+      "variacion_pct": -0.4,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 19–21 dic",
+      "fuente": "Superfinanciera"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3429.0,
+      "variacion_pct": -0.78,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "Minuto30"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.01,
+      "variacion_pct": 0.39,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "EnergyNow"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.25,
+      "variacion_pct": -0.32,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "EnergyNow"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7301.33,
+      "variacion_pct": 1.46,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "CEOeconomy"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24888.18,
+      "variacion_pct": 1.92,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "CEOeconomy"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 49574.63,
+      "variacion_pct": 1.23,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 18 dic",
+      "fuente": "CEOeconomy"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Acuerdo del 15 dic 2026",
+      "fuente": "MinTrabajo (vía Portafolio)",
+      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366",
+      "comentario": "Auxilio de transporte +18,13 % (unos $294.254). Primer acuerdo en tres años; la CUT se apartó."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 18,
+    "medios": [
+      {
+        "medio": "El Heraldo",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Infobae",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Colombiano",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Minuto30",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Wilkinson PC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Universal",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Publimetro",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Defense Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The New Arab",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "U.S. News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Euronews",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NPR",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "EnergyNow",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CEOeconomy",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
