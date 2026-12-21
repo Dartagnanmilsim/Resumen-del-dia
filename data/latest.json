@@ -1,285 +1,342 @@
 {
-  "fecha": "2026-12-20",
-  "generado": "2026-12-20T10:39:35.369857Z",
+  "fecha": "2026-12-21",
+  "generado": "2026-12-21T10:39:29.869000Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "La Ley de Rescate entra a conciliación con el impuesto al patrimonio en disputa; el dólar cae a $3.429 tras el alza del BanRep y el Golfo vive su peor racha de ataques a buques.",
+  "titular_del_dia": "El Congreso aprueba la Ley de Rescate sin impuesto al patrimonio y pasa a sanción; una masacre en Risaralda deja ocho jóvenes muertos y el calor bate 53 récords.",
   "lo_esencial": [
-    "La Ley de Rescate entra a conciliación; el impuesto al patrimonio revivido por la Cámara es el principal punto de choque.",
-    "El Senado sesiona hoy a las 8:00 p. m. y la votación final sería el lunes 21.",
-    "Tras el alza del BanRep a 12,50 %, el dólar cerró el viernes en $3.429 (−0,78 %).",
-    "De la Espriella reapareció en cápsula blindada; Israel y Ucrania ofrecen cooperación en seguridad.",
-    "Un tanquero ligado a Arabia Saudita se hundió frente a Yibuti tras el récord de ataques en el Golfo.",
-    "Rusia atacó Cherkasy y Zaporiyia mientras avanza el mayor canje de prisioneros."
+    "Aprobada la conciliación de la Ley de Rescate; se cayó el impuesto al patrimonio y el proyecto pasa a sanción presidencial.",
+    "Masacre en Quinchía (Risaralda): ocho jóvenes muertos y siete heridos; Indepaz cuenta 122 masacres en 2026.",
+    "Colombia firma hoy un acuerdo comercial con El Salvador.",
+    "El Ideam reporta 53 récords de calor en diciembre y 42,2 °C en Natagaima, por El Niño.",
+    "Asia abre al alza tras el mejor tramo de tres días de Wall Street desde abril de 2025.",
+    "Alemania pondrá tope a los precios de combustibles desde enero de 2027."
   ],
   "colombia": [
     {
-      "titulo": "Ley de Rescate: arranca la conciliación con el impuesto al patrimonio como principal punto de choque",
+      "titulo": "Congreso aprueba la conciliación de la Ley de Rescate; se cae el impuesto al patrimonio y el proyecto pasa a sanción",
       "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "Tras la aprobación en la Cámara (102-40), la ley pasa a conciliación. Según La República, el Senado convocó una sesión este domingo 20 a las 8:00 p. m. para anunciar el informe de conciliación; los textos unificados se votarían el lunes 21, último día de extraordinarias. La Cámara revivió un impuesto al patrimonio para fortunas superiores a unos $4.000 millones, con tarifas de 0,5 % a 1,5 % hasta 2030, según Infobae y EFE. Álvaro Uribe lo rechazó (\"espanta la riqueza\") y la senadora María Clara Posada, del Centro Democrático, condicionó su apoyo a que se elimine.",
-      "por_que_importa": "La versión conciliada definirá cuánto recauda la ley y qué pagarán empresas y personas de altos ingresos desde 2027.",
+      "resumen": "En la madrugada del lunes 21, el Senado aprobó el texto conciliado de la Ley de Rescate por 55 votos a 36, según El Tiempo, y el proyecto pasa a sanción presidencial. Según Infobae, el impuesto al patrimonio que había revivido la Cámara quedó por fuera del texto final. Antes, el congresista Jairo Berrío había dicho que la conciliación tenía acuerdo en el 99,9 % de los puntos y que solo faltaba ese impuesto. La ley entraría en vigor el 1 de enero de 2027 y luego pasará por la revisión de la Corte Constitucional.",
+      "por_que_importa": "Cierra el trámite del mayor ajuste fiscal planteado por el Gobierno y define los impuestos de 2027.",
       "perspectivas": [
         {
-          "medio": "El Heraldo",
-          "enfoque": "Detalla las diferencias entre los textos de Senado y Cámara."
-        },
-        {
-          "medio": "El Colombiano",
-          "enfoque": "Recoge las críticas de Uribe y del Centro Democrático al impuesto al patrimonio."
+          "medio": "El Tiempo",
+          "enfoque": "Cubre el minuto a minuto de las plenarias y la aprobación."
         },
         {
           "medio": "Infobae",
-          "enfoque": "Explica el alcance del impuesto revivido y la postura de la senadora Posada."
+          "enfoque": "Destaca la caída del impuesto al patrimonio para los más ricos."
         },
         {
-          "medio": "La República",
-          "enfoque": "Informa la convocatoria del Senado para el domingo."
+          "medio": "Semana",
+          "enfoque": "Resume la jornada de conciliación en ambas cámaras."
+        },
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Explicó que el impuesto al patrimonio era el último punto pendiente."
         }
       ],
-      "coincidencias": "Que el impuesto al patrimonio y otras diferencias (tabaco, IVA a paquetes turísticos) deben resolverse en la conciliación.",
-      "diferencias": "El umbral exacto del impuesto al patrimonio varía entre medios ($3.771 millones o $4.000 millones); los defensores lo ven como fuente de recaudo y sus críticos, como desincentivo a la inversión.",
-      "analisis": "El apoyo de la bancada del Centro Democrático puede depender de este punto, lo que hace probable que el impuesto se negocie o se elimine. Sin cifra oficial de Hacienda, el tamaño final del ajuste sigue siendo incierto.",
-      "implicaciones": "Personas con patrimonios altos y empresas deben seguir la conciliación para su planeación de 2027.",
-      "que_vigilar": "Informe de conciliación del domingo y votación del lunes 21.",
+      "coincidencias": "Que la conciliación fue aprobada y que el impuesto al patrimonio no sobrevivió.",
+      "diferencias": "Las fuentes difieren en si la Cámara ya había completado su votación al momento de algunas publicaciones.",
+      "analisis": "Sin impuesto al patrimonio y sin desmonte de subsidios al diésel y al SOAT, el recaudo final queda por debajo de la meta inicial; Hacienda no ha publicado aún el cálculo definitivo. La Corte Constitucional podría objetar artículos.",
+      "implicaciones": "Las grandes empresas deben aplicar la sobretasa de renta y los nuevos tributos desde 2027; personas con altos patrimonios se libran del impuesto.",
+      "que_vigilar": "Sanción presidencial, cálculo oficial del recaudo y eventuales demandas ante la Corte.",
       "fuentes": [
         {
-          "medio": "El Heraldo",
-          "titulo": "Ley de Rescate Fiscal: estas son las diferencias entre los textos aprobados en Senado y Cámara que deberán conciliar",
-          "url": "https://www.elheraldo.co/politica/2026/12/19/ley-de-rescate-fiscal-estas-son-las-diferencias-entre-los-textos-aprobados-en-senado-y-camara-que-deberan-conciliar/"
-        },
-        {
-          "medio": "El Colombiano",
-          "titulo": "Ley de Rescate: Álvaro Uribe y Centro Democrático critican impuesto al patrimonio revivido por la Cámara",
-          "url": "https://www.elcolombiano.com/negocios/alvaro-uribe-centro-democratico-critica-impuesto-patrimonio-ley-rescate-KJ45081182"
+          "medio": "El Tiempo",
+          "titulo": "Ley de Rescate Económico en vivo: Cámara y Senado aprueban la conciliación y proyecto pasa a sanción presidencial",
+          "url": "https://www.eltiempo.com/politica/gobierno/ley-de-rescate-economico-minuto-a-minuto-de-las-plenarias-de-camara-y-senado-este-domingo-3610789"
         },
         {
           "medio": "Infobae",
-          "titulo": "María Clara Posada pidió la eliminación del impuesto al patrimonio para apoyar la Ley de Rescate Económico",
-          "url": "https://www.infobae.com/colombia/2026/12/19/maria-clara-posada-pidio-la-eliminacion-del-impuesto-al-patrimonio-para-apoyar-la-ley-de-rescate-economico-que-ira-a-conciliacion-no-tiene-sentido/"
+          "titulo": "Se cayó el impuesto al patrimonio que pagarían los más ricos de Colombia desde 2027",
+          "url": "https://www.infobae.com/colombia/2026/12/21/se-cayo-el-impuesto-al-patrimonio-que-pagarian-los-mas-ricos-de-colombia-desde-2027/"
         },
         {
-          "medio": "La República",
-          "titulo": "Senado convocó a sesión el domingo para avanzar en la conciliación de la Ley de Rescate",
-          "url": "https://www.larepublica.co/economia/senado-convoco-a-sesion-el-domingo-para-avanzar-en-la-conciliacion-de-la-ley-de-rescate-4550647"
+          "medio": "Semana",
+          "titulo": "Ley de Rescate Económico: Senado y Cámara aprobaron informe de conciliación",
+          "url": "https://www.semana.com/politica/articulo/en-vivo-conciliacion-de-la-ley-de-rescate-economico-siga-minuto-a-minuto-las-plenarias-de-camara-y-senado-hoy/202639/"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "Así va la conciliación de la Ley de Rescate Fiscal: solo falta el impuesto al patrimonio",
+          "url": "https://www.elcolombiano.com/negocios/reforma-tributaria-conciliacion-congreso-senado-camara-CI45098846"
         }
       ]
     },
     {
-      "titulo": "Tras el alza sorpresiva del BanRep, el dólar cae a $3.429 y los CDT ganan atractivo",
-      "categoria": "Economía",
-      "importancia": 4,
-      "resumen": "El dólar cerró el viernes en $3.429, con una caída de 0,78 %, tras la decisión del Banco de la República de subir su tasa a 12,50 %, según Minuto30. La nueva tasa rige desde el lunes 21 y el alza acumulada en 2026 llega a 325 puntos básicos. Según la prensa, Corficolombiana vio en la decisión una señal positiva del compromiso con el control de la inflación. La TRM del fin de semana es $3.445,69.",
-      "por_que_importa": "Tasas más altas encarecen el crédito pero fortalecen el peso y mejoran la rentabilidad del ahorro.",
+      "titulo": "Masacre en Quinchía (Risaralda): ocho jóvenes asesinados y siete heridos",
+      "categoria": "Orden público",
+      "importancia": 5,
+      "resumen": "En la madrugada del 20 de diciembre, un ataque en el corregimiento de Irra, en Quinchía (Risaralda), dejó ocho muertos y siete heridos, según France 24 y Vanguardia. El alcalde dijo que las víctimas tendrían entre 18 y 23 años; El Universal reporta dos menores entre los muertos. Indepaz la registró como la masacre 122 de 2026 y advirtió sobre la presencia del Clan del Golfo en la zona. Las autoridades no han atribuido el ataque a un grupo específico y ofrecieron recompensa.",
+      "por_que_importa": "La violencia se extiende a zonas del Eje Cafetero con menos tradición de conflicto reciente.",
       "perspectivas": [
         {
-          "medio": "Minuto30",
-          "enfoque": "Destaca la caída del dólar y las expectativas de más baja."
+          "medio": "France 24",
+          "enfoque": "Informa el balance de víctimas con un enfoque internacional."
         },
         {
-          "medio": "Portafolio",
-          "enfoque": "Explica qué significa el alza para quienes tienen CDT."
+          "medio": "Vanguardia",
+          "enfoque": "Detalla el lugar del ataque y la respuesta local."
         },
         {
-          "medio": "Wilkinson PC",
-          "enfoque": "Analiza el impacto en dólar y créditos."
+          "medio": "El Universal",
+          "enfoque": "Destaca la recompensa y la presencia de menores entre las víctimas."
         }
       ],
-      "coincidencias": "Que el alza fortaleció al peso y encarece el crédito.",
-      "diferencias": "No se encontraron en la búsqueda reacciones del Gobierno o del Ministerio de Hacienda a la decisión.",
-      "analisis": "El Emisor priorizó contener la inflación ante el alza del salario mínimo. La caída del dólar reduce presiones de precios importados.",
-      "implicaciones": "Empresas endeudadas en pesos verán créditos más caros; importadores se benefician del dólar más bajo.",
-      "que_vigilar": "Tasas de los bancos comerciales y apertura del dólar el lunes.",
+      "coincidencias": "El número de muertos y heridos.",
+      "diferencias": "Las fuentes difieren en el número de menores y en el monto de la recompensa (50 o 60 millones de pesos).",
+      "analisis": "La cifra de 122 masacres en el año, según Indepaz, refleja un deterioro de la seguridad que el Gobierno enfrenta con una estrategia de mano dura.",
+      "implicaciones": "Empresas en zonas rurales del Eje Cafetero deben revisar protocolos de seguridad en temporada alta.",
+      "que_vigilar": "Avances de la investigación y respuesta del Gobierno nacional.",
       "fuentes": [
         {
-          "medio": "Minuto30",
-          "titulo": "Dólar cerró en $3.429 y ven más caída tras alza de tasas",
-          "url": "https://www.minuto30.com/dolar-cerro-3429-analistas-caida-alza-tasas-banco-republica/2465279/"
+          "medio": "France 24",
+          "titulo": "Colombia: ocho jóvenes muertos y siete heridos por una masacre en el departamento de Risaralda",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-colombia-ocho-j%C3%B3venes-muertos-y-siete-heridos-por-una-masacre-en-el-departamento-de-risaralda"
         },
         {
-          "medio": "Portafolio",
-          "titulo": "Banco de la República sube las tasas de interés a 12,50%: ¿qué significa para quienes tienen CDT?",
-          "url": "https://www.portafolio.co/economia/banco-de-la-republica-sube-las-tasas-a-12-50-que-significa-para-quienes-tienen-cdt-508626"
+          "medio": "Vanguardia",
+          "titulo": "Masacre en Quinchía, Risaralda, deja ocho jóvenes asesinados y siete heridos en Irra",
+          "url": "https://www.vanguardia.com/colombia/2026/12/20/masacre-en-quinchia-risaralda-deja-ocho-jovenes-asesinados-y-siete-heridos-en-irra/"
         },
         {
-          "medio": "Wilkinson PC",
-          "titulo": "Banco de la República sube tasa de interés a 12,50%: impacto en dólar y créditos",
-          "url": "https://www.wilkinsonpc.com.co/noticias/banco-de-la-republica-sube-tasa-de-interes-a-12-50-impacto-en-dolar-y-creditos-2026.html"
+          "medio": "El Universal",
+          "titulo": "Masacre en Risaralda: ofrecen millonaria recompensa por los responsables",
+          "url": "https://eluniversal.com.co/colombia/2026/12/20/masacre-en-risaralda-ofrecen-millonaria-recompensa-por-los-responsables"
         }
       ]
     },
     {
-      "titulo": "De la Espriella reaparece en cápsula blindada; Israel y Ucrania ofrecen cooperación en seguridad",
-      "categoria": "Seguridad",
-      "importancia": 4,
-      "resumen": "El presidente volvió a usar una cápsula de vidrio blindado en un acto en Fundación (Magdalena) el 18 de diciembre, alegando motivos de seguridad tras el ataque con dron en Pasto, según EFE vía Infobae. Afirmó que las fuerzas de seguridad evitan entre 30 y 40 acciones terroristas al día, sin dar detalles. Según Publimetro, hay cinco capturados por el ataque de Pasto y el presidente conversó con Zelenski sobre un posible escudo antidrones. El Gobierno de Israel dijo haber ofrecido su experiencia en seguridad, según El Universal.",
-      "por_que_importa": "La amenaza con drones y la respuesta del Gobierno marcan la agenda de seguridad y posibles compras de defensa.",
+      "titulo": "Colombia firma hoy un acuerdo comercial con El Salvador, en paralelo al pacto con EE. UU.",
+      "categoria": "Comercio exterior",
+      "importancia": 3,
+      "resumen": "El ministro de Comercio, Mauricio Gómez Amín, firmaría hoy en El Salvador, en un acto con el presidente Nayib Bukele, un acuerdo que amplía el marco comercial vigente, según IFM Noticias e Infobae. Los detalles sobre vehículos, agro, salud y servicios digitales no se han publicado. Según Portafolio, Colombia prevé un instrumento con Ecuador en marzo de 2027.",
+      "por_que_importa": "Diversifica mercados para exportadores de textiles, flores y manufacturas.",
       "perspectivas": [
         {
-          "medio": "Infobae (EFE)",
-          "enfoque": "Informa el uso de la cápsula y las declaraciones presidenciales."
+          "medio": "Portafolio",
+          "enfoque": "Enmarca el acuerdo en una agenda comercial más amplia, incluida Ecuador."
         },
         {
-          "medio": "El Heraldo",
-          "enfoque": "Recoge la frase \"me toca moverme con un batallón\"."
+          "medio": "IFM Noticias",
+          "enfoque": "Lo presenta como una alianza estratégica en Centroamérica."
         },
         {
-          "medio": "El Universal",
-          "enfoque": "Detalla la oferta de seguridad de Israel."
+          "medio": "Infobae",
+          "enfoque": "Informa desde El Salvador la fecha de la firma."
         }
       ],
-      "coincidencias": "Que el presidente mantiene medidas extremas de seguridad tras el episodio de Pasto.",
-      "diferencias": "Según EFE, algunos políticos opositores niegan que hubiera un ataque contra el presidente, lo que genera controversia.",
-      "analisis": "La cifra de 30 a 40 acciones evitadas al día no fue sustentada públicamente. La cooperación antidrones con Ucrania e Israel apunta a una nueva prioridad de gasto en defensa.",
-      "implicaciones": "Posibles contratos de tecnología antidrones; el clima de seguridad sigue siendo un factor de riesgo regional.",
-      "que_vigilar": "Avances judiciales en el caso de Pasto y anuncios de cooperación en defensa.",
+      "coincidencias": "La firma prevista para el 21 de diciembre.",
+      "diferencias": "El alcance exacto no se conoce hasta la firma.",
+      "analisis": "El acuerdo complementa el giro comercial del Gobierno hacia EE. UU. y aliados regionales.",
+      "implicaciones": "Oportunidades para exportadores colombianos en Centroamérica.",
+      "que_vigilar": "Texto firmado y cronograma de entrada en vigor.",
+      "fuentes": [
+        {
+          "medio": "IFM Noticias",
+          "titulo": "Alianza estratégica en Centroamérica: Colombia y El Salvador formalizan nuevo acuerdo comercial este lunes",
+          "url": "https://ifmnoticias.com/gobierno/colombia-firmara-este-lunes-un-acuerdo-comercial-con-el-salvador-en-un-acto-con-/"
+        },
+        {
+          "medio": "Portafolio",
+          "titulo": "Colombia firmará un acuerdo comercial con El Salvador de Bukele este diciembre y prevé pacto con Ecuador en marzo",
+          "url": "https://www.portafolio.co/economia/gobierno/colombia-firmara-una-acuerdo-comercial-con-el-salvador-de-bukele-este-diciembre-y-preve-pacto-con-ecuador-en-marzo-508512"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "El Salvador y Colombia sellarán un acuerdo comercial antes de terminar diciembre",
+          "url": "https://www.infobae.com/el-salvador/2026/12/17/el-salvador-y-colombia-sellaran-un-acuerdo-comercial-antes-de-terminar-diciembre/"
+        }
+      ]
+    },
+    {
+      "titulo": "El Niño: Colombia rompe 53 récords de calor en diciembre y alcanza 42,2 °C en Natagaima",
+      "categoria": "Energía y clima",
+      "importancia": 4,
+      "resumen": "Según el Ideam, entre el 1 y el 19 de diciembre se superaron 53 récords diarios de temperatura máxima en 50 estaciones de 18 departamentos y Bogotá. El máximo fue 42,2 °C en Natagaima (Tolima) el 16 de diciembre. Los datos son preliminares. Además, el Gobierno desplegará 12.800 uniformados en las carreteras durante Navidad y Año Nuevo, según Infobae.",
+      "por_que_importa": "El calor extremo eleva la demanda de energía y agrava el riesgo de racionamiento en el pico de El Niño.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Destaca la cifra de 42,2 °C y los récords."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Recoge la descripción del Ideam de temperaturas \"excepcionalmente altas\"."
+        },
+        {
+          "medio": "El País (Cali)",
+          "enfoque": "Advierte que el calor podría intensificarse en 2027."
+        }
+      ],
+      "coincidencias": "La magnitud de los récords y su relación con El Niño.",
+      "diferencias": "Algunas notas mezclan cifras de 41 °C y 42,2 °C por diferencias entre estaciones y estimaciones satelitales.",
+      "analisis": "Más calor implica más consumo eléctrico justo cuando los embalses están por debajo de la meta.",
+      "implicaciones": "Industria y comercio deben prepararse para tarifas más altas y posibles medidas de ahorro.",
+      "que_vigilar": "Boletines de XM y del Ideam en las fiestas.",
       "fuentes": [
         {
           "medio": "Infobae",
-          "titulo": "De la Espriella vuelve a aparecer en público tras una cápsula blindada por seguridad",
-          "url": "https://www.infobae.com/america/agencias/2026/12/18/de-la-espriella-vuelve-a-aparecer-en-publico-tras-una-capsula-blindada-por-seguridad/"
+          "titulo": "Colombia alcanza temperaturas de 42,2 °C y rompe 53 récords de calor en diciembre, alerta el Ideam",
+          "url": "https://www.infobae.com/colombia/2026/12/20/colombia-alcanza-temperaturas-de-422-c-y-rompe-53-records-de-calor-en-diciembre-alerta-el-ideam/"
         },
         {
-          "medio": "El Heraldo",
-          "titulo": "Detrás de un vidrio blindado en Fundación, De la Espriella habló de su seguridad: \"Me toca moverme con un batallón\"",
-          "url": "https://www.elheraldo.co/colombia/2026/12/18/detras-de-un-vidrio-blindado-en-fundacion-de-la-espriella-hablo-de-su-seguridad-me-toca-moverme-con-un-batallon/"
+          "medio": "Semana",
+          "titulo": "Ideam dice que Colombia ha registrado 53 récords de temperatura máxima en diciembre",
+          "url": "https://www.semana.com/nacion/articulo/ideam-dice-que-colombia-ha-registrado-53-records-de-temperatura-maxima-en-diciembre-excepcionalmente-altas/202606/"
         },
         {
-          "medio": "El Universal",
-          "titulo": "¿Qué le ofreció Israel a Colombia?: la propuesta de seguridad que recibió De la Espriella",
-          "url": "https://www.eluniversal.com.co/mundo/2026/12/18/que-le-ofrecio-israel-a-colombia-la-propuesta-de-seguridad-que-recibio-de-la-espriella/"
+          "medio": "El País (Cali)",
+          "titulo": "Calor extremo en Colombia deja 53 récords de temperatura y podría intensificarse para el 2027",
+          "url": "https://www.elpais.com.co/colombia/calor-extremo-en-colombia-deja-53-records-de-temperatura-y-podria-intensificarse-en-2027-arde-el-pais-2029.html"
         },
         {
-          "medio": "Publimetro",
-          "titulo": "De la Espriella volvió a aparecer detrás de una cabina blindada y reveló la advertencia que recibió antes de su visita a Magdalena",
-          "url": "https://www.publimetro.co/noticias/2026/12/18/de-la-espriella-volvio-a-aparecer-detras-de-una-cabina-blindada-y-revelo-la-advertencia-que-recibio-antes-de-su-visita-a-magdalena/"
+          "medio": "Infobae",
+          "titulo": "Gobierno desplegará 12.800 uniformados en las carreteras de Colombia durante Navidad y Año Nuevo",
+          "url": "https://www.infobae.com/colombia/2026/12/20/gobierno-desplegara-12800-uniformados-en-las-carreteras-de-colombia-durante-navidad-y-ano-nuevo/"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "Golfo: tras el récord de ataques a tanqueros, un buque ligado a Arabia Saudita se hunde frente a Yibuti; Irán niega negociaciones serias",
-      "categoria": "Geopolítica",
-      "importancia": 5,
-      "resumen": "Según The Defense Post y The New Arab, Irán atacó al menos ocho tanqueros en 24 horas, cerca de Basora, Fujairah y Ormuz. El tanquero MT Lilac, vinculado a Arabia Saudita, se hundió frente a Yibuti con siete tripulantes desaparecidos, probablemente atacado por los hutíes, según reportes. El canciller iraní Abbas Araghchi dijo a Reuters que hay intercambio de mensajes con EE. UU. pero no un proceso de negociación serio.",
-      "por_que_importa": "La escalada marítima mantiene alta la prima de riesgo del petróleo y los costos de fletes y seguros.",
-      "perspectivas": [
-        {
-          "medio": "The Defense Post",
-          "enfoque": "Destaca el récord diario de ataques."
-        },
-        {
-          "medio": "The New Arab",
-          "enfoque": "Vincula la intensificación con el alza del petróleo."
-        },
-        {
-          "medio": "U.S. News (Reuters)",
-          "enfoque": "Recoge la postura iraní sobre las negociaciones."
-        }
-      ],
-      "coincidencias": "La escalada y la falta de avances diplomáticos.",
-      "diferencias": "Analistas citados por la prensa atribuyen la escalada al bloqueo de EE. UU.; Irán condiciona el diálogo a pasos concretos de Washington.",
-      "analisis": "Según Dryad Global, citado por la prensa, Irán seguirá atacando para presionar a los países del Golfo a pedir a EE. UU. que levante el bloqueo.",
-      "implicaciones": "Volatilidad del crudo y riesgo para cadenas logísticas que dependen del Golfo.",
-      "que_vigilar": "Nuevos ataques y cualquier movimiento diplomático de Catar y Pakistán.",
-      "fuentes": [
-        {
-          "medio": "The Defense Post",
-          "titulo": "Tanker Attacks Hit One-Day High as Iran Targets Gulf Oil Routes: Report",
-          "url": "https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/"
-        },
-        {
-          "medio": "The New Arab",
-          "titulo": "Iran intensifies attacks on tankers in Gulf, oil prices rises",
-          "url": "https://www.newarab.com/news/iran-intensifies-attacks-tankers-gulf-oil-prices-rises"
-        },
-        {
-          "medio": "U.S. News",
-          "titulo": "Iran Says No Serious Negotiation Process With US Underway",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-17/iran-says-no-serious-negotiation-process-with-us-underway"
-        }
-      ]
-    },
-    {
-      "titulo": "Ucrania: ataques rusos en Cherkasy y Zaporiyia mientras avanza el mayor canje de prisioneros",
-      "categoria": "Geopolítica",
-      "importancia": 4,
-      "resumen": "Ataques rusos con misiles balísticos y drones contra la región de Cherkasy dejaron un muerto y siete heridos, y otro ataque en Zaporiyia mató a una persona, según Euronews (19 de diciembre). Esta semana Rusia y Ucrania intercambiaron 500 prisioneros cada uno, primera fase del mayor canje de la guerra, según NPR.",
-      "por_que_importa": "Los combates continúan pese a las treguas de fiestas anunciadas; un fin de la guerra cambiaría el mapa energético europeo.",
-      "perspectivas": [
-        {
-          "medio": "Euronews",
-          "enfoque": "Informa los ataques y el balance de víctimas."
-        },
-        {
-          "medio": "NPR",
-          "enfoque": "Destaca el canje de prisioneros como gesto de distensión."
-        }
-      ],
-      "coincidencias": "Los combates siguen mientras hay gestos humanitarios.",
-      "diferencias": "Uno enfatiza la violencia; el otro, los canjes.",
-      "analisis": "Las treguas de fiestas serán la prueba de si los gestos se traducen en reducción de la violencia.",
-      "implicaciones": "Efecto limitado en mercados latinoamericanos.",
-      "que_vigilar": "Cumplimiento de la tregua de Navidad (24 a 26 de diciembre).",
-      "fuentes": [
-        {
-          "medio": "Euronews",
-          "titulo": "One killed and seven injured after Russia hits central Ukraine with ballistic missiles and jet-powered drones",
-          "url": "https://euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and"
-        },
-        {
-          "medio": "NPR",
-          "titulo": "World News and International Headlines",
-          "url": "https://npr.org/sections/world"
-        }
-      ]
-    },
-    {
-      "titulo": "Balance semanal: el petróleo sube más de 5 % y Wall Street recupera terreno",
+      "titulo": "Asia abre la semana al alza tras el mejor tramo de tres días de Wall Street; el mercado apuesta por otra alza de la Fed",
       "categoria": "Mercados",
       "importancia": 4,
-      "resumen": "El Brent cerró el viernes en US$90,01 (+6,2 % en la semana) y el WTI en US$81,25, por los ataques a tanqueros, según EnergyNow. El S&P 500 subió 3,33 % en la semana y el Nasdaq 5,51 %, con tres días seguidos de alzas, según CEOeconomy. Entre bancos centrales, la Fed y el BCE subieron tasas en diciembre, el Banco de Japón llegó a 1,5 % y el Banco de Inglaterra hizo una pausa.",
-      "por_que_importa": "La combinación de crudo más caro y mayor apetito por riesgo favorece los ingresos y la moneda de Colombia.",
+      "resumen": "El lunes 21, el Nikkei subió 1,6 %, el Kospi 2,7 % y el índice de Taiwán 2,8 %, tras el mejor tramo de tres días de Wall Street desde abril de 2025, según AP. El petróleo se mantuvo firme cerca de US$90 por los ataques a tanqueros. Según la prensa, los operadores asignan cerca de 83 % de probabilidad a otra alza de la Fed en enero. El miércoles se publican el PIB y la inflación PCE de EE. UU.",
+      "por_que_importa": "El tono global influye en el peso y en los activos colombianos en una semana corta por las fiestas.",
       "perspectivas": [
         {
-          "medio": "EnergyNow",
-          "enfoque": "Atribuye el alza del crudo a los ataques en el Golfo."
+          "medio": "AP (vía News4Jax)",
+          "enfoque": "Destaca el alza en Asia tras el rally de Wall Street."
         },
         {
-          "medio": "CEOeconomy",
-          "enfoque": "Destaca la recuperación de Wall Street."
+          "medio": "ABC News (Australia)",
+          "enfoque": "Recoge la visión de un estratega que ve una recesión en 2027 como \"lanzar una moneda\"."
+        },
+        {
+          "medio": "IC Markets",
+          "enfoque": "Señala futuros al alza antes de la semana festiva."
         }
       ],
-      "coincidencias": "Una semana de alta volatilidad con cierre positivo.",
-      "diferencias": "Si el rebote bursátil es sostenible es materia de debate entre analistas.",
-      "analisis": "La última semana del año suele tener bajo volumen, lo que puede amplificar movimientos.",
-      "implicaciones": "Revisar supuestos de crudo y tasas para presupuestos de 2027.",
-      "que_vigilar": "Datos de inflación PCE de EE. UU. y la situación en el Golfo.",
+      "coincidencias": "Arranque positivo en Asia y atención a la Fed.",
+      "diferencias": "Las perspectivas para 2027 van desde optimismo hasta riesgo de recesión.",
+      "analisis": "La alta probabilidad de otra alza de la Fed limita el rally y mantiene fuerte al dólar a nivel global.",
+      "implicaciones": "Semana de bajo volumen: movimientos amplificados en el dólar y las bolsas.",
+      "que_vigilar": "PIB y PCE de EE. UU. el miércoles 23.",
       "fuentes": [
         {
-          "medio": "EnergyNow",
-          "titulo": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns",
-          "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+          "medio": "AP (vía News4Jax)",
+          "titulo": "Asian shares advance after US stocks rally to their best 3-day stretch since two Aprils ago",
+          "url": "https://www.news4jax.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rally-to-their-best-3-day-stretch-since-two-aprils-ago/"
         },
         {
-          "medio": "CEOeconomy",
-          "titulo": "S&P 500 jumps 1.46% to 7,301.33 as Nasdaq and Dow rally to close out the week",
-          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-18"
+          "medio": "ABC News (Australia)",
+          "titulo": "ASX gains 1 per cent in broad rally; market strategist says 2027 recession a 'coin toss'",
+          "url": "https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+        },
+        {
+          "medio": "IC Markets",
+          "titulo": "Stock Futures Edge Higher Ahead of Holiday Week",
+          "url": "https://www.ic.com/blog/stock-futures-edge-higher-ahead-of-holiday-week-21st-december-2026-ic/"
+        }
+      ]
+    },
+    {
+      "titulo": "Golfo: la Guardia Revolucionaria reporta más tanqueros incendiados; Rubio dice que no se prevé acción militar mayor",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "La Guardia Revolucionaria de Irán afirmó que cuatro tanqueros explotaron o se incendiaron en incidentes ligados a transferencias de crudo entre buques, según resúmenes del 20 de diciembre; la afirmación no fue verificada de forma independiente. Irán también anunció una prohibición temporal de navegación por mal tiempo. El secretario de Estado Marco Rubio dijo que EE. UU. no está en operaciones de combate mayores contra Irán y que Trump no ve necesaria una acción militar por ahora.",
+      "por_que_importa": "La tensión en el Golfo sostiene el precio del petróleo, clave para Colombia.",
+      "perspectivas": [
+        {
+          "medio": "GlobalSecurity.org",
+          "enfoque": "Recoge el parte diario de la guerra con los reclamos iraníes."
+        },
+        {
+          "medio": "Profile News",
+          "enfoque": "Resume la situación en Ormuz, Líbano y Gaza."
+        }
+      ],
+      "coincidencias": "La escalada marítima continúa sin avance diplomático.",
+      "diferencias": "Irán y EE. UU. dan versiones opuestas sobre los incidentes.",
+      "analisis": "EE. UU. apuesta por la presión económica del bloqueo; Irán responde con ataques a la navegación.",
+      "implicaciones": "Prima de riesgo persistente en el crudo y los seguros marítimos.",
+      "que_vigilar": "Nuevos incidentes y cualquier gesto diplomático.",
+      "fuentes": [
+        {
+          "medio": "GlobalSecurity.org",
+          "titulo": "Iran War 2026 -- Day 296 Update -- 20 December 2026",
+          "url": "https://www.globalsecurity.org/military/ops/iran-war-oprep.htm"
+        },
+        {
+          "medio": "Profile News",
+          "titulo": "Daily Report December 20, 2026: Lebanon, Hormuz and Gaza",
+          "url": "https://www.profilenews.com/en/daily-report-december-20-2026/"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+          "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire"
+        }
+      ]
+    },
+    {
+      "titulo": "Alemania fija un tope a los precios de la gasolina y el diésel desde enero de 2027",
+      "categoria": "Europa",
+      "importancia": 3,
+      "resumen": "El Gobierno alemán aprobó un tope a los precios de la gasolina y el diésel a partir de enero de 2027, según la web oficial del Gobierno federal. Según The Local y Particle, el gabinete reaprobó la norma el 16 de diciembre tras cambios en el Bundestag y los precios máximos serían vinculantes desde el 6 de enero, con duración inicial de unos meses.",
+      "por_que_importa": "Muestra cómo las grandes economías intervienen precios ante el choque energético por la guerra con Irán.",
+      "perspectivas": [
+        {
+          "medio": "Gobierno de Alemania",
+          "enfoque": "Presenta la medida como protección para los consumidores."
+        },
+        {
+          "medio": "The Local",
+          "enfoque": "Explica cómo cambian las reglas de precios de combustibles."
+        },
+        {
+          "medio": "Particle",
+          "enfoque": "Precisa la fecha en que el tope sería vinculante."
+        }
+      ],
+      "coincidencias": "Que habrá un tope de precios desde enero de 2027.",
+      "diferencias": "La fecha exacta de inicio varía entre fuentes (1 o 6 de enero).",
+      "analisis": "Los topes alivian a consumidores pero pueden distorsionar la oferta si se prolongan.",
+      "implicaciones": "Señal de que la crisis energética seguirá en 2027.",
+      "que_vigilar": "Efecto en la inflación europea y en la política del BCE.",
+      "fuentes": [
+        {
+          "medio": "Gobierno de Alemania",
+          "titulo": "Fuel price cap from January 2027",
+          "url": "https://www.bundesregierung.de/breg-en/news/fuel-price-cap-approved-2463882"
+        },
+        {
+          "medio": "The Local",
+          "titulo": "How Germany's fuel price rules will change in 2027",
+          "url": "https://www.thelocal.de/20261211/how-germanys-fuel-price-rules-will-change-at-the-start-of-2027"
+        },
+        {
+          "medio": "Particle",
+          "titulo": "Germany Sets Temporary Fuel Price Cap to Take Effect Jan. 6, 2027",
+          "url": "https://particle.news/story/germany-sets-temporary-fuel-price-cap-to-take-effect-jan-6-2027"
         }
       ]
     }
   ],
-  "lectura_mercados": "Edición de domingo con cierres del viernes 18. El peso se fortaleció con el alza sorpresiva del BanRep: el dólar cerró en $3.429 y la TRM vigente es $3.445,69. El petróleo cerró la semana cerca de US$90 por la escalada en el Golfo y Wall Street encadenó tres días de alzas. El lunes, la conciliación de la Ley de Rescate será el principal factor local.",
+  "lectura_mercados": "Los mercados arrancan una semana corta por las fiestas con Asia al alza y el petróleo firme cerca de US$90. La tabla muestra los cierres del viernes 18 y la TRM vigente hasta hoy ($3.445,69). La aprobación de la Ley de Rescate sin el impuesto al patrimonio despeja incertidumbre local, aunque el recaudo final queda por debajo de lo previsto. El miércoles, el PIB y la inflación PCE de EE. UU. marcarán las expectativas sobre la Fed.",
   "agenda": [
-    "Hoy, 20 de diciembre (8:00 p. m.): sesión del Senado para anunciar la conciliación de la Ley de Rescate.",
-    "21 de diciembre: votación de la conciliación y fin de las sesiones extraordinarias; firma del acuerdo comercial Colombia–El Salvador; entra en vigor la tasa de 12,50 %.",
+    "Hoy, 21 de diciembre: firma del acuerdo comercial Colombia–El Salvador; entra en vigor la tasa de 12,50 % del BanRep.",
+    "23 de diciembre: PIB e inflación PCE de EE. UU.",
     "24 a 26 de diciembre: tregua de Navidad en Ucrania.",
     "30 de diciembre: plazo para expedir el decreto del salario mínimo de 2027.",
     "1 de enero de 2027: entrada en vigor prevista de la Ley de Rescate.",
     "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
   ],
-  "balance_cobertura": "Edición de domingo: los mercados corresponden al cierre del viernes 18 y varios temas se apoyan en notas del 17 al 19 de diciembre. El umbral del impuesto al patrimonio varía entre medios. No se encontraron reacciones del Gobierno o de Hacienda al alza del BanRep. La cifra presidencial de 30 a 40 acciones terroristas evitadas al día no fue sustentada públicamente; algunos opositores, según EFE, niegan que hubiera un ataque contra el presidente en Pasto. Las causas del hundimiento del MT Lilac son preliminares. No se encontraron noticias verificadas fechadas el 19 o 20 de diciembre sobre negociaciones EE. UU.–Irán. La fuente de NPR sobre el canje es una página de sección. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "balance_cobertura": "Los mercados de la tabla corresponden al cierre del viernes 18 de diciembre; los datos del lunes son de la sesión asiática. Hacienda no ha publicado el cálculo final del recaudo de la Ley de Rescate. Las fuentes difieren sobre el número de menores entre las víctimas de Quinchía y el monto de la recompensa; no hay atribución oficial del ataque. No se confirmó que el acuerdo con El Salvador se haya firmado al cierre de esta edición. Los reclamos iraníes sobre tanqueros no fueron verificados de forma independiente, y la cobertura del Golfo se apoya en resúmenes secundarios. Los datos del Ideam son preliminares. No se encontraron cierres confiables de oro, café ni COLCAP.",
   "mercados": [
     {
       "id": "trm",
@@ -497,16 +554,21 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 18,
+    "total_articulos": 23,
     "medios": [
       {
-        "medio": "El Heraldo",
+        "medio": "Infobae",
+        "articulos": 4,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
         "articulos": 2,
         "ok": true
       },
       {
-        "medio": "Infobae",
-        "articulos": 2,
+        "medio": "El Tiempo",
+        "articulos": 1,
         "ok": true
       },
       {
@@ -515,22 +577,12 @@
         "ok": true
       },
       {
-        "medio": "La República",
+        "medio": "France 24",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Minuto30",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Portafolio",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Wilkinson PC",
+        "medio": "Vanguardia",
         "articulos": 1,
         "ok": true
       },
@@ -540,42 +592,62 @@
         "ok": true
       },
       {
-        "medio": "Publimetro",
+        "medio": "IFM Noticias",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Defense Post",
+        "medio": "Portafolio",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The New Arab",
+        "medio": "El País (Cali)",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "U.S. News",
+        "medio": "AP (vía News4Jax)",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Euronews",
+        "medio": "ABC News (Australia)",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "NPR",
+        "medio": "IC Markets",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "EnergyNow",
+        "medio": "GlobalSecurity.org",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "CEOeconomy",
+        "medio": "Profile News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Gobierno de Alemania",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Local",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Particle",
         "articulos": 1,
         "ok": true
       }
