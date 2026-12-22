@@ -1,0 +1,581 @@
+{
+  "fecha": "2026-12-22",
+  "generado": "2026-12-22T10:38:58.657170Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "La Ley de Rescate queda lista para sanción y el dólar cae a $3.406; en el Golfo siguen los ataques a buques y Wall Street suma su mejor racha desde octubre.",
+  "lo_esencial": [
+    "La Ley de Rescate (166 artículos) pasa a sanción presidencial sin impuesto a la riqueza; regiría desde el 1 de enero.",
+    "El dólar promedió $3.406 el lunes y la TRM de hoy baja 1,2 % a $3.405,82.",
+    "Colombia y El Salvador firmaron un acuerdo con arancel cero inmediato para 16 líneas industriales.",
+    "Dos buques más fueron atacados en Ormuz; el Brent cerró en US$90,61.",
+    "Netanyahu acusa al gobierno de Eisenkot de cancelar un ataque a Irán; la Casa Blanca lo niega.",
+    "Wall Street encadena cuatro alzas; el miércoles llegan el PIB y la inflación PCE de EE. UU."
+  ],
+  "colombia": [
+    {
+      "titulo": "Ley de Rescate queda lista para sanción: 166 artículos, sin impuesto a la riqueza y con renta empresarial al 40 %",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "El Congreso aprobó en la madrugada del 21 de diciembre el texto conciliado de la Ley de Rescate, con 166 artículos, que queda a la espera de sanción presidencial, según El Tiempo y La FM. El impuesto a la riqueza quedó por fuera. Según Infobae, el Ministerio de Agricultura acordó excluir los fertilizantes de los nuevos gravámenes. El Gobierno espera que la ley rija desde el 1 de enero de 2027. El presidente de la Cámara Colombo Americana pidió \"medidas contundentes\" tras la aprobación, según El Tiempo.",
+      "por_que_importa": "Define la carga tributaria de 2027, incluida la sobretasa de renta para grandes empresas.",
+      "perspectivas": [
+        {
+          "medio": "La FM",
+          "enfoque": "Resume los puntos clave de lo aprobado."
+        },
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Recoge reacciones empresariales, como la de AmCham Colombia."
+        },
+        {
+          "medio": "Colombia.com",
+          "enfoque": "Explica cómo cambiarán los impuestos en 2027."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Destaca el alivio para el agro por la exclusión de fertilizantes."
+        }
+      ],
+      "coincidencias": "Que la ley pasa a sanción sin el impuesto a la riqueza.",
+      "diferencias": "Las cifras de votación en el Senado varían entre medios (55-32 o 55-36).",
+      "analisis": "El texto final recauda menos que la propuesta inicial, tras eliminar el desmonte de subsidios a combustibles y SOAT y el impuesto a la riqueza. Hacienda aún no ha publicado el cálculo final.",
+      "implicaciones": "Empresas con utilidades altas deben preparar la sobretasa; los consumidores verán cambios en impuestos a licores, tabaco y otros bienes.",
+      "que_vigilar": "Sanción presidencial, decretos reglamentarios y demandas ante la Corte Constitucional.",
+      "fuentes": [
+        {
+          "medio": "La FM",
+          "titulo": "Congreso aprueba Ley de Rescate Económico y pasa a sanción presidencial: estos son los puntos clave",
+          "url": "https://www.lafm.com.co/politica/congreso-aprueba-ley-de-rescate-economico-y-pasa-a-sancion-presidencial-estos-son-los-puntos-clave-420821"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Ley de rescate fiscal en Colombia: el presidente de la Cámara Colombo Americana se pronuncia tras la aprobación",
+          "url": "https://www.eltiempo.com/politica/gobierno/ley-de-rescate-fiscal-en-colombia-ultimas-noticias-y-reacciones-tras-aprobacion-de-la-camara-y-el-senado-de-la-conciliacion-3610833"
+        },
+        {
+          "medio": "Colombia.com",
+          "titulo": "Ley de Rescate pasó en el Congreso: así cambiarán los impuestos 2027",
+          "url": "https://www.colombia.com/actualidad/economia/ley-de-rescate-economico-quedo-lista-que-cambia-desde-enero-617542"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Hay buenas noticias para el agro colombiano por acuerdo que evitaría el cobro de impuesto que viene en la Ley de Rescate",
+          "url": "https://www.infobae.com/colombia/2026/12/20/hay-buenas-noticias-para-el-agro-colombiano-por-acuerdo-que-evitaria-el-cobro-de-impuesto-que-viene-en-la-ley-de-rescate-del-gobierno-de-la-espriella/"
+        }
+      ]
+    },
+    {
+      "titulo": "El dólar cae a $3.406, su nivel más bajo en semanas; la TRM baja 1,2 %",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El dólar cayó cerca de $40 el lunes 21 y promedió $3.406, con un rango entre $3.385 y $3.446, según Wilkinson PC. La TRM de hoy es $3.405,82, $39,87 menos que la anterior. El movimiento se da tras la aprobación de la Ley de Rescate, el alza de tasas del BanRep a 12,50 % y el mayor apetito global por riesgo.",
+      "por_que_importa": "Un peso más fuerte abarata importaciones y deuda en dólares, pero reduce ingresos en pesos de exportadores.",
+      "perspectivas": [
+        {
+          "medio": "Wilkinson PC",
+          "enfoque": "Detalla la caída del dólar y su rango intradía."
+        },
+        {
+          "medio": "Colombia.com",
+          "enfoque": "Informa la TRM vigente y su variación."
+        }
+      ],
+      "coincidencias": "La fuerte caída del dólar.",
+      "diferencias": "Las fuentes no detallan el peso relativo de cada factor; la lectura sobre causas es del informe.",
+      "analisis": "Las tasas altas del BanRep y la menor incertidumbre fiscal atraen flujos al peso.",
+      "implicaciones": "Importadores pueden cubrir pagos de inicio de 2027; exportadores pierden margen.",
+      "que_vigilar": "Sanción de la Ley de Rescate y datos de EE. UU. del miércoles.",
+      "fuentes": [
+        {
+          "medio": "Wilkinson PC",
+          "titulo": "El dólar cae cerca de $40 este lunes en Colombia y promedia $3.406",
+          "url": "https://www.wilkinsonpc.com.co/noticias/el-dolar-cae-cerca-de-40-este-lunes-en-colombia-y-promedia-3-406-2026.html"
+        },
+        {
+          "medio": "Colombia.com",
+          "titulo": "Precio del dólar hoy en Colombia: cotización de este martes 22 de diciembre de 2026",
+          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-martes-22-de-diciembre-de-2026-617681"
+        }
+      ]
+    },
+    {
+      "titulo": "Colombia y El Salvador firman acuerdo: arancel cero inmediato para 16 líneas industriales",
+      "categoria": "Comercio exterior",
+      "importancia": 3,
+      "resumen": "Según La República, el acuerdo con El Salvador cubre 46 líneas de productos: 16 con eliminación arancelaria inmediata y el resto con plazos de entre 3 y 10 años. Hace parte del TLC con el Triángulo Norte. El Tiempo reportó la firma.",
+      "por_que_importa": "Abre más espacio a la industria colombiana en Centroamérica.",
+      "perspectivas": [
+        {
+          "medio": "La República",
+          "enfoque": "Detalla las líneas de productos y los plazos de desgravación."
+        },
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Registra la firma entre las noticias del día."
+        }
+      ],
+      "coincidencias": "El alcance de 46 líneas y su marco en el TLC con el Triángulo Norte.",
+      "diferencias": "No se conoce aún la fecha de entrada en vigor.",
+      "analisis": "Es un acuerdo de alcance acotado, complementario a la agenda comercial con EE. UU.",
+      "implicaciones": "Oportunidad para exportadores industriales con presencia en Centroamérica.",
+      "que_vigilar": "Fecha de vigencia y lista de productos beneficiados.",
+      "fuentes": [
+        {
+          "medio": "La República",
+          "titulo": "Colombia tendrá arancel cero para 16 líneas de productos industriales en El Salvador",
+          "url": "https://www.larepublica.co/economia/colombia-tendra-arancel-cero-para-16-lineas-de-productos-industriales-en-el-salvador-4551988"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Ley de rescate fiscal en Colombia: últimas noticias y reacciones",
+          "url": "https://www.eltiempo.com/politica/gobierno/ley-de-rescate-fiscal-en-colombia-ultimas-noticias-y-reacciones-tras-aprobacion-de-la-camara-y-el-senado-de-la-conciliacion-3610833"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Dos buques más atacados en Ormuz; EE. UU. dice haber desviado 174 barcos con su bloqueo",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Un tanquero y un granelero se incendiaron tras ser alcanzados por proyectiles en el estrecho de Ormuz el domingo, según la agencia británica UKMTO citada por Al Jazeera. El Comando Central de EE. UU. dijo que su bloqueo a puertos iraníes ha desviado 174 buques comerciales y deshabilitado siete. El canciller iraní Abbas Araghchi dijo que Irán no se arrodillará ante la presión. El Brent cerró el lunes en US$90,61, su cuarta alza seguida.",
+      "por_que_importa": "La escalada sostiene el crudo cerca de US$90, con efecto en ingresos fiscales de Colombia y en costos de combustibles.",
+      "perspectivas": [
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Destaca la ampliación de los ataques y la postura desafiante de Irán."
+        },
+        {
+          "medio": "FDD",
+          "enfoque": "Ofrece un resumen centrado en la presión sobre Irán."
+        },
+        {
+          "medio": "The Boston Report",
+          "enfoque": "Resume los incidentes en Ormuz y Jazán."
+        }
+      ],
+      "coincidencias": "Que los ataques siguen y el bloqueo se mantiene.",
+      "diferencias": "Las afirmaciones iraníes sobre minas no han sido confirmadas por autoridades marítimas.",
+      "analisis": "Ambos lados mantienen la presión: EE. UU. con el bloqueo y Irán con ataques a la navegación. No hay canal diplomático activo visible.",
+      "implicaciones": "Crudo volátil y fletes caros a fin de año.",
+      "que_vigilar": "Nuevos incidentes y cualquier mediación de Catar o Pakistán.",
+      "fuentes": [
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Two more ships attacked in Hormuz as Iran remains defiant",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant"
+        },
+        {
+          "medio": "FDD",
+          "titulo": "Overnight Brief: December 21, 2026",
+          "url": "https://www.fdd.org/overnight-brief/december-21-2026/"
+        },
+        {
+          "medio": "The Boston Report",
+          "titulo": "Morning Briefing, Dec. 21: Hormuz, Jazan, Crimea",
+          "url": "https://thebostonreport.com/2026/12/21/morning-briefing-december-21-2026/"
+        }
+      ]
+    },
+    {
+      "titulo": "Israel: Netanyahu dice que Eisenkot canceló un ataque a Irán; la Casa Blanca lo niega",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "El ex primer ministro Benjamin Netanyahu afirmó que el gobierno de Gadi Eisenkot canceló los preparativos de un gran ataque contra Irán. Un alto funcionario de la Casa Blanca rechazó la afirmación y dijo que Washington no conocía un plan israelí concreto, según Democracy Now. Miles de personas protestaron el sábado en Tel Aviv contra el nuevo gobierno.",
+      "por_que_importa": "La política israelí hacia Irán influye en el riesgo de escalada en el Golfo.",
+      "perspectivas": [
+        {
+          "medio": "Democracy Now",
+          "enfoque": "Contrasta la acusación de Netanyahu con la respuesta de la Casa Blanca."
+        },
+        {
+          "medio": "The Times of Israel",
+          "enfoque": "Cubre la jornada en Israel y Gaza."
+        }
+      ],
+      "coincidencias": "Que hay disputa pública sobre la estrategia frente a Irán.",
+      "diferencias": "Netanyahu acusa al nuevo gobierno; la Casa Blanca contradice su versión.",
+      "analisis": "La oposición de Netanyahu presiona al gobierno de minoría de Eisenkot, que necesita estabilidad para sostener su línea.",
+      "implicaciones": "La inestabilidad política israelí añade incertidumbre al conflicto regional.",
+      "que_vigilar": "Reunión Trump–Eisenkot en Florida y la estabilidad de la coalición.",
+      "fuentes": [
+        {
+          "medio": "Democracy Now",
+          "titulo": "Headlines for December 21, 2026",
+          "url": "https://www.democracynow.org/2026/12/21/headlines"
+        },
+        {
+          "medio": "The Times of Israel",
+          "titulo": "Dec. 21: IDF says at least 3 Hamas operatives killed in Gaza over the weekend",
+          "url": "https://www.timesofisrael.com/liveblog-december-21-2026/"
+        }
+      ]
+    },
+    {
+      "titulo": "Wall Street suma cuatro alzas seguidas, su mejor racha desde octubre",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El S&P 500 subió 0,66 % a 7.349,16 el lunes 21, su cuarta alza consecutiva, la racha más larga desde su récord de inicios de octubre, según AP. El Dow ganó 0,45 % y el Nasdaq 0,52 %, por encima de 25.000 puntos. El miércoles se publican el PIB y la inflación PCE de EE. UU.",
+      "por_que_importa": "El mayor apetito por riesgo favorece a monedas emergentes como el peso.",
+      "perspectivas": [
+        {
+          "medio": "AP (vía WPTF)",
+          "enfoque": "Destaca la racha ganadora más larga desde octubre."
+        },
+        {
+          "medio": "CEOeconomy",
+          "enfoque": "Presenta las cifras de cierre."
+        }
+      ],
+      "coincidencias": "La continuidad del rebote.",
+      "diferencias": "Analistas difieren sobre si el rally de fin de año resistirá una Fed más dura.",
+      "analisis": "El mercado apuesta a un cierre de año positivo pese a la expectativa de otra alza de la Fed en enero.",
+      "implicaciones": "Menor presión sobre el peso en la semana festiva.",
+      "que_vigilar": "PIB y PCE del miércoles 23.",
+      "fuentes": [
+        {
+          "medio": "AP (vía WPTF)",
+          "titulo": "THE CLOSING BELL: US stocks roll to another gain and Wall Street's longest winning streak since October",
+          "url": "https://www.wptf.com/2026/12/21/20158/"
+        },
+        {
+          "medio": "CEOeconomy",
+          "titulo": "S&P 500 climbs 0.66% to 7,349.16, extends four-session winning streak",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+        }
+      ]
+    },
+    {
+      "titulo": "Ucrania ataca una refinería rusa; Japón aportará US$3.500 millones",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "Ucrania dijo haber atacado la refinería de Ilsky, en la región rusa de Krasnodar. Su Fuerza Aérea informó que Rusia lanzó 311 drones en la noche del domingo. Según Zelenski, Japón aportará US$3.500 millones adicionales a través de mecanismos del Banco Mundial, según Democracy Now. Un ataque ucraniano también detuvo el tráfico ferroviario en el puente de Crimea, según resúmenes del día.",
+      "por_que_importa": "Los ataques a refinerías rusas afectan la oferta de combustibles y los precios globales.",
+      "perspectivas": [
+        {
+          "medio": "Democracy Now",
+          "enfoque": "Resume los ataques y el apoyo de Japón."
+        },
+        {
+          "medio": "The Boston Report",
+          "enfoque": "Incluye el ataque al puente de Crimea."
+        }
+      ],
+      "coincidencias": "La intensidad de los ataques de ambos lados antes de las treguas de fiestas.",
+      "diferencias": "Las cifras de daños no han sido verificadas de forma independiente.",
+      "analisis": "La escalada previa a las treguas pone en duda su cumplimiento.",
+      "implicaciones": "Más presión sobre precios de combustibles en Europa.",
+      "que_vigilar": "Cumplimiento de la tregua del 24 al 26 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Democracy Now",
+          "titulo": "Headlines for December 21, 2026",
+          "url": "https://www.democracynow.org/2026/12/21/headlines"
+        },
+        {
+          "medio": "The Boston Report",
+          "titulo": "Morning Briefing, Dec. 21: Hormuz, Jazan, Crimea",
+          "url": "https://thebostonreport.com/2026/12/21/morning-briefing-december-21-2026/"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "El peso tuvo un fuerte día: el dólar cayó cerca de $40 y la TRM bajó a $3.405,82, tras la aprobación de la Ley de Rescate y el alza del BanRep. Wall Street sumó su cuarta alza seguida y el petróleo se mantuvo sobre US$90 por los ataques en Ormuz. La semana festiva, con bajo volumen, puede amplificar movimientos; el dato clave es la inflación PCE de EE. UU. del miércoles.",
+  "agenda": [
+    "23 de diciembre: PIB e inflación PCE de EE. UU.",
+    "24 a 26 de diciembre: tregua de Navidad en Ucrania.",
+    "Fin de diciembre: sanción presidencial de la Ley de Rescate.",
+    "30 de diciembre: plazo para expedir el decreto del salario mínimo de 2027.",
+    "1 de enero de 2027: entrada en vigor prevista de la Ley de Rescate.",
+    "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "La sección Colombia tiene tres temas. Las cifras de votación de la conciliación en el Senado varían entre medios. Hacienda no ha publicado el cálculo final del recaudo. Algunos portales todavía mostraban la TRM anterior como vigente; se usa la certificada para el 22 de diciembre. El cierre del petróleo varía según el contrato citado. Las afirmaciones iraníes sobre minas y las cifras de ataques en Ucrania no fueron verificadas de forma independiente; parte de la cobertura internacional proviene de resúmenes. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3405.82,
+      "variacion_pct": -1.16,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 22 dic",
+      "fuente": "Superfinanciera (vía Wilkinson PC / Capital Colombia)"
+    },
+    {
+      "id": "usdcop",
+      "nombre": "Dólar en el mercado",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3406.0,
+      "variacion_pct": null,
+      "variacion_mes_pct": null,
+      "vigencia": "Promedio 21 dic",
+      "fuente": "Wilkinson PC"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.61,
+      "variacion_pct": 0.67,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 21 dic",
+      "fuente": "Global Oil Shock / The Circuitry"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI (ene.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.94,
+      "variacion_pct": 0.85,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 21 dic",
+      "fuente": "The Circuitry"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7349.16,
+      "variacion_pct": 0.66,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 21 dic",
+      "fuente": "AP / CEOeconomy"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 25017.28,
+      "variacion_pct": 0.52,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 21 dic",
+      "fuente": "AP / CEOeconomy"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 49799.83,
+      "variacion_pct": 0.45,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 21 dic",
+      "fuente": "AP / CEOeconomy"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Acuerdo del 15 dic 2026",
+      "fuente": "MinTrabajo (vía Portafolio)",
+      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366",
+      "comentario": "Auxilio de transporte +18,13 % (unos $294.254). Primer acuerdo en tres años; la CUT se apartó."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 17,
+    "medios": [
+      {
+        "medio": "El Tiempo",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Colombia.com",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "The Boston Report",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Democracy Now",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "La FM",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Infobae",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Wilkinson PC",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "FDD",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Times of Israel",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "AP (vía WPTF)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CEOeconomy",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
