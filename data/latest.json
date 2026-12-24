@@ -1,299 +1,314 @@
 {
-  "fecha": "2026-12-23",
-  "generado": "2026-12-23T10:39:26.507492Z",
+  "fecha": "2026-12-24",
+  "generado": "2026-12-24T10:39:35.665484Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "El Brent toca US$94 por los ataques en Ormuz mientras Trump descarta por ahora atacar a Irán; en Colombia, la Ley de Rescate espera sanción y el dólar rebota a $3.473.",
+  "titular_del_dia": "Queda en firme el salario mínimo de 2027 por decreto; en EE. UU., el Dow supera los 50.000 puntos pese a una inflación PCE más alta, y China amenaza con limitar las tierras raras.",
   "lo_esencial": [
-    "La Ley de Rescate espera sanción; La Silla Vacía advierte que el ajuste recae sobre las empresas.",
-    "El dólar rebotó $67 y la TRM de hoy sube a $3.472,70.",
-    "Ecopetrol presentó su plan 2027-2030: retoma el fracking y apunta a un millón de barriles diarios.",
-    "Trump dijo tras reunirse con Eisenkot que no tiene un plan inmediato contra Irán.",
-    "El Brent subió 3,6 % a US$93,90 tras nuevos ataques a tanqueros.",
-    "El Congreso de EE. UU. aprobó restringir la venta de chips de IA a China; los semiconductores cayeron 4,6 %."
+    "El Decreto 1985 de 2026 fija el salario mínimo de 2027 en $1.927.746 (+10,1 %).",
+    "La Ley de Rescate sigue pendiente de sanción; la oposición anuncia demandas ante la Corte.",
+    "La TRM de Nochebuena baja a $3.450,90.",
+    "La inflación PCE subyacente de EE. UU. subió a 3,4 %; el PIB del tercer trimestre se confirmó en 4,3 %.",
+    "El Dow superó los 50.000 puntos; el Brent cayó 3,5 % a US$90,65.",
+    "China evalúa restringir tierras raras en respuesta a la ley de chips; comienza la tregua de Navidad en Ucrania."
   ],
   "colombia": [
     {
-      "titulo": "Ley de Rescate espera sanción: el Gobierno la defiende como aprobada \"sin mermelada\"; críticos dicen que el peso recae en las empresas",
-      "categoria": "Política fiscal",
+      "titulo": "Oficial: el Gobierno expide el decreto del salario mínimo 2027 en $1.927.746",
+      "categoria": "Laboral",
       "importancia": 5,
-      "resumen": "La Ley de Rescate, aprobada por el Congreso el 21 de diciembre, está pendiente de sanción presidencial, según Portafolio y Blu Radio. El presidente De la Espriella afirmó que se aprobó \"sin mermelada\", según CW+. La Silla Vacía la analiza como una ley que se mantiene \"a costa de las empresas\", con una sobretasa de 5 puntos en renta para firmas con rentas líquidas superiores a $2.000 millones hasta 2030. Según Moncloa.com, Álvaro Uribe reivindicó la autoría de parte de la iniciativa. Según la prensa, la oposición anuncia demandas ante la Corte Constitucional. La ley también otorga facultades extraordinarias al presidente por seis meses para reorganizar entidades.",
-      "por_que_importa": "Define la carga tributaria de 2027 y amplía los poderes del Ejecutivo para reestructurar el Estado.",
+      "resumen": "El Gobierno expidió el Decreto 1985 de 2026, que fija el salario mínimo de 2027 en $1.927.746, un alza de 10,1 %, y el auxilio de transporte en $294.254, según El Tiempo y Semana. Rige desde el 1 de enero de 2027, lleva las firmas de los ministros de Hacienda y Trabajo y formaliza el acuerdo tripartito, el primero en tres años.",
+      "por_que_importa": "Da certeza a empresas y trabajadores para la nómina de 2027 y a todos los valores indexados al mínimo.",
       "perspectivas": [
         {
-          "medio": "Portafolio",
-          "enfoque": "Informa que la ley pasa a sanción presidencial."
-        },
-        {
-          "medio": "La Silla Vacía",
-          "enfoque": "Enfatiza que el ajuste recae principalmente en las empresas."
-        },
-        {
-          "medio": "CW+",
-          "enfoque": "Recoge el mensaje presidencial de una aprobación \"sin mermelada\"."
+          "medio": "El Tiempo",
+          "enfoque": "Detalla el número del decreto y su vigencia."
         },
         {
           "medio": "Semana",
-          "enfoque": "Resume las claves de la iniciativa, incluidas las facultades extraordinarias."
+          "enfoque": "Informa el valor del salario y del auxilio de transporte."
+        },
+        {
+          "medio": "El País (Cali)",
+          "enfoque": "Calcula el ingreso base con auxilio."
         }
       ],
-      "coincidencias": "Que solo falta la sanción y que regiría desde enero.",
-      "diferencias": "El Gobierno destaca el ajuste fiscal; críticos citados por la prensa, el peso sobre las empresas y las facultades extraordinarias.",
-      "analisis": "Las facultades extraordinarias para reorganizar entidades son un punto sensible que podría llegar a la Corte. Hacienda no ha publicado el cálculo final del recaudo.",
-      "implicaciones": "Empresas grandes deben preparar la sobretasa; entidades públicas podrían reestructurarse en 2027.",
-      "que_vigilar": "Fecha de sanción y demandas ante la Corte Constitucional.",
+      "coincidencias": "Las cifras y la fecha de vigencia.",
+      "diferencias": "Sin diferencias relevantes entre las fuentes consultadas; la CUT se apartó del acuerdo días atrás.",
+      "analisis": "El alza real de cerca de 3,5 puntos sobre la inflación de noviembre fue citada por el BanRep entre las razones de su alza de tasas.",
+      "implicaciones": "Actualizar nómina, contratos y tarifas indexadas desde el 1 de enero.",
+      "que_vigilar": "Efecto en la inflación de enero y en la formalización laboral.",
       "fuentes": [
         {
-          "medio": "Portafolio",
-          "titulo": "Ley de Rescate del Gobierno de Abelardo De La Espriella pasa a sanción presidencial tras aprobación del Congreso",
-          "url": "https://www.portafolio.co/economia/crecimiento/ley-de-rescate-del-gobierno-de-abelardo-de-la-espriella-pasa-a-sancion-presidencial-tras-aprobacion-del-congreso-508697"
-        },
-        {
-          "medio": "La Silla Vacía",
-          "titulo": "De la Espriella mantiene a flote una ley de rescate a costa de las empresas",
-          "url": "https://www.lasillavacia.com/silla-nacional/de-la-espriella-mantiene-a-flote-una-ley-de-rescate-a-costa-de-las-empresas/"
-        },
-        {
-          "medio": "CW+",
-          "titulo": "De La Espriella: la ley de rescate fiscal se aprobó \"sin mermelada\"",
-          "url": "https://cwmas.com.co/poder/2026/12/21/ley-rescate-fiscal-mensaje-presidente-congreso/"
+          "medio": "El Tiempo",
+          "titulo": "Gobierno de De La Espriella expidió decreto que oficializa aumento del salario mínimo para 2027",
+          "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671"
         },
         {
           "medio": "Semana",
-          "titulo": "El Congreso aprobó la Ley de Rescate Fiscal: conozca las claves de la iniciativa",
-          "url": "https://www.semana.com/politica/articulo/congreso-aprobo-la-ley-de-rescate-fiscal-conozca-las-claves-de-la-iniciativa/202659/"
+          "titulo": "Gobierno decretó el salario mínimo y el auxilio de transporte para 2027",
+          "url": "https://www.semana.com/politica/articulo/gobierno-decreto-el-salario-minimo-y-el-auxilio-de-transporte-para-2027/202650/"
         },
         {
-          "medio": "Moncloa.com",
-          "titulo": "Gobierno de De La Espriella en Colombia: Ley de Rescate con ministros maniatados y Uribe reivindica la autoría",
-          "url": "https://www.moncloa.com/2026/12/22/de-la-espriella-colombia-ley-rescate-3491655"
+          "medio": "El País (Cali)",
+          "titulo": "Gobierno decretó el salario mínimo y el auxilio de transporte para 2027",
+          "url": "https://www.elpais.com.co/colombia/oficializan-el-salario-minimo-y-el-auxilio-de-transporte-para-2027-asi-queda-el-ingreso-base-2312.html"
         }
       ]
     },
     {
-      "titulo": "El dólar rebota con fuerza: sube $67 y la TRM de hoy es $3.472,70",
+      "titulo": "Ley de Rescate: De la Espriella dice que \"estamos haciendo historia\"; la sanción sigue pendiente",
+      "categoria": "Política fiscal",
+      "importancia": 4,
+      "resumen": "El presidente De la Espriella celebró la aprobación de la Ley de Rescate con el mensaje \"estamos haciendo historia\", según Portafolio. Según Semana, la ley de 166 artículos incluye facultades extraordinarias por seis meses para suprimir, fusionar y escindir ministerios, y la oposición anuncia demandas ante la Corte Constitucional. No se encontró confirmación de la sanción presidencial al cierre de esta edición.",
+      "por_que_importa": "La sanción y la reglamentación definirán cómo se aplican los nuevos impuestos desde enero.",
+      "perspectivas": [
+        {
+          "medio": "Portafolio",
+          "enfoque": "Recoge el mensaje celebratorio del presidente."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Explica qué aprobó el Congreso y desde cuándo regirá."
+        },
+        {
+          "medio": "La Opinión",
+          "enfoque": "Destaca el respaldo del Congreso al Gobierno."
+        }
+      ],
+      "coincidencias": "Que la ley está aprobada y lista para sanción.",
+      "diferencias": "El Gobierno la presenta como un logro histórico; la oposición, según la prensa, la llevará a la Corte.",
+      "analisis": "Varias medidas requieren reglamentación; los plazos son estrechos para que todo rija el 1 de enero.",
+      "implicaciones": "Las empresas deben seguir los decretos reglamentarios de las próximas semanas.",
+      "que_vigilar": "Sanción, publicación en el Diario Oficial y demandas.",
+      "fuentes": [
+        {
+          "medio": "Portafolio",
+          "titulo": "'Estamos haciendo historia': el mensaje de De La Espriella tras la aprobación de la Ley de Rescate Fiscal",
+          "url": "https://www.portafolio.co/economia/gobierno/estamos-haciendo-historia-el-mensaje-de-de-la-espriella-tras-la-aprobacion-de-la-ley-de-rescate-fiscal-508698"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Ley de Rescate Fiscal: qué aprobó el Congreso y desde cuándo regirá en Colombia",
+          "url": "https://www.semana.com/politica/articulo/ley-de-rescate-fiscal-que-aprobo-el-congreso-y-desde-cuando-regira-en-colombia/202605/"
+        },
+        {
+          "medio": "La Opinión",
+          "titulo": "Ley de Rescate Fiscal fue aprobada definitivamente: De la Espriella destacó el respaldo del Congreso",
+          "url": "https://laopinion.co/colombia/ley-de-rescate-fiscal-fue-aprobada-definitivamente-de-la-espriella-destaco-el-respaldo-del"
+        }
+      ]
+    },
+    {
+      "titulo": "El dólar baja: la TRM de Nochebuena es $3.450,90",
       "categoria": "Mercados",
-      "importancia": 4,
-      "resumen": "El dólar rebotó el martes 22 y promedió $3.473, $67 por encima de la TRM del día, según Wilkinson PC. La TRM para hoy, 23 de diciembre, es $3.472,70, un alza de 1,96 %. El movimiento revierte buena parte de la caída del lunes.",
-      "por_que_importa": "La volatilidad cambiaria en fin de año complica la planeación de importadores y exportadores.",
+      "importancia": 3,
+      "resumen": "La TRM vigente para el 24 de diciembre es $3.450,90, $21,80 menos que la del miércoles (0,63 %), según Teleantioquia y Colombia.com. El movimiento coincide con la caída del petróleo y el alza de Wall Street del miércoles.",
+      "por_que_importa": "La tasa de cambio de fin de año sirve de referencia para balances y presupuestos de 2027.",
       "perspectivas": [
         {
-          "medio": "Wilkinson PC",
-          "enfoque": "Describe el fuerte rebote del dólar."
+          "medio": "Teleantioquia",
+          "enfoque": "Informa la TRM y la compara con días anteriores."
         },
         {
           "medio": "Colombia.com",
-          "enfoque": "Informa la TRM vigente."
+          "enfoque": "Reporta la TRM y cotizaciones en casas de cambio."
         }
       ],
-      "coincidencias": "El alza del dólar.",
-      "diferencias": "Las fuentes no detallan la causa del rebote.",
-      "analisis": "En una semana festiva con poco volumen, los movimientos se amplifican; la aversión al riesgo global del martes, con caída de los chips, pudo influir.",
-      "implicaciones": "Importadores deben considerar coberturas ante la volatilidad.",
-      "que_vigilar": "Datos de EE. UU. de hoy y el cierre del año.",
+      "coincidencias": "El valor de la TRM.",
+      "diferencias": "Algunas fuentes publicaron cifras del día anterior por error.",
+      "analisis": "La volatilidad de diciembre ha sido alta: la TRM pasó de $3.530 a $3.406 y volvió a subir en pocos días.",
+      "implicaciones": "Empresas con exposición cambiaria deben revisar coberturas para enero.",
+      "que_vigilar": "Mercado cambiario del lunes 28, tras el festivo.",
       "fuentes": [
         {
-          "medio": "Wilkinson PC",
-          "titulo": "Dólar rebotó con fuerza en Colombia y promedió $3.473 tras subir $67 frente a la TRM",
-          "url": "https://www.wilkinsonpc.com.co/noticias/dolar-reboto-con-fuerza-en-colombia-y-promedio-3-473-tras-subir-67-frente-a-la-trm-2026.html"
+          "medio": "Teleantioquia",
+          "titulo": "Dólar hoy en Colombia: TRM del 24 de diciembre",
+          "url": "https://www.teleantioquia.co/noticias/dolar-hoy-en-colombia-trm-del-24-de-diciembre-635949"
         },
         {
           "medio": "Colombia.com",
-          "titulo": "Precio del dólar hoy en Colombia: cotización de este miércoles 23 de diciembre de 2026",
-          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-miercoles-23-de-diciembre-de-2026-617828"
-        }
-      ]
-    },
-    {
-      "titulo": "Ecopetrol lanza su plan 2027-2030: retoma el fracking y apunta a un millón de barriles diarios",
-      "categoria": "Energía",
-      "importancia": 4,
-      "resumen": "Según El Tiempo, Ecopetrol presentó su plan 2027-2030, que reactiva la habilitación de yacimientos no convencionales (fracking) en el Magdalena Medio y el Catatumbo, apunta a un millón de barriles equivalentes diarios y busca negocios en Argentina. Bloomberg Línea lo describe como un regreso a sus raíces petroleras, con oportunidades y riesgos. Por otro lado, una auditoría forense examina la compra de Brava Energy, según reportes de prensa.",
-      "por_que_importa": "Ecopetrol es la mayor empresa del país y su estrategia define buena parte de los ingresos fiscales y de exportación.",
-      "perspectivas": [
-        {
-          "medio": "El Tiempo",
-          "enfoque": "Detalla las metas del plan y el regreso del fracking."
-        },
-        {
-          "medio": "Bloomberg Línea",
-          "enfoque": "Analiza las oportunidades y los riesgos de la apuesta petrolera."
-        },
-        {
-          "medio": "Colombia One",
-          "enfoque": "Destaca la posible expansión hacia Venezuela."
-        }
-      ],
-      "coincidencias": "El giro hacia más producción de hidrocarburos.",
-      "diferencias": "Defensores lo ven como clave para la seguridad energética; críticos, según la cobertura, señalan riesgos ambientales y de ejecución.",
-      "analisis": "Con el Brent cerca de US$94, el plan gana atractivo financiero, pero el fracking enfrenta resistencia social y regulatoria. El Catatumbo es además una zona de alta violencia.",
-      "implicaciones": "Oportunidades para proveedores del sector; seguir la acción de Ecopetrol y la regulación sobre no convencionales.",
-      "que_vigilar": "Reglamentación del fracking y resultados de la auditoría a Brava Energy.",
-      "fuentes": [
-        {
-          "medio": "El Tiempo",
-          "titulo": "Ecopetrol lanza su plan 2027-2030: retoma el fracking, apunta a un millón de barriles diarios y buscará negocios en Argentina",
-          "url": "https://www.eltiempo.com/economia/sectores/ecopetrol-lanza-su-plan-2027-2030-retoma-el-fracking-apunta-a-un-millon-de-barriles-diarios-y-entrara-a-argentina-3609901"
-        },
-        {
-          "medio": "Bloomberg Línea",
-          "titulo": "Ecopetrol vuelve a sus raíces petroleras: las oportunidades y los riesgos de su millonaria apuesta",
-          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ecopetrol-vuelve-a-sus-raices-petroleras-las-oportunidades-y-los-riesgos-de-su-millonaria-apuesta/"
-        },
-        {
-          "medio": "Colombia One",
-          "titulo": "Colombia's Ecopetrol Refocuses on Oil, Eyes Fracking and Venezuela Expansion",
-          "url": "https://colombiaone.com/2026/12/17/colombias-ecopetrol-refocuses-oil-fracking-venezuela-expansion/"
+          "titulo": "Precio del dólar hoy en Colombia: cotización de este jueves 24 de diciembre de 2026",
+          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-jueves-24-de-diciembre-de-2026-617985"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "Trump recibe a Eisenkot y dice que no tiene un \"plan inmediato\" contra Irán",
-      "categoria": "Geopolítica",
+      "titulo": "EE. UU.: la inflación PCE subyacente sube a 3,4 % y el PIB del tercer trimestre se confirma en 4,3 %",
+      "categoria": "Economía EE. UU.",
       "importancia": 5,
-      "resumen": "En su primera reunión, en Mar-a-Lago el 22 de diciembre, Trump dijo tras más de una hora de conversación con el primer ministro israelí Gadi Eisenkot que no tiene un plan inmediato de nuevos ataques contra Irán, aunque advirtió que Teherán \"más le vale comportarse\", según Al Jazeera y Axios. Netanyahu había pedido ese mismo día nuevos ataques. Eisenkot calificó a Trump como \"el mejor amigo de Israel\" y no respondió preguntas.",
-      "por_que_importa": "Reduce, por ahora, el riesgo de una nueva escalada militar directa, que dispararía el petróleo.",
+      "resumen": "La inflación PCE subyacente de noviembre fue 3,4 % anual, por encima del 3,3 % esperado, mientras la general bajó a 3,8 %, según Admiral Markets. El crecimiento del PIB del tercer trimestre se confirmó en 4,3 % anualizado. Es el primer dato de PCE tras el alza de la Fed del 9 de diciembre.",
+      "por_que_importa": "Refuerza la expectativa de otra alza de la Fed en enero, con efecto en el dólar y el costo del crédito global.",
       "perspectivas": [
         {
-          "medio": "Al Jazeera",
-          "enfoque": "Destaca la ausencia de un plan inmediato y los temas de Gaza y Siria."
+          "medio": "Admiral Markets",
+          "enfoque": "Destaca la sorpresa al alza del dato subyacente."
         },
         {
-          "medio": "Axios",
-          "enfoque": "Enfatiza el contraste con la presión de Netanyahu."
+          "medio": "Eurasia Review",
+          "enfoque": "Resume la inflación y el crecimiento."
         },
         {
-          "medio": "The Washington Post",
-          "enfoque": "Lo enmarca en la reconstrucción de la relación EE. UU.–Israel."
+          "medio": "Motley Fool",
+          "enfoque": "Había anticipado el dato como el más importante de la semana."
         }
       ],
-      "coincidencias": "Que no hay plan inmediato de ataques.",
-      "diferencias": "El énfasis: la advertencia a Irán frente a la moderación del nuevo gobierno israelí.",
-      "analisis": "EE. UU. mantiene la estrategia de bloqueo económico; un ataque queda condicionado a la conducta de Irán.",
-      "implicaciones": "Menor riesgo de escalada militar directa, pero el conflicto marítimo continúa.",
-      "que_vigilar": "Ataques en Ormuz y cualquier cambio en la postura de Washington.",
+      "coincidencias": "Una economía que crece fuerte con inflación alta.",
+      "diferencias": "Una fuente reporta una cifra subyacente distinta (4,3 %), que no coincide con las demás y no se usa.",
+      "analisis": "Crecimiento fuerte e inflación persistente dan argumentos a la Fed para seguir subiendo.",
+      "implicaciones": "Tasas externas altas por más tiempo; presión sobre emergentes.",
+      "que_vigilar": "Comunicaciones de la Fed y datos de empleo de enero.",
       "fuentes": [
         {
-          "medio": "Al Jazeera",
-          "titulo": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+          "medio": "Admiral Markets",
+          "titulo": "US PCE Inflation: Core Surprises at 3.4%, 23 December 2026",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result"
         },
         {
-          "medio": "Axios",
-          "titulo": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
-          "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+          "medio": "Eurasia Review",
+          "titulo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
+          "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/"
         },
         {
-          "medio": "The Washington Post",
-          "titulo": "Trump says no 'immediate' Iran plan after meeting new Israeli premier",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
+          "medio": "Motley Fool",
+          "titulo": "This Week's Most Important Economic Report Comes Out Tomorrow",
+          "url": "https://www.fool.com/investing/2026/12/22/this-week-s-most-important-economic-report-comes-out-tomorrow-here-s-what-s-at-stake-for-2027/"
         }
       ]
     },
     {
-      "titulo": "El petróleo sube 3,6 % y el Brent llega a US$93,90 tras nuevos ataques a tanqueros",
-      "categoria": "Energía",
-      "importancia": 5,
-      "resumen": "El Brent cerró el martes 22 en US$93,90 (+3,6 %) y el WTI en US$84,34 (+3,3 %), según The Circuitry, después de que la Armada de la Guardia Revolucionaria dijo que cuatro tanqueros explotaron y se incendiaron cerca de Ormuz. Invezz destaca que el Brent rebotó cerca de 14 % en una semana. El miércoles temprano los precios cedían levemente.",
-      "por_que_importa": "Un crudo más caro mejora los ingresos fiscales de Colombia pero encarece combustibles e insumos.",
-      "perspectivas": [
-        {
-          "medio": "The Circuitry",
-          "enfoque": "Reporta los cierres y su relación con los ataques."
-        },
-        {
-          "medio": "Invezz",
-          "enfoque": "Plantea si el petróleo puede volver a US$100."
-        },
-        {
-          "medio": "Yahoo Finance (Reuters)",
-          "enfoque": "Señala que los precios se estabilizaron tras el alza."
-        }
-      ],
-      "coincidencias": "El alza ligada a los ataques en el Golfo.",
-      "diferencias": "Algunas fuentes citan cierres distintos para el Brent según el contrato (US$91,34 para marzo).",
-      "analisis": "El mercado pasó de temer sobreoferta a temer interrupciones; la volatilidad seguirá ligada a Ormuz.",
-      "implicaciones": "Mejor perspectiva de ingresos para Ecopetrol y el fisco; presión sobre costos de transporte.",
-      "que_vigilar": "Nuevos ataques y datos de inventarios de EE. UU.",
-      "fuentes": [
-        {
-          "medio": "The Circuitry",
-          "titulo": "Brent settles at $93.90 and WTI at $84.34 as tanker attacks widen",
-          "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"
-        },
-        {
-          "medio": "Invezz",
-          "titulo": "Brent crude rebounds nearly 14% in a week: is $100 oil back on the table?",
-          "url": "https://invezz.com/news/2026/12/23/brent-crude-rebounds-nearly-14-in-a-week-is-100-oil-back-on-the-table"
-        },
-        {
-          "medio": "Yahoo Finance (Reuters)",
-          "titulo": "Oil steadies after 3% jump as Middle East attacks threaten supplies",
-          "url": "https://finance.yahoo.com/energy/articles/oil-steadies-3-jump-middle-015613754.html"
-        }
-      ]
-    },
-    {
-      "titulo": "El Congreso de EE. UU. aprueba restricciones a la venta de chips de IA a China; los semiconductores caen 4,6 %",
-      "categoria": "Tecnología y mercados",
+      "titulo": "El Dow supera por primera vez los 50.000 puntos; el petróleo cae más de 3 % tras las palabras de Trump sobre Irán",
+      "categoria": "Mercados",
       "importancia": 4,
-      "resumen": "La Cámara aprobó 331-0 un paquete de tres leyes de control de exportaciones, un día después del Senado, que pasa a la firma de Trump, según NBC News y PBS. Prohíbe vender a China chips avanzados tipo Blackwell de Nvidia por al menos 18 meses, exige mecanismos de verificación de ubicación y restringe equipos para fabricar chips. El índice de semiconductores cayó 4,57 % y el S&P 500 0,42 %; el Nasdaq perdió 1,08 %.",
-      "por_que_importa": "Profundiza la separación tecnológica EE. UU.–China, con efectos en cadenas de suministro y mercados.",
+      "resumen": "El Dow cerró el 23 de diciembre en 50.106,46 (+0,65 %), por encima de 50.000 por primera vez; el S&P 500 subió 0,82 % y el Nasdaq 1,14 %, con rebote de los chips. El Brent cayó 3,46 % a US$90,65 y el WTI 3,62 % a US$81,29, después de que Trump dijo que no tiene un plan inmediato contra Irán.",
+      "por_que_importa": "Un crudo más barato reduce ingresos petroleros de Colombia; el apetito por riesgo favorece al peso.",
       "perspectivas": [
         {
-          "medio": "NPR",
-          "enfoque": "Explica qué contiene la ley."
+          "medio": "Yahoo Finance",
+          "enfoque": "Destaca el hito del Dow y el efecto de la caída del crudo."
         },
         {
-          "medio": "NBC News",
-          "enfoque": "Destaca que el proyecto pasa a la firma de Trump."
+          "medio": "NewsBreak (GV Wire)",
+          "enfoque": "Explica la caída del petróleo tras las declaraciones de Trump."
         },
         {
-          "medio": "CEOeconomy",
-          "enfoque": "Informa el efecto en el índice de semiconductores."
+          "medio": "Babypips",
+          "enfoque": "Resume la jornada en divisas y mercados."
         }
       ],
-      "coincidencias": "El amplio respaldo bipartidista.",
-      "diferencias": "Según un reporte de Seeking Alpha, la Casa Blanca había pedido rechazarla; no está claro si Trump la firmará.",
-      "analisis": "La votación por amplia mayoría dificultaría un veto. China podría responder con medidas sobre tierras raras.",
-      "implicaciones": "Más volatilidad en tecnología y posibles tensiones antes del vencimiento de la tregua comercial el 10 de enero.",
-      "que_vigilar": "Firma o veto de Trump y respuesta de China.",
+      "coincidencias": "El hito del Dow y la caída del petróleo.",
+      "diferencias": "Las cifras de cierre del WTI varían levemente entre fuentes.",
+      "analisis": "El mercado pasó en un día de temer escalada a descontar calma con Irán; la volatilidad del crudo sigue alta.",
+      "implicaciones": "Revisar supuestos de crudo para 2027.",
+      "que_vigilar": "Sesiones cortas por Navidad e incidentes en Ormuz.",
       "fuentes": [
         {
-          "medio": "NPR",
-          "titulo": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+          "medio": "Yahoo Finance",
+          "titulo": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
         },
         {
-          "medio": "NBC News",
-          "titulo": "House passes AI chip export restrictions, sending bill to Trump's desk",
-          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+          "medio": "NewsBreak (GV Wire)",
+          "titulo": "Oil Prices Settle 3% Lower After Trump Rules Out Immediate Military Action Against Iran",
+          "url": "https://www.newsbreak.com/gv-wire-350432482/5087880719214-oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran"
         },
         {
-          "medio": "CEOeconomy",
-          "titulo": "S&P 500 falls 0.42% to 7,318.07 as semiconductor index drops 4.57%",
-          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+          "medio": "Babypips",
+          "titulo": "Financial & Forex Market Recap: Dec. 23, 2026",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+        }
+      ]
+    },
+    {
+      "titulo": "China evalúa restringir o prohibir exportaciones de tierras raras en respuesta a la ley de chips de EE. UU.",
+      "categoria": "Comercio",
+      "importancia": 4,
+      "resumen": "Según Reuters, citado por Bloomberg y BNN Bloomberg, China evalúa nuevas restricciones a la exportación de tierras raras, posiblemente una prohibición, y controles a equipos de fabricación de chips que contengan tierras raras chinas, en respuesta a la ley aprobada por el Congreso de EE. UU. Según Forbes, Trump no se ha comprometido a firmarla y advirtió sobre una posible \"guerra comercial seria\".",
+      "por_que_importa": "Las tierras raras son clave para la industria tecnológica y de defensa; una escalada afectaría cadenas globales.",
+      "perspectivas": [
+        {
+          "medio": "BNN Bloomberg (Reuters)",
+          "enfoque": "Detalla las medidas que evalúa China."
         },
         {
-          "medio": "Seeking Alpha",
-          "titulo": "White House urges Congress to reject bill restricting Nvidia chip exports to China - report",
-          "url": "https://seekingalpha.com/news/4524267-white-house-urges-congress-to-reject-bill-restricting-nvidia-chip-exports-to-china---report"
+          "medio": "Forbes",
+          "enfoque": "Destaca las dudas de Trump sobre firmar la ley."
+        },
+        {
+          "medio": "Washington Examiner",
+          "enfoque": "Enfatiza la amenaza de cortar el suministro."
+        }
+      ],
+      "coincidencias": "Que China prepara represalias y que la ley aún no tiene firma.",
+      "diferencias": "Reuters no pudo confirmar si China implementará las medidas.",
+      "analisis": "La disputa amenaza la tregua comercial que vence el 10 de enero.",
+      "implicaciones": "Riesgo de alzas en insumos tecnológicos y mayor volatilidad en mercados.",
+      "que_vigilar": "Decisión de Trump sobre la ley y anuncios de Pekín.",
+      "fuentes": [
+        {
+          "medio": "BNN Bloomberg",
+          "titulo": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+        },
+        {
+          "medio": "Forbes",
+          "titulo": "China Considers Rare Earth Export Ban As Trump Declines To Commit To Signing AI Chip Restrictions",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+        },
+        {
+          "medio": "Washington Examiner",
+          "titulo": "China weighs retaliation for chip ban bill by cutting off supply of rare earths",
+          "url": "https://washingtonexaminer.com/policy/energy-and-environment/4843551/china-chip-ban-supply-rare-earths"
+        }
+      ]
+    },
+    {
+      "titulo": "Ucrania: ataques rusos en vísperas de la tregua de Navidad, que comienza hoy",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "Ataques rusos con misiles y drones golpearon Ucrania, incluida Kiev, en la víspera de la tregua de Navidad; los balances de muertos varían entre siete y 19 según la fuente. La primera pausa, negociada con mediación de Trump, termina el 26 de diciembre; habrá otras del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+      "por_que_importa": "Es la primera prueba de las treguas acordadas; su cumplimiento puede abrir espacio a nuevas negociaciones.",
+      "perspectivas": [
+        {
+          "medio": "The Boston Report",
+          "enfoque": "Resume la tregua y los ataques previos."
+        },
+        {
+          "medio": "GlobeTV",
+          "enfoque": "Incluye el balance de víctimas y el contexto diplomático."
+        }
+      ],
+      "coincidencias": "Los ataques previos y el calendario de las treguas.",
+      "diferencias": "Las cifras de víctimas varían ampliamente entre fuentes.",
+      "analisis": "Los ataques antes de la tregua muestran la fragilidad del acuerdo.",
+      "implicaciones": "Efecto limitado en mercados salvo que la tregua se extienda.",
+      "que_vigilar": "Cumplimiento de la tregua hasta el 26 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "The Boston Report",
+          "titulo": "Evening Briefing, Dec. 23: Ukraine Truce, Iran Claim",
+          "url": "https://thebostonreport.com/2026/12/23/evening-briefing-december-23-2026/"
+        },
+        {
+          "medio": "GlobeTV",
+          "titulo": "World in 24 Hours: Trump Meets Eisenkot, Iran Vows Revenge, Russian Strikes Kill Seven in Ukraine",
+          "url": "https://globetv.app/news/world-news-24-hours-december-23-2026"
         }
       ]
     }
   ],
-  "lectura_mercados": "El petróleo volvió a dispararse y el Brent rozó US$94 por los ataques en el Golfo, mientras Wall Street cortó su racha por la caída de los chips tras la ley que restringe ventas a China. El peso se debilitó: el dólar subió $67 y la TRM de hoy es $3.472,70. Hoy se publican el PIB y la inflación PCE de EE. UU., claves para la expectativa de otra alza de la Fed en enero.",
+  "lectura_mercados": "Wall Street cerró en máximos con el Dow sobre 50.000, impulsado por los chips, pese a una inflación PCE subyacente más alta, que mantiene viva la apuesta por otra alza de la Fed. El petróleo bajó más de 3 % tras las palabras de Trump sobre Irán. En Colombia, la TRM de hoy es $3.450,90. Los mercados operan con horario reducido por Navidad; el viernes 25 están cerrados.",
   "agenda": [
-    "Hoy, 23 de diciembre: PIB e inflación PCE de EE. UU.",
-    "24 a 26 de diciembre: tregua de Navidad en Ucrania.",
+    "Hoy, 24 de diciembre: inicia la tregua de Navidad en Ucrania (hasta el 26); mercados con horario reducido.",
+    "25 de diciembre: mercados cerrados por Navidad.",
     "Fin de diciembre: sanción presidencial de la Ley de Rescate.",
-    "30 de diciembre: plazo para expedir el decreto del salario mínimo de 2027.",
-    "1 de enero de 2027: entrada en vigor prevista de la Ley de Rescate.",
+    "31 de diciembre a 2 de enero: tregua de Año Nuevo en Ucrania.",
+    "1 de enero de 2027: rigen el nuevo salario mínimo y, previsiblemente, la Ley de Rescate.",
     "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
   ],
-  "balance_cobertura": "La sección Colombia tiene tres temas; el tema de Ecopetrol se apoya en notas de la semana anterior (16 y 17 de diciembre). No se ha confirmado la sanción presidencial de la Ley de Rescate. La afirmación de Moncloa.com sobre la autoría reclamada por Uribe no se contrastó con otras fuentes. Las cifras de tanqueros afectados provienen de la Guardia Revolucionaria de Irán y no están verificadas. Los cierres del Brent varían según el contrato citado. No está claro si Trump firmará la ley sobre chips. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "balance_cobertura": "La sección Colombia tiene tres temas; la producción informativa fue baja por la temporada navideña. No se confirmó la sanción de la Ley de Rescate. Para la inflación PCE, una fuente reporta un subyacente de 4,3 % que contradice las demás; se usa 3,4 %. Las cifras de víctimas de los ataques en Ucrania varían entre siete y 19. Reuters no pudo confirmar si China implementará las restricciones a tierras raras. Los cierres bursátiles provienen de reportes de mercado secundarios. No se encontraron cierres confiables de oro, café ni COLCAP.",
   "mercados": [
     {
       "id": "trm",
@@ -301,35 +316,23 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3472.7,
-      "variacion_pct": 1.96,
+      "valor": 3450.9,
+      "variacion_pct": -0.63,
       "variacion_mes_pct": null,
-      "vigencia": "Vigente 23 dic",
-      "fuente": "Superfinanciera (vía Wilkinson PC / Colombia.com)"
-    },
-    {
-      "id": "usdcop",
-      "nombre": "Dólar en el mercado",
-      "grupo": "Divisas",
-      "unidad": "COP",
-      "decimales": 2,
-      "valor": 3473.0,
-      "variacion_pct": null,
-      "variacion_mes_pct": null,
-      "vigencia": "Promedio 22 dic",
-      "fuente": "Wilkinson PC"
+      "vigencia": "Vigente 24 dic",
+      "fuente": "Superfinanciera (vía Teleantioquia / Colombia.com)"
     },
     {
       "id": "brent",
-      "nombre": "Petróleo Brent",
+      "nombre": "Petróleo Brent (feb.)",
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 93.9,
-      "variacion_pct": 3.63,
+      "valor": 90.65,
+      "variacion_pct": -3.46,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 22 dic",
-      "fuente": "The Circuitry"
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
     },
     {
       "id": "wti",
@@ -337,11 +340,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 84.34,
-      "variacion_pct": 3.27,
+      "valor": 81.29,
+      "variacion_pct": -3.62,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 22 dic",
-      "fuente": "The Circuitry / Newsquawk"
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
     },
     {
       "id": "sp500",
@@ -349,11 +352,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 7318.07,
-      "variacion_pct": -0.42,
+      "valor": 7378.44,
+      "variacion_pct": 0.82,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 22 dic",
-      "fuente": "CEOeconomy"
+      "vigencia": "Cierre 23 dic",
+      "fuente": "Reportes de mercado"
     },
     {
       "id": "nasdaq",
@@ -361,11 +364,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 24745.98,
-      "variacion_pct": -1.08,
+      "valor": 25028.96,
+      "variacion_pct": 1.14,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 22 dic",
-      "fuente": "Stock Titan"
+      "vigencia": "Cierre 23 dic",
+      "fuente": "Reportes de mercado"
     },
     {
       "id": "dow",
@@ -373,11 +376,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 49781.23,
-      "variacion_pct": -0.04,
+      "valor": 50106.46,
+      "variacion_pct": 0.65,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 22 dic",
-      "fuente": "CEOeconomy"
+      "vigencia": "Cierre 23 dic",
+      "fuente": "Yahoo Finance"
     }
   ],
   "macro": [
@@ -448,10 +451,10 @@
     {
       "nombre": "Salario mínimo 2027",
       "valor": "$1.927.746 (+10,1 %)",
-      "fecha_dato": "Acuerdo del 15 dic 2026",
-      "fuente": "MinTrabajo (vía Portafolio)",
-      "url": "https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366",
-      "comentario": "Auxilio de transporte +18,13 % (unos $294.254). Primer acuerdo en tres años; la CUT se apartó."
+      "fecha_dato": "Decreto 1985 de 2026",
+      "fuente": "Gobierno (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+      "comentario": "Rige desde el 1 de enero de 2027; auxilio de transporte $294.254."
     },
     {
       "nombre": "Desempleo EE. UU.",
@@ -511,35 +514,35 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 20,
+    "total_articulos": 19,
     "medios": [
+      {
+        "medio": "Semana",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El País (Cali)",
+        "articulos": 1,
+        "ok": true
+      },
       {
         "medio": "Portafolio",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "La Silla Vacía",
+        "medio": "La Opinión",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "CW+",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Semana",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Moncloa.com",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Wilkinson PC",
+        "medio": "Teleantioquia",
         "articulos": 1,
         "ok": true
       },
@@ -549,67 +552,57 @@
         "ok": true
       },
       {
-        "medio": "El Tiempo",
+        "medio": "Admiral Markets",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Bloomberg Línea",
+        "medio": "Eurasia Review",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Colombia One",
+        "medio": "Motley Fool",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Al Jazeera",
+        "medio": "Yahoo Finance",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Axios",
+        "medio": "NewsBreak (GV Wire)",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Washington Post",
+        "medio": "Babypips",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The Circuitry",
+        "medio": "BNN Bloomberg",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Invezz",
+        "medio": "Forbes",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Yahoo Finance (Reuters)",
+        "medio": "Washington Examiner",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "NPR",
+        "medio": "The Boston Report",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "NBC News",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "CEOeconomy",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Seeking Alpha",
+        "medio": "GlobeTV",
         "articulos": 1,
         "ok": true
       }

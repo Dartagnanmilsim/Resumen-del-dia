@@ -1,0 +1,612 @@
+{
+  "fecha": "2026-12-24",
+  "generado": "2026-12-24T10:39:35.665484Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Queda en firme el salario mínimo de 2027 por decreto; en EE. UU., el Dow supera los 50.000 puntos pese a una inflación PCE más alta, y China amenaza con limitar las tierras raras.",
+  "lo_esencial": [
+    "El Decreto 1985 de 2026 fija el salario mínimo de 2027 en $1.927.746 (+10,1 %).",
+    "La Ley de Rescate sigue pendiente de sanción; la oposición anuncia demandas ante la Corte.",
+    "La TRM de Nochebuena baja a $3.450,90.",
+    "La inflación PCE subyacente de EE. UU. subió a 3,4 %; el PIB del tercer trimestre se confirmó en 4,3 %.",
+    "El Dow superó los 50.000 puntos; el Brent cayó 3,5 % a US$90,65.",
+    "China evalúa restringir tierras raras en respuesta a la ley de chips; comienza la tregua de Navidad en Ucrania."
+  ],
+  "colombia": [
+    {
+      "titulo": "Oficial: el Gobierno expide el decreto del salario mínimo 2027 en $1.927.746",
+      "categoria": "Laboral",
+      "importancia": 5,
+      "resumen": "El Gobierno expidió el Decreto 1985 de 2026, que fija el salario mínimo de 2027 en $1.927.746, un alza de 10,1 %, y el auxilio de transporte en $294.254, según El Tiempo y Semana. Rige desde el 1 de enero de 2027, lleva las firmas de los ministros de Hacienda y Trabajo y formaliza el acuerdo tripartito, el primero en tres años.",
+      "por_que_importa": "Da certeza a empresas y trabajadores para la nómina de 2027 y a todos los valores indexados al mínimo.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Detalla el número del decreto y su vigencia."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Informa el valor del salario y del auxilio de transporte."
+        },
+        {
+          "medio": "El País (Cali)",
+          "enfoque": "Calcula el ingreso base con auxilio."
+        }
+      ],
+      "coincidencias": "Las cifras y la fecha de vigencia.",
+      "diferencias": "Sin diferencias relevantes entre las fuentes consultadas; la CUT se apartó del acuerdo días atrás.",
+      "analisis": "El alza real de cerca de 3,5 puntos sobre la inflación de noviembre fue citada por el BanRep entre las razones de su alza de tasas.",
+      "implicaciones": "Actualizar nómina, contratos y tarifas indexadas desde el 1 de enero.",
+      "que_vigilar": "Efecto en la inflación de enero y en la formalización laboral.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Gobierno de De La Espriella expidió decreto que oficializa aumento del salario mínimo para 2027",
+          "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Gobierno decretó el salario mínimo y el auxilio de transporte para 2027",
+          "url": "https://www.semana.com/politica/articulo/gobierno-decreto-el-salario-minimo-y-el-auxilio-de-transporte-para-2027/202650/"
+        },
+        {
+          "medio": "El País (Cali)",
+          "titulo": "Gobierno decretó el salario mínimo y el auxilio de transporte para 2027",
+          "url": "https://www.elpais.com.co/colombia/oficializan-el-salario-minimo-y-el-auxilio-de-transporte-para-2027-asi-queda-el-ingreso-base-2312.html"
+        }
+      ]
+    },
+    {
+      "titulo": "Ley de Rescate: De la Espriella dice que \"estamos haciendo historia\"; la sanción sigue pendiente",
+      "categoria": "Política fiscal",
+      "importancia": 4,
+      "resumen": "El presidente De la Espriella celebró la aprobación de la Ley de Rescate con el mensaje \"estamos haciendo historia\", según Portafolio. Según Semana, la ley de 166 artículos incluye facultades extraordinarias por seis meses para suprimir, fusionar y escindir ministerios, y la oposición anuncia demandas ante la Corte Constitucional. No se encontró confirmación de la sanción presidencial al cierre de esta edición.",
+      "por_que_importa": "La sanción y la reglamentación definirán cómo se aplican los nuevos impuestos desde enero.",
+      "perspectivas": [
+        {
+          "medio": "Portafolio",
+          "enfoque": "Recoge el mensaje celebratorio del presidente."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Explica qué aprobó el Congreso y desde cuándo regirá."
+        },
+        {
+          "medio": "La Opinión",
+          "enfoque": "Destaca el respaldo del Congreso al Gobierno."
+        }
+      ],
+      "coincidencias": "Que la ley está aprobada y lista para sanción.",
+      "diferencias": "El Gobierno la presenta como un logro histórico; la oposición, según la prensa, la llevará a la Corte.",
+      "analisis": "Varias medidas requieren reglamentación; los plazos son estrechos para que todo rija el 1 de enero.",
+      "implicaciones": "Las empresas deben seguir los decretos reglamentarios de las próximas semanas.",
+      "que_vigilar": "Sanción, publicación en el Diario Oficial y demandas.",
+      "fuentes": [
+        {
+          "medio": "Portafolio",
+          "titulo": "'Estamos haciendo historia': el mensaje de De La Espriella tras la aprobación de la Ley de Rescate Fiscal",
+          "url": "https://www.portafolio.co/economia/gobierno/estamos-haciendo-historia-el-mensaje-de-de-la-espriella-tras-la-aprobacion-de-la-ley-de-rescate-fiscal-508698"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Ley de Rescate Fiscal: qué aprobó el Congreso y desde cuándo regirá en Colombia",
+          "url": "https://www.semana.com/politica/articulo/ley-de-rescate-fiscal-que-aprobo-el-congreso-y-desde-cuando-regira-en-colombia/202605/"
+        },
+        {
+          "medio": "La Opinión",
+          "titulo": "Ley de Rescate Fiscal fue aprobada definitivamente: De la Espriella destacó el respaldo del Congreso",
+          "url": "https://laopinion.co/colombia/ley-de-rescate-fiscal-fue-aprobada-definitivamente-de-la-espriella-destaco-el-respaldo-del"
+        }
+      ]
+    },
+    {
+      "titulo": "El dólar baja: la TRM de Nochebuena es $3.450,90",
+      "categoria": "Mercados",
+      "importancia": 3,
+      "resumen": "La TRM vigente para el 24 de diciembre es $3.450,90, $21,80 menos que la del miércoles (0,63 %), según Teleantioquia y Colombia.com. El movimiento coincide con la caída del petróleo y el alza de Wall Street del miércoles.",
+      "por_que_importa": "La tasa de cambio de fin de año sirve de referencia para balances y presupuestos de 2027.",
+      "perspectivas": [
+        {
+          "medio": "Teleantioquia",
+          "enfoque": "Informa la TRM y la compara con días anteriores."
+        },
+        {
+          "medio": "Colombia.com",
+          "enfoque": "Reporta la TRM y cotizaciones en casas de cambio."
+        }
+      ],
+      "coincidencias": "El valor de la TRM.",
+      "diferencias": "Algunas fuentes publicaron cifras del día anterior por error.",
+      "analisis": "La volatilidad de diciembre ha sido alta: la TRM pasó de $3.530 a $3.406 y volvió a subir en pocos días.",
+      "implicaciones": "Empresas con exposición cambiaria deben revisar coberturas para enero.",
+      "que_vigilar": "Mercado cambiario del lunes 28, tras el festivo.",
+      "fuentes": [
+        {
+          "medio": "Teleantioquia",
+          "titulo": "Dólar hoy en Colombia: TRM del 24 de diciembre",
+          "url": "https://www.teleantioquia.co/noticias/dolar-hoy-en-colombia-trm-del-24-de-diciembre-635949"
+        },
+        {
+          "medio": "Colombia.com",
+          "titulo": "Precio del dólar hoy en Colombia: cotización de este jueves 24 de diciembre de 2026",
+          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-jueves-24-de-diciembre-de-2026-617985"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "EE. UU.: la inflación PCE subyacente sube a 3,4 % y el PIB del tercer trimestre se confirma en 4,3 %",
+      "categoria": "Economía EE. UU.",
+      "importancia": 5,
+      "resumen": "La inflación PCE subyacente de noviembre fue 3,4 % anual, por encima del 3,3 % esperado, mientras la general bajó a 3,8 %, según Admiral Markets. El crecimiento del PIB del tercer trimestre se confirmó en 4,3 % anualizado. Es el primer dato de PCE tras el alza de la Fed del 9 de diciembre.",
+      "por_que_importa": "Refuerza la expectativa de otra alza de la Fed en enero, con efecto en el dólar y el costo del crédito global.",
+      "perspectivas": [
+        {
+          "medio": "Admiral Markets",
+          "enfoque": "Destaca la sorpresa al alza del dato subyacente."
+        },
+        {
+          "medio": "Eurasia Review",
+          "enfoque": "Resume la inflación y el crecimiento."
+        },
+        {
+          "medio": "Motley Fool",
+          "enfoque": "Había anticipado el dato como el más importante de la semana."
+        }
+      ],
+      "coincidencias": "Una economía que crece fuerte con inflación alta.",
+      "diferencias": "Una fuente reporta una cifra subyacente distinta (4,3 %), que no coincide con las demás y no se usa.",
+      "analisis": "Crecimiento fuerte e inflación persistente dan argumentos a la Fed para seguir subiendo.",
+      "implicaciones": "Tasas externas altas por más tiempo; presión sobre emergentes.",
+      "que_vigilar": "Comunicaciones de la Fed y datos de empleo de enero.",
+      "fuentes": [
+        {
+          "medio": "Admiral Markets",
+          "titulo": "US PCE Inflation: Core Surprises at 3.4%, 23 December 2026",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result"
+        },
+        {
+          "medio": "Eurasia Review",
+          "titulo": "U.S. Inflation Up 3.8% In November, GDP 3.4%",
+          "url": "https://www.eurasiareview.com/24122026-u-s-inflation-up-3-8-in-november-gdp-3-4/"
+        },
+        {
+          "medio": "Motley Fool",
+          "titulo": "This Week's Most Important Economic Report Comes Out Tomorrow",
+          "url": "https://www.fool.com/investing/2026/12/22/this-week-s-most-important-economic-report-comes-out-tomorrow-here-s-what-s-at-stake-for-2027/"
+        }
+      ]
+    },
+    {
+      "titulo": "El Dow supera por primera vez los 50.000 puntos; el petróleo cae más de 3 % tras las palabras de Trump sobre Irán",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El Dow cerró el 23 de diciembre en 50.106,46 (+0,65 %), por encima de 50.000 por primera vez; el S&P 500 subió 0,82 % y el Nasdaq 1,14 %, con rebote de los chips. El Brent cayó 3,46 % a US$90,65 y el WTI 3,62 % a US$81,29, después de que Trump dijo que no tiene un plan inmediato contra Irán.",
+      "por_que_importa": "Un crudo más barato reduce ingresos petroleros de Colombia; el apetito por riesgo favorece al peso.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo Finance",
+          "enfoque": "Destaca el hito del Dow y el efecto de la caída del crudo."
+        },
+        {
+          "medio": "NewsBreak (GV Wire)",
+          "enfoque": "Explica la caída del petróleo tras las declaraciones de Trump."
+        },
+        {
+          "medio": "Babypips",
+          "enfoque": "Resume la jornada en divisas y mercados."
+        }
+      ],
+      "coincidencias": "El hito del Dow y la caída del petróleo.",
+      "diferencias": "Las cifras de cierre del WTI varían levemente entre fuentes.",
+      "analisis": "El mercado pasó en un día de temer escalada a descontar calma con Irán; la volatilidad del crudo sigue alta.",
+      "implicaciones": "Revisar supuestos de crudo para 2027.",
+      "que_vigilar": "Sesiones cortas por Navidad e incidentes en Ormuz.",
+      "fuentes": [
+        {
+          "medio": "Yahoo Finance",
+          "titulo": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
+        },
+        {
+          "medio": "NewsBreak (GV Wire)",
+          "titulo": "Oil Prices Settle 3% Lower After Trump Rules Out Immediate Military Action Against Iran",
+          "url": "https://www.newsbreak.com/gv-wire-350432482/5087880719214-oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran"
+        },
+        {
+          "medio": "Babypips",
+          "titulo": "Financial & Forex Market Recap: Dec. 23, 2026",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+        }
+      ]
+    },
+    {
+      "titulo": "China evalúa restringir o prohibir exportaciones de tierras raras en respuesta a la ley de chips de EE. UU.",
+      "categoria": "Comercio",
+      "importancia": 4,
+      "resumen": "Según Reuters, citado por Bloomberg y BNN Bloomberg, China evalúa nuevas restricciones a la exportación de tierras raras, posiblemente una prohibición, y controles a equipos de fabricación de chips que contengan tierras raras chinas, en respuesta a la ley aprobada por el Congreso de EE. UU. Según Forbes, Trump no se ha comprometido a firmarla y advirtió sobre una posible \"guerra comercial seria\".",
+      "por_que_importa": "Las tierras raras son clave para la industria tecnológica y de defensa; una escalada afectaría cadenas globales.",
+      "perspectivas": [
+        {
+          "medio": "BNN Bloomberg (Reuters)",
+          "enfoque": "Detalla las medidas que evalúa China."
+        },
+        {
+          "medio": "Forbes",
+          "enfoque": "Destaca las dudas de Trump sobre firmar la ley."
+        },
+        {
+          "medio": "Washington Examiner",
+          "enfoque": "Enfatiza la amenaza de cortar el suministro."
+        }
+      ],
+      "coincidencias": "Que China prepara represalias y que la ley aún no tiene firma.",
+      "diferencias": "Reuters no pudo confirmar si China implementará las medidas.",
+      "analisis": "La disputa amenaza la tregua comercial que vence el 10 de enero.",
+      "implicaciones": "Riesgo de alzas en insumos tecnológicos y mayor volatilidad en mercados.",
+      "que_vigilar": "Decisión de Trump sobre la ley y anuncios de Pekín.",
+      "fuentes": [
+        {
+          "medio": "BNN Bloomberg",
+          "titulo": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say: Reuters exclusive",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+        },
+        {
+          "medio": "Forbes",
+          "titulo": "China Considers Rare Earth Export Ban As Trump Declines To Commit To Signing AI Chip Restrictions",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+        },
+        {
+          "medio": "Washington Examiner",
+          "titulo": "China weighs retaliation for chip ban bill by cutting off supply of rare earths",
+          "url": "https://washingtonexaminer.com/policy/energy-and-environment/4843551/china-chip-ban-supply-rare-earths"
+        }
+      ]
+    },
+    {
+      "titulo": "Ucrania: ataques rusos en vísperas de la tregua de Navidad, que comienza hoy",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "Ataques rusos con misiles y drones golpearon Ucrania, incluida Kiev, en la víspera de la tregua de Navidad; los balances de muertos varían entre siete y 19 según la fuente. La primera pausa, negociada con mediación de Trump, termina el 26 de diciembre; habrá otras del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+      "por_que_importa": "Es la primera prueba de las treguas acordadas; su cumplimiento puede abrir espacio a nuevas negociaciones.",
+      "perspectivas": [
+        {
+          "medio": "The Boston Report",
+          "enfoque": "Resume la tregua y los ataques previos."
+        },
+        {
+          "medio": "GlobeTV",
+          "enfoque": "Incluye el balance de víctimas y el contexto diplomático."
+        }
+      ],
+      "coincidencias": "Los ataques previos y el calendario de las treguas.",
+      "diferencias": "Las cifras de víctimas varían ampliamente entre fuentes.",
+      "analisis": "Los ataques antes de la tregua muestran la fragilidad del acuerdo.",
+      "implicaciones": "Efecto limitado en mercados salvo que la tregua se extienda.",
+      "que_vigilar": "Cumplimiento de la tregua hasta el 26 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "The Boston Report",
+          "titulo": "Evening Briefing, Dec. 23: Ukraine Truce, Iran Claim",
+          "url": "https://thebostonreport.com/2026/12/23/evening-briefing-december-23-2026/"
+        },
+        {
+          "medio": "GlobeTV",
+          "titulo": "World in 24 Hours: Trump Meets Eisenkot, Iran Vows Revenge, Russian Strikes Kill Seven in Ukraine",
+          "url": "https://globetv.app/news/world-news-24-hours-december-23-2026"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Wall Street cerró en máximos con el Dow sobre 50.000, impulsado por los chips, pese a una inflación PCE subyacente más alta, que mantiene viva la apuesta por otra alza de la Fed. El petróleo bajó más de 3 % tras las palabras de Trump sobre Irán. En Colombia, la TRM de hoy es $3.450,90. Los mercados operan con horario reducido por Navidad; el viernes 25 están cerrados.",
+  "agenda": [
+    "Hoy, 24 de diciembre: inicia la tregua de Navidad en Ucrania (hasta el 26); mercados con horario reducido.",
+    "25 de diciembre: mercados cerrados por Navidad.",
+    "Fin de diciembre: sanción presidencial de la Ley de Rescate.",
+    "31 de diciembre a 2 de enero: tregua de Año Nuevo en Ucrania.",
+    "1 de enero de 2027: rigen el nuevo salario mínimo y, previsiblemente, la Ley de Rescate.",
+    "10 de enero de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "La sección Colombia tiene tres temas; la producción informativa fue baja por la temporada navideña. No se confirmó la sanción de la Ley de Rescate. Para la inflación PCE, una fuente reporta un subyacente de 4,3 % que contradice las demás; se usa 3,4 %. Las cifras de víctimas de los ataques en Ucrania varían entre siete y 19. Reuters no pudo confirmar si China implementará las restricciones a tierras raras. Los cierres bursátiles provienen de reportes de mercado secundarios. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3450.9,
+      "variacion_pct": -0.63,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 24 dic",
+      "fuente": "Superfinanciera (vía Teleantioquia / Colombia.com)"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.65,
+      "variacion_pct": -3.46,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.29,
+      "variacion_pct": -3.62,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7378.44,
+      "variacion_pct": 0.82,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "Reportes de mercado"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 25028.96,
+      "variacion_pct": 1.14,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "Reportes de mercado"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50106.46,
+      "variacion_pct": 0.65,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "Yahoo Finance"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Decreto 1985 de 2026",
+      "fuente": "Gobierno (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+      "comentario": "Rige desde el 1 de enero de 2027; auxilio de transporte $294.254."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 19,
+    "medios": [
+      {
+        "medio": "Semana",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El País (Cali)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La Opinión",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Teleantioquia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Colombia.com",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Admiral Markets",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Eurasia Review",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Motley Fool",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Finance",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NewsBreak (GV Wire)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Babypips",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "BNN Bloomberg",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Forbes",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Washington Examiner",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Boston Report",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "GlobeTV",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
