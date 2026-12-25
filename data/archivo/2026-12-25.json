@@ -1,0 +1,578 @@
+{
+  "fecha": "2026-12-25",
+  "generado": "2026-12-25T10:39:15.029671Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "Navidad con el dólar por debajo de $3.400 y la tregua comercial EE. UU.–China extendida hasta julio; en Ucrania, la tregua se sostiene con acusaciones mutuas.",
+  "lo_esencial": [
+    "El dólar cayó por debajo de $3.400; la TRM de Navidad es $3.386,60.",
+    "Un codirector del BanRep advierte sobre normalizar el incumplimiento de la meta de inflación.",
+    "El Gobierno ofrece $4.000 millones por alias Nacho, del ELN.",
+    "EE. UU. y China extendieron su tregua comercial hasta el 10 de julio de 2027.",
+    "La tregua de Navidad en Ucrania se mantiene con acusaciones mutuas; el papa pide extenderla.",
+    "Wall Street cerró Nochebuena en máximos; hoy los mercados están cerrados."
+  ],
+  "colombia": [
+    {
+      "titulo": "El dólar se desploma por debajo de $3.400; la TRM de Navidad es $3.386,60",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El dólar cayó con fuerza el 24 de diciembre y se ubicó por debajo de $3.400, según Portafolio; en las primeras negociaciones osciló entre $3.385 y $3.405, según Noticias RCN. La TRM vigente para el 25 de diciembre es $3.386,60, según Teleantioquia y Colombia.com. Algunas fuentes publicaron $3.450,90 como vigente, cifra que corresponde al 24.",
+      "por_que_importa": "Un peso fuerte abarata importaciones y deuda en dólares, pero reduce ingresos en pesos de exportadores y del fisco petrolero.",
+      "perspectivas": [
+        {
+          "medio": "Portafolio",
+          "enfoque": "Describe el movimiento como un \"fuerte desplome\" del dólar."
+        },
+        {
+          "medio": "Noticias RCN",
+          "enfoque": "Destaca la caída en plena Navidad."
+        },
+        {
+          "medio": "Teleantioquia",
+          "enfoque": "Informa la TRM vigente."
+        }
+      ],
+      "coincidencias": "La caída del dólar por debajo de $3.400.",
+      "diferencias": "Las fuentes difieren sobre qué TRM rige en el festivo.",
+      "analisis": "El fin de las tensiones comerciales EE. UU.–China y las tasas altas del BanRep favorecen al peso; el bajo volumen de fin de año amplifica los movimientos.",
+      "implicaciones": "Importadores pueden aprovechar para cubrir pagos de enero; exportadores pierden margen.",
+      "que_vigilar": "Reapertura del mercado cambiario el lunes 28.",
+      "fuentes": [
+        {
+          "medio": "Portafolio",
+          "titulo": "Dólar hoy en Colombia: fuerte desplome lo ubica por debajo de los $3.400",
+          "url": "https://www.portafolio.co/economia/finanzas/dolar-hoy-en-colombia-fuerte-desplome-lo-ubica-por-debajo-de-los-3-400-asi-avanza-la-cotizacion-de-la-divisa-508994"
+        },
+        {
+          "medio": "Noticias RCN",
+          "titulo": "Dólar en Colombia cae en plena Navidad: así se cotiza este 24 de diciembre de 2026",
+          "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-en-colombia-en-navidad-hoy-24-de-diciembre-1094802"
+        },
+        {
+          "medio": "Teleantioquia",
+          "titulo": "Dólar hoy en Colombia: TRM del 25 de diciembre",
+          "url": "https://www.teleantioquia.co/noticias/dolar-hoy-en-colombia-trm-del-25-de-diciembre-635983"
+        }
+      ]
+    },
+    {
+      "titulo": "Codirector del BanRep: \"Me preocupa que nos acostumbremos a incumplir la meta de inflación\"",
+      "categoria": "Economía",
+      "importancia": 4,
+      "resumen": "El codirector del Banco de la República Villamizar dijo a Bloomberg Línea que le preocupa la distancia entre la inflación y la meta de 3 %. Identificó la indexación de contratos y los efectos de El Niño sobre alimentos y energía como los principales riesgos para inicios de 2027. Considera que la tasa de 12,50 % es suficientemente restrictiva para que la inflación baje en 2027 y llegue a 3 % en 2028, si no hay nuevos choques, según Valora Analitik y Bloomberg Línea.",
+      "por_que_importa": "Señala que el Emisor podría subir más si la indexación al mínimo de 10,1 % presiona los precios.",
+      "perspectivas": [
+        {
+          "medio": "Valora Analitik",
+          "enfoque": "Destaca la preocupación por normalizar el incumplimiento de la meta."
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "enfoque": "Detalla qué tendría que pasar en 2027 para nuevas alzas."
+        }
+      ],
+      "coincidencias": "Que la meta no se cumplirá en 2026 y que los riesgos están en la indexación y El Niño.",
+      "diferencias": "Las proyecciones de inflación de cierre de 2026 varían entre 6,9 % y 7,1 % según la fuente citada.",
+      "analisis": "El mensaje apunta a una política monetaria restrictiva durante buena parte de 2027.",
+      "implicaciones": "Crédito caro en el primer semestre; contratos indexados deberían revisarse.",
+      "que_vigilar": "Inflación de diciembre (en enero) y primera junta del BanRep de 2027.",
+      "fuentes": [
+        {
+          "medio": "Valora Analitik",
+          "titulo": "Codirector Villamizar: \"Me preocupa que nos acostumbremos a incumplir la meta de inflación\"",
+          "url": "https://www.valoraanalitik.com/codirector-villamizar-me-preocupa-que-nos-acostumbremos-a-incumplir-la-meta-de-inflacion/"
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "titulo": "El temor de Villamizar y lo que tendría que pasar en 2027 para que el banco central siga subiendo tasas",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/el-temor-de-villamizar-y-lo-que-tendria-que-pasar-en-2027-para-que-banco-central-siga-subiendo-tasas/"
+        }
+      ]
+    },
+    {
+      "titulo": "Gobierno ofrece $4.000 millones por alias Nacho, del ELN; Catatumbo restringe reuniones de fin de año",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "El presidente De la Espriella anunció el 20 de diciembre una recompensa de hasta $4.000 millones por Arturo Archila Rincón, alias Nacho, señalado como cabecilla del Frente de Guerra Oriental del ELN y vinculado por las autoridades al atentado contra la Escuela General Santander, según Cambio y Semana. Días antes ofreció una cifra similar por alias Gabino. En el Catatumbo, una alcaldía prohibió aglomeraciones después de las 7:00 p. m., salvo reuniones familiares del 24 y 31, por hechos violentos atribuidos al ELN y a disidencias, según resúmenes de prensa.",
+      "por_que_importa": "Refleja la estrategia de presión militar y judicial contra el ELN, con efectos en la seguridad de regiones fronterizas.",
+      "perspectivas": [
+        {
+          "medio": "Cambio",
+          "enfoque": "Informa el anuncio y el perfil del cabecilla."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Destaca su inclusión en la lista de los más buscados."
+        },
+        {
+          "medio": "Publimetro",
+          "enfoque": "Explica quién es alias Nacho."
+        }
+      ],
+      "coincidencias": "El monto de la recompensa y el perfil atribuido.",
+      "diferencias": "Las fuentes difieren en la estructura que lidera (Frente Domingo Laín o Frente de Guerra Oriental).",
+      "analisis": "Las recompensas buscan quebrar la estructura de mando del ELN; no implican capturas inmediatas.",
+      "implicaciones": "Riesgo de acciones de retaliación en Arauca y Catatumbo durante las fiestas.",
+      "que_vigilar": "Respuesta del ELN y operaciones en zonas fronterizas.",
+      "fuentes": [
+        {
+          "medio": "Cambio",
+          "titulo": "Alias Nacho: Gobierno ofrece recompensa de $4.000 millones por cabecilla del ELN",
+          "url": "https://cambiocolombia.com/conflicto-armado-en-colombia/articulo/2026/12/abelardo-de-la-espriella-ofrece-recompensa-de-4000-millones-por-alias-nacho-cabecilla-del-eln"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Gobierno anuncia hasta $4.000 millones de recompensa por alias Nacho, cabecilla del ELN",
+          "url": "https://www.semana.com/nacion/articulo/alias-nacho-entra-en-la-lista-de-los-mas-buscados-del-presidente-abelardo-de-la-espriella-ofrecen-millonaria-recompensa/202622/"
+        },
+        {
+          "medio": "Publimetro",
+          "titulo": "De la Espriella ofrece hasta 4.000 millones de pesos por alias 'Nacho': ¿quién es el cabecilla del ELN que busca el Gobierno?",
+          "url": "https://www.publimetro.co/noticias/2026/12/20/de-la-espriella-ofrece-hasta-4000-millones-de-pesos-por-alias-nacho-quien-es-el-cabecilla-del-eln-que-busca-el-gobierno/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "EE. UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027",
+      "categoria": "Comercio",
+      "importancia": 5,
+      "resumen": "El gobierno de Trump anunció el 23 de diciembre que EE. UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027; el Ministerio de Comercio chino lo confirmó al día siguiente, según ABC News. La tregua mantiene aranceles bajos y alivia restricciones, incluidas las de tierras raras. El anuncio llega tras la ley del Congreso que restringe la venta de chips de IA a China, que motivó amenazas de represalia de Pekín.",
+      "por_que_importa": "Reduce el riesgo de una guerra comercial a inicios de 2027, que habría golpeado precios de materias primas y emergentes.",
+      "perspectivas": [
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Destaca que al inicio China no confirmaba la extensión."
+        },
+        {
+          "medio": "NBC News",
+          "enfoque": "Lo presenta como un anuncio sorpresivo."
+        },
+        {
+          "medio": "South China Morning Post",
+          "enfoque": "Lo vincula a la reunión Trump–Xi en el G20."
+        },
+        {
+          "medio": "Washington Times",
+          "enfoque": "Recoge la advertencia de un analista de que las tensiones pueden escalar en 2027."
+        }
+      ],
+      "coincidencias": "La extensión por seis meses.",
+      "diferencias": "Si la ley de chips amenaza la tregua: unos lo ven como riesgo latente, otros como asunto separado.",
+      "analisis": "La extensión da estabilidad, pero la decisión de Trump sobre la ley de chips puede reabrir el conflicto.",
+      "implicaciones": "Alivio para mercados emergentes y para la demanda de materias primas.",
+      "que_vigilar": "Firma o veto de la ley de chips y reacción china.",
+      "fuentes": [
+        {
+          "medio": "ABC News",
+          "titulo": "US and China agree to extend their trade truce for 6 months",
+          "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "US and China extend trade truce by 6 months, Trump administration says",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+        },
+        {
+          "medio": "NBC News",
+          "titulo": "U.S. and China extend trade truce by 6 months in surprise announcement",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+        },
+        {
+          "medio": "South China Morning Post",
+          "titulo": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting"
+        },
+        {
+          "medio": "Washington Times",
+          "titulo": "U.S. and China agree to extend their trade truce for 6 months",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/us-china-agree-extend-trade-truce-six-months/"
+        }
+      ]
+    },
+    {
+      "titulo": "La tregua de Navidad en Ucrania se mantiene con acusaciones mutuas; el papa León XIV pide extenderla",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "La primera de tres treguas de 48 horas comenzó la noche del 23 de diciembre, tras ataques rusos que mataron al menos a 19 personas, según NewsBreak. Ambas partes se acusan de violaciones. El papa León XIV oró por la \"paz de Navidad\" y, según el Washington Times, pidió por teléfono a Zelenski extender las treguas.",
+      "por_que_importa": "Es la primera pausa coordinada en meses y una prueba para negociaciones más amplias.",
+      "perspectivas": [
+        {
+          "medio": "Vatican News",
+          "enfoque": "Destaca la esperanza que abre la tregua."
+        },
+        {
+          "medio": "Washington Times",
+          "enfoque": "Informa la llamada del papa a Zelenski."
+        },
+        {
+          "medio": "NewsBreak",
+          "enfoque": "Señala que la tregua se mantiene pese a acusaciones."
+        }
+      ],
+      "coincidencias": "Que la tregua está vigente con incidentes.",
+      "diferencias": "Rusia y Ucrania se acusan mutuamente de violaciones.",
+      "analisis": "Si la pausa se sostiene, puede facilitar las treguas de Año Nuevo y Navidad ortodoxa.",
+      "implicaciones": "Efecto limitado en mercados por ahora.",
+      "que_vigilar": "Fin de la primera tregua el 26 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Vatican News",
+          "titulo": "From weapons to a truce: Christmas rekindles hope for Ukraine",
+          "url": "https://www.vaticannews.va/en/world/news/2026-12/from-weapons-to-a-truce-christmas-rekindles-hope-for-ukraine.html"
+        },
+        {
+          "medio": "Washington Times",
+          "titulo": "Pope Leo XIV presses Ukrainian leader Zelenskyy to extend holiday truces",
+          "url": "https://www.washingtontimes.com/news/2026/dec/24/pope-leo-xiv-presses-ukrainian-leader-volodymyr-zelenskyy-extend/"
+        },
+        {
+          "medio": "NewsBreak",
+          "titulo": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+          "url": "https://www.newsbreak.com/news/5090225283230-pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds"
+        }
+      ]
+    },
+    {
+      "titulo": "Wall Street cierra Nochebuena en máximos: el Dow sube a 50.539",
+      "categoria": "Mercados",
+      "importancia": 3,
+      "resumen": "En la sesión corta del 24 de diciembre, el Dow subió 0,86 % a 50.539,15, el S&P 500 0,71 % a 7.430,93 y el Nasdaq 0,63 %, impulsados por la extensión de la tregua comercial y el optimismo en IA, según AP (vía Yahoo Finance). Los mercados de EE. UU. cierran hoy por Navidad.",
+      "por_que_importa": "El tono positivo global favorece al peso y a los activos de riesgo.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo Finance (AP)",
+          "enfoque": "Presenta los cierres de la sesión."
+        },
+        {
+          "medio": "Motley Fool",
+          "enfoque": "Lo enmarca como un \"rally de Santa Claus\"."
+        }
+      ],
+      "coincidencias": "Alzas generalizadas.",
+      "diferencias": "Las cifras exactas del petróleo en la sesión corta no son consistentes entre fuentes.",
+      "analisis": "El mercado cierra el año con optimismo pese a la expectativa de otra alza de la Fed.",
+      "implicaciones": "Menor presión sobre el peso al cierre del año.",
+      "que_vigilar": "Reapertura del lunes 28.",
+      "fuentes": [
+        {
+          "medio": "Yahoo Finance (AP)",
+          "titulo": "How major US stock indexes fared Thursday 12/24/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-182648531.html"
+        },
+        {
+          "medio": "Motley Fool",
+          "titulo": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Edición de Navidad. Wall Street cerró la sesión corta del 24 en máximos, apoyado en la extensión de la tregua comercial EE. UU.–China. El peso tuvo una de sus mejores semanas: la TRM de hoy es $3.386,60. Los precios del petróleo de la tabla corresponden al cierre del 23, pues las cifras de la sesión corta del 24 no son consistentes. Los mercados de EE. UU. y Colombia están cerrados hoy.",
+  "agenda": [
+    "Hoy, 25 de diciembre: mercados cerrados por Navidad.",
+    "26 de diciembre: termina la primera tregua en Ucrania.",
+    "28 de diciembre: reapertura del mercado cambiario colombiano.",
+    "31 de diciembre a 2 de enero: tregua de Año Nuevo en Ucrania.",
+    "1 de enero de 2027: rigen el nuevo salario mínimo y, previsiblemente, la Ley de Rescate.",
+    "10 de julio de 2027: nuevo vencimiento de la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "Edición de Navidad con baja producción informativa: la sección Colombia tiene tres temas y el de seguridad se apoya en notas del 20 de diciembre y en resúmenes. Las fuentes difieren sobre qué TRM rige en el festivo; se usa la de $3.386,60, reportada por la mayoría. Los precios del petróleo son los del cierre del 23 de diciembre. Las cifras de víctimas de los ataques previos a la tregua en Ucrania varían entre fuentes. No se encontraron noticias verificadas sobre Irán fechadas el 24 o 25. No se confirmó la sanción de la Ley de Rescate. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3386.6,
+      "variacion_pct": -1.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 25 dic",
+      "fuente": "Superfinanciera (vía Teleantioquia / Colombia.com)"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.65,
+      "variacion_pct": -3.46,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.29,
+      "variacion_pct": -3.62,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7430.93,
+      "variacion_pct": 0.71,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 25187.15,
+      "variacion_pct": 0.63,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50539.15,
+      "variacion_pct": 0.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Decreto 1985 de 2026",
+      "fuente": "Gobierno (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+      "comentario": "Rige desde el 1 de enero de 2027; auxilio de transporte $294.254."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 18,
+    "medios": [
+      {
+        "medio": "Washington Times",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Noticias RCN",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Teleantioquia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Valora Analitik",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Bloomberg Línea",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Cambio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Publimetro",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "ABC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "South China Morning Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Vatican News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NewsBreak",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Finance (AP)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Motley Fool",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
