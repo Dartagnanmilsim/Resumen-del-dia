@@ -1,0 +1,568 @@
+{
+  "fecha": "2026-12-26",
+  "generado": "2026-12-26T10:39:01.836243Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "De la Espriella sanciona la Ley de Rescate y arranca la reestructuración del Estado; Rusia ataca Kiev apenas termina la tregua y Finlandia derriba un presunto misil ruso.",
+  "lo_esencial": [
+    "La Ley de Rescate (Ley 2646 de 2026) fue sancionada: deroga el impuesto al patrimonio y da seis meses de facultades extraordinarias.",
+    "Más personas deberán declarar renta: el tope baja de 1.400 a 1.040 UVT.",
+    "La DIAN recaudó $275,5 billones entre enero y noviembre, el 101 % de la meta.",
+    "Nuevo ataque con drones en El Tarra hiere a una joven y un menor.",
+    "Rusia atacó Kiev una hora después del fin de la tregua de Navidad.",
+    "Finlandia derribó lo que sería un misil de crucero ruso con explosivos."
+  ],
+  "colombia": [
+    {
+      "titulo": "De la Espriella sanciona la Ley de Rescate: corren seis meses de facultades extraordinarias",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "El presidente sancionó el 24 de diciembre la Ley de Rescate, identificada como Ley 2646 de 2026, según El Colombiano, La República y Vanguardia. La norma deroga el impuesto al patrimonio desde el 1 de enero de 2027, baja el tope de ingresos para declarar renta de 1.400 a 1.040 UVT, incluye recortes de gasto y otorga al presidente facultades extraordinarias por seis meses para reorganizar entidades. El Pacto Histórico anunció una demanda ante la Corte Constitucional por posibles vicios de trámite y de fondo, según la prensa.",
+      "por_que_importa": "Fija las reglas tributarias de 2027 y abre una reestructuración del Estado.",
+      "perspectivas": [
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Destaca el inicio del plazo de facultades extraordinarias."
+        },
+        {
+          "medio": "La República",
+          "enfoque": "Enfatiza el recorte de gasto incluido en la ley."
+        },
+        {
+          "medio": "Vanguardia",
+          "enfoque": "Explica los cambios que empiezan en 2027."
+        },
+        {
+          "medio": "IFM Noticias",
+          "enfoque": "Presenta la sanción como el inicio de una profunda reestructuración del Estado."
+        }
+      ],
+      "coincidencias": "La fecha de sanción y la vigencia desde 2027.",
+      "diferencias": "El Gobierno la presenta como rescate fiscal; la oposición la cuestiona por posibles vicios y la llevará a la Corte.",
+      "analisis": "Más personas deberán declarar renta por el menor umbral. Las facultades extraordinarias permitirán suprimir o fusionar entidades sin pasar por el Congreso durante seis meses.",
+      "implicaciones": "Personas naturales y empresas deben revisar obligaciones de 2027; contratistas del Estado deben vigilar posibles fusiones de entidades.",
+      "que_vigilar": "Decretos reglamentarios, demandas ante la Corte y primeros decretos de reestructuración.",
+      "fuentes": [
+        {
+          "medio": "El Colombiano",
+          "titulo": "De la Espriella sancionó la Ley de Rescate; empiezan a contar los seis meses de facultades extraordinarias",
+          "url": "https://www.elcolombiano.com/negocios/presidente-de-la-espriella-sanciona-ley-rescate-reforma-tributaria-IG45257971"
+        },
+        {
+          "medio": "La República",
+          "titulo": "De la Espriella sancionó la Ley de Rescate Económico que incluye recorte de gasto",
+          "url": "https://www.larepublica.co/economia/de-la-espriella-sanciono-la-ley-de-rescate-economico-que-incluye-recorte-de-gasto-4554498"
+        },
+        {
+          "medio": "Vanguardia",
+          "titulo": "Ley de Rescate Fiscal: presidente sancionó la reforma, estos son los cambios que empiezan en 2027",
+          "url": "https://www.vanguardia.com/colombia/2026/12/25/ley-de-rescate-fiscal-presidente-sanciono-la-reforma-estos-son-los-cambios-que-empiezan-en-2027/"
+        },
+        {
+          "medio": "IFM Noticias",
+          "titulo": "Presidente Abelardo de la Espriella sancionó la Ley de Rescate Fiscal: inicia profunda reestructuración del Estado colombiano",
+          "url": "https://ifmnoticias.com/politica/presidente-abelardo-de-la-espriella-sanciono-la-ley-de-rescate-fiscal-inicia-profunda-reestructuracion-del-estado-colombiano/"
+        }
+      ]
+    },
+    {
+      "titulo": "La DIAN recauda $275,5 billones entre enero y noviembre, 101 % de la meta del periodo",
+      "categoria": "Economía",
+      "importancia": 4,
+      "resumen": "La DIAN reportó un recaudo neto de $275,5 billones entre enero y noviembre de 2026, el 101 % de la meta para esos meses, según Portafolio y La FM. En noviembre ingresaron $28 billones frente a una meta de $25,6 billones. La entidad espera cumplir la meta anual en diciembre y reportó ahorros por $367.000 millones y un piloto de inteligencia artificial para fiscalización.",
+      "por_que_importa": "Un recaudo en línea con la meta alivia parcialmente la presión fiscal mientras entra en vigor la Ley de Rescate.",
+      "perspectivas": [
+        {
+          "medio": "Portafolio",
+          "enfoque": "Destaca los resultados contra la evasión y el contrabando."
+        },
+        {
+          "medio": "La FM",
+          "enfoque": "Resalta los ahorros y el uso de inteligencia artificial."
+        }
+      ],
+      "coincidencias": "La cifra de recaudo y el cumplimiento de la meta del periodo.",
+      "diferencias": "Las fuentes no precisan la meta anual completa.",
+      "analisis": "El buen recaudo de 2026 no resuelve el déficit estructural que motivó la Ley de Rescate.",
+      "implicaciones": "Mayor fiscalización con IA: empresas deben reforzar el cumplimiento tributario.",
+      "que_vigilar": "Recaudo de diciembre y metas de 2027 con la nueva ley.",
+      "fuentes": [
+        {
+          "medio": "Portafolio",
+          "titulo": "$275,5 billones: el recaudo que reportó la Dian en 2026 y sus resultados contra la evasión y el contrabando",
+          "url": "https://www.portafolio.co/economia/gobierno/275-5-billones-el-recaudo-que-reporto-la-dian-en-2026-y-sus-resultados-contra-la-evasion-y-el-contrabando-509011"
+        },
+        {
+          "medio": "La FM",
+          "titulo": "Balance DIAN 2026: $275,5 billones en recaudo, $367.000 millones en ahorros y fiscalización con inteligencia artificial",
+          "url": "https://www.lafm.com.co/economia/dian-supero-metas-recaudo-2026-ahorro-367-mil-millones-ia-fiscalizacion-421170"
+        }
+      ]
+    },
+    {
+      "titulo": "Catatumbo: nuevo ataque con drones contra una vivienda en El Tarra deja dos heridos, entre ellos un menor",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "En la madrugada del 24 de diciembre, un ataque con drones contra una vivienda en la vereda La Paz, en El Tarra (Norte de Santander), dejó heridos a una joven y a un menor de edad, según El Tiempo y Semana. Es el más reciente de una serie de ataques con drones en la zona este mes, incluido el del 9 de diciembre, que dejó muertos y heridos. Los responsables no han sido identificados oficialmente.",
+      "por_que_importa": "La persistencia de ataques con drones contra civiles agrava la crisis humanitaria en la frontera.",
+      "perspectivas": [
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Informa el ataque y la hora en que ocurrió."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Destaca que hubo un menor entre los heridos."
+        }
+      ],
+      "coincidencias": "El balance de heridos y el lugar del ataque.",
+      "diferencias": "Ninguna relevante; la autoría no está establecida.",
+      "analisis": "El uso de drones contra viviendas marca una escalada que afecta directamente a la población civil.",
+      "implicaciones": "Restricciones de movilidad y riesgo para operaciones en Norte de Santander.",
+      "que_vigilar": "Respuesta militar y humanitaria del Gobierno.",
+      "fuentes": [
+        {
+          "medio": "El Tiempo",
+          "titulo": "Ataque con drones contra una vivienda de la vereda La Paz, en El Tarra, Norte de Santander, dejó heridos a una joven y a un menor de edad",
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-una-vivienda-de-la-vereda-la-paz-en-el-tarra-norte-de-santander-dejo-heridos-a-una-joven-y-a-un-menor-de-edad-3611864"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Nuevo ataque con drones contra una vivienda en El Tarra dejó dos personas heridas, entre ellas un menor de edad",
+          "url": "https://www.semana.com/nacion/cucuta/articulo/nuevo-ataque-con-drones-contra-una-vivienda-en-el-tarra-dejo-dos-personas-heridas-entre-ellas-un-menor-de-edad/202621/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Rusia ataca Kiev una hora después de que termina la tregua de Navidad",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Rusia lanzó misiles contra Kiev poco después de que expiró la primera tregua de 48 horas, a las 23:01 hora de Kiev del viernes, según NPR y Al Jazeera. Los ataques dejaron al menos un muerto y 13 hospitalizados, y cortaron el agua en buena parte de la ciudad, según CBS. Rusia dijo haber atacado una central térmica que, según Moscú, abastecía al Ejército ucraniano. Moscú rechazó extender la tregua; ambas partes se acusan de violaciones durante la pausa.",
+      "por_que_importa": "Muestra la fragilidad de las treguas y reduce las expectativas de un acuerdo de paz cercano.",
+      "perspectivas": [
+        {
+          "medio": "NPR",
+          "enfoque": "Informa el ataque tras el fin de la tregua."
+        },
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Cita al alcalde Vitali Klitschko."
+        },
+        {
+          "medio": "CBS News",
+          "enfoque": "Destaca el corte de agua en Kiev."
+        }
+      ],
+      "coincidencias": "El ataque inmediato tras la tregua y el rechazo ruso a extenderla.",
+      "diferencias": "Las cifras de violaciones que cada parte atribuye a la otra varían ampliamente.",
+      "analisis": "Las próximas treguas (Año Nuevo y Navidad ortodoxa) serán una nueva prueba.",
+      "implicaciones": "Riesgo persistente para la energía en Europa.",
+      "que_vigilar": "Tregua de Año Nuevo del 31 de diciembre al 2 de enero.",
+      "fuentes": [
+        {
+          "medio": "NPR",
+          "titulo": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+        },
+        {
+          "medio": "CBS News",
+          "titulo": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+        }
+      ]
+    },
+    {
+      "titulo": "Finlandia derriba lo que sería un misil de crucero ruso con explosivos",
+      "categoria": "Europa",
+      "importancia": 4,
+      "resumen": "El presidente de Finlandia, Alexander Stubb, dijo que el objeto derribado el 23 de diciembre por un caza finlandés sobre el centro del país era \"muy probablemente\" un misil de crucero ruso Kh-101 con explosivos, según The Washington Post y Al Jazeera. Stubb dijo que no hay indicios de que fuera deliberado. Finlandia convocó al embajador ruso y la OTAN respaldó a Helsinki. El ministro de Defensa reportó además una posible violación del espacio aéreo por un avión militar ruso.",
+      "por_que_importa": "Sería el primer derribo de un misil de crucero ruso en la región nórdica y báltica desde 2022; eleva la tensión OTAN–Rusia.",
+      "perspectivas": [
+        {
+          "medio": "The Washington Post",
+          "enfoque": "Informa la identificación del objeto como misil."
+        },
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Destaca la convocatoria al embajador ruso."
+        },
+        {
+          "medio": "The Jerusalem Post",
+          "enfoque": "Resalta el respaldo de la OTAN a Finlandia."
+        }
+      ],
+      "coincidencias": "Que el objeto sería un misil ruso y que no hay señal de intención deliberada.",
+      "diferencias": "Los primeros reportes hablaron de una aeronave no tripulada; la identificación final está pendiente.",
+      "analisis": "El incidente aumenta el riesgo de errores de cálculo en el flanco norte de la OTAN.",
+      "implicaciones": "Mayor gasto de defensa en Europa y volatilidad geopolítica.",
+      "que_vigilar": "Resultado de la investigación y respuesta de Moscú.",
+      "fuentes": [
+        {
+          "medio": "The Washington Post",
+          "titulo": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+          "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Finland says it likely shot down an armed Russian cruise missile",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+        },
+        {
+          "medio": "The Jerusalem Post",
+          "titulo": "NATO backs Finland after air force downs suspected Russian cruise missile",
+          "url": "https://www.jpost.com/international/article-919357"
+        }
+      ]
+    },
+    {
+      "titulo": "El papa León XIV pide que la \"paz de Navidad\" se extienda; Irán dice controlar Ormuz",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "En su mensaje de Navidad, el papa León XIV pidió que la paz se extienda en un mundo con guerras en Ucrania, Gaza y Cisjordania, según ABC News (Australia) y Malay Mail. En el Golfo, la Armada de la Guardia Revolucionaria iraní afirmó haber destruido un cuarto vehículo de superficie no tripulado estadounidense y advirtió a la navegación comercial que controla el estrecho de Ormuz, según resúmenes del día; la afirmación no fue verificada. The Times of Israel reportó que medios hutíes denunciaron un ataque saudí contra un buque en un puerto yemení.",
+      "por_que_importa": "La tensión en Ormuz sigue siendo el principal riesgo para el precio del petróleo.",
+      "perspectivas": [
+        {
+          "medio": "ABC News (Australia)",
+          "enfoque": "Recoge el mensaje papal y su mención a los conflictos."
+        },
+        {
+          "medio": "Malay Mail",
+          "enfoque": "Destaca los llamados a la paz en Ucrania, Gaza y Cisjordania."
+        },
+        {
+          "medio": "The Times of Israel",
+          "enfoque": "Informa los incidentes en Yemen."
+        }
+      ],
+      "coincidencias": "Que los conflictos siguen activos en Navidad.",
+      "diferencias": "Las afirmaciones iraníes sobre Ormuz no tienen confirmación independiente.",
+      "analisis": "Sin canal diplomático activo, el riesgo en el Golfo persiste en el cierre del año.",
+      "implicaciones": "El petróleo seguirá sensible a cualquier incidente.",
+      "que_vigilar": "Incidentes en Ormuz durante la reapertura de mercados el lunes.",
+      "fuentes": [
+        {
+          "medio": "ABC News (Australia)",
+          "titulo": "Pope Leo XIV hopes 'peace of Christmas' will spread around the world",
+          "url": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606"
+        },
+        {
+          "medio": "Malay Mail",
+          "titulo": "Pope hopes 'peace of Christmas' will spread around the world amid wars in Ukraine, Gaza and West Bank",
+          "url": "https://www.malaymail.com/news/world/2026/12/25/pope-hopes-peace-of-christmas-will-spread-around-the-world-amid-wars-in-ukraine-gaza-and-west-bank/248394"
+        },
+        {
+          "medio": "The Times of Israel",
+          "titulo": "Dec. 25: Houthi media reports two people killed in Saudi strike on vessel unloading fuel at Yemen port",
+          "url": "https://www.timesofisrael.com/liveblog-december-25-2026/"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Edición de fin de semana festivo: los mercados de EE. UU. estuvieron cerrados el 25 y los precios de la tabla son los últimos disponibles (bolsas al 24 y petróleo al 23). La TRM vigente es $3.386,60 hasta la reapertura del lunes 28. La sanción de la Ley de Rescate despeja incertidumbre fiscal; el riesgo geopolítico en Ucrania y el Golfo sigue alto para el inicio de 2027.",
+  "agenda": [
+    "28 de diciembre: reapertura del mercado cambiario colombiano.",
+    "31 de diciembre a 2 de enero: tregua de Año Nuevo en Ucrania.",
+    "1 de enero de 2027: rigen el nuevo salario mínimo y la Ley de Rescate.",
+    "6 a 8 de enero de 2027: tregua de Navidad ortodoxa en Ucrania.",
+    "Primer semestre de 2027: plazo de seis meses de facultades extraordinarias del presidente.",
+    "10 de julio de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "Edición festiva con baja producción informativa; la sección Colombia y la sección mundo tienen tres temas cada una. Las cifras de impacto fiscal total de la Ley de Rescate citadas por algunos resúmenes no se verificaron y se omiten. El recaudo de la DIAN corresponde a enero-noviembre; la meta anual no está precisada en las fuentes. La autoría del ataque en El Tarra no está establecida. Las cifras de violaciones de la tregua en Ucrania varían entre fuentes. La identificación del objeto derribado en Finlandia es preliminar. Las afirmaciones iraníes sobre Ormuz no tienen confirmación independiente. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3386.6,
+      "variacion_pct": -1.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 25 dic",
+      "fuente": "Superfinanciera (vía Teleantioquia / Colombia.com)"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.65,
+      "variacion_pct": -3.46,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.29,
+      "variacion_pct": -3.62,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7430.93,
+      "variacion_pct": 0.71,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 25187.15,
+      "variacion_pct": 0.63,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50539.15,
+      "variacion_pct": 0.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Decreto 1985 de 2026",
+      "fuente": "Gobierno (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+      "comentario": "Rige desde el 1 de enero de 2027; auxilio de transporte $294.254."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 17,
+    "medios": [
+      {
+        "medio": "Al Jazeera",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "El Colombiano",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Vanguardia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "IFM Noticias",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Portafolio",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La FM",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NPR",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CBS News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Washington Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Jerusalem Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "ABC News (Australia)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Malay Mail",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Times of Israel",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
