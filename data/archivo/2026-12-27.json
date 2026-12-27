@@ -1,0 +1,540 @@
+{
+  "fecha": "2026-12-27",
+  "generado": "2026-12-27T10:39:06.736286Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "El Niño enciende alertas por agua y energía en Colombia; EE. UU. muestra fuerza frente a Cuba mientras Irán reporta más tanqueros incendiados en Ormuz.",
+  "lo_esencial": [
+    "El exministro Amylkar Acosta advierte riesgo de apagón; 20 municipios de Cundinamarca y Boyacá en alerta por agua.",
+    "Entre 687 y 764 lesionados por pólvora en diciembre, según distintos cortes del INS.",
+    "Operación retorno: suspendido el reversible de la vía al Llano y pico y placa regional en Bogotá.",
+    "Un buque de guerra de EE. UU. fue visto frente a Cuba mientras Trump evalúa acción militar.",
+    "Irán dice que cuatro tanqueros se incendiaron por minas cerca de Ormuz.",
+    "Rusia atacó Kiev tras la tregua; Finlandia confirma el derribo de un presunto misil ruso."
+  ],
+  "colombia": [
+    {
+      "titulo": "Exministro Amylkar Acosta advierte riesgo de apagón; El Niño deja municipios en alerta por falta de agua",
+      "categoria": "Energía",
+      "importancia": 5,
+      "resumen": "El exministro de Minas Amylkar Acosta advirtió sobre un posible déficit de energía y cortes de circuitos durante la temporada seca, según Infobae (27 de diciembre). La CAR reporta 20 municipios de Cundinamarca y Boyacá en alerta por abastecimiento de agua; Puerto Salgar, Pulí, Facatativá y Viotá están en calamidad pública, según Infobae. En Boyacá, 59 de 123 municipios están en riesgo alto o muy alto de desabastecimiento, según reportes que citan al Ministerio de Vivienda.",
+      "por_que_importa": "Un déficit de energía o agua afectaría la producción industrial, el comercio y los precios en el primer trimestre de 2027.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Recoge la advertencia de Amylkar Acosta y las alertas de la CAR."
+        },
+        {
+          "medio": "90 Minutos",
+          "enfoque": "Destaca el riesgo para 60 municipios de Boyacá."
+        }
+      ],
+      "coincidencias": "Que El Niño presiona el suministro de agua y energía.",
+      "diferencias": "No hay anuncio oficial de racionamiento; la advertencia de Acosta es su análisis como experto.",
+      "analisis": "El riesgo se concentra entre enero y abril, cuando los embalses alcanzan su nivel más bajo; la generación térmica y el ahorro serán clave.",
+      "implicaciones": "Empresas deben preparar planes de contingencia de energía y agua.",
+      "que_vigilar": "Boletines de XM e Ideam y medidas del Gobierno.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Colombia estaría cerca de un apagón: exministro advierte déficit de energía y alerta por temporada seca",
+          "url": "https://www.infobae.com/colombia/2026/12/27/colombia-estaria-cerca-de-un-apagon-exministro-advierte-deficit-de-energia-y-alerta-por-temporada-seca/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Fenómeno de El Niño pone en alerta a más de 20 municipios de Cundinamarca y Boyacá por falta de agua",
+          "url": "https://www.infobae.com/colombia/2026/12/21/fenomeno-de-el-nino-pone-en-alerta-a-mas-de-20-municipios-de-cundinamarca-y-boyaca-por-falta-de-agua-esto-advirtio-la-car/"
+        },
+        {
+          "medio": "90 Minutos",
+          "titulo": "Fenómeno de El Niño pone en riesgo el suministro de agua en 60 municipios de Boyacá",
+          "url": "https://90minutos.co/colombia/fenomeno-el-nino-riesgo-suministro-agua-boyaca-17-12-2026/"
+        }
+      ]
+    },
+    {
+      "titulo": "Pólvora: entre 687 y 764 lesionados en diciembre, según cortes del INS",
+      "categoria": "Salud",
+      "importancia": 3,
+      "resumen": "Según Infobae, con corte al 25 de diciembre, Colombia acumulaba 764 lesionados por pólvora, de los cuales 227 eran menores; Semana reporta 687 con otro corte del mismo día. Bogotá encabeza los casos, seguida de Antioquia, Tolima y Norte de Santander. La temporada de vigilancia va hasta el 16 de enero de 2027.",
+      "por_que_importa": "Es un indicador de salud pública en la temporada y de la eficacia de las restricciones locales.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Destaca el número de menores afectados."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Presenta el reporte del INS con otro corte."
+        },
+        {
+          "medio": "La FM",
+          "enfoque": "Hace seguimiento diario de las cifras."
+        }
+      ],
+      "coincidencias": "La magnitud del problema y la concentración en Bogotá.",
+      "diferencias": "Las cifras difieren entre medios por los distintos cortes del reporte.",
+      "analisis": "El fin de año, con Año Nuevo, suele concentrar más casos.",
+      "implicaciones": "Empresas con personal en campo deben reforzar campañas de prevención.",
+      "que_vigilar": "Reporte del INS tras el 31 de diciembre.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Colombia registra 764 lesionados por pólvora durante la temporada decembrina; 227 son menores de edad",
+          "url": "https://www.infobae.com/colombia/2026/12/26/colombia-registra-764-lesionados-por-polvora-durante-la-temporada-decembrina-227-son-menores-de-edad/"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "Colombia supera los 600 quemados con pólvora este diciembre: el INS entrega nuevo reporte",
+          "url": "https://www.semana.com/nacion/articulo/colombia-supera-los-600-quemados-con-polvora-este-diciembre-el-ins-entrega-nuevo-reporte/202608/"
+        },
+        {
+          "medio": "La FM",
+          "titulo": "Pólvora deja 687 lesionados en Colombia: estas son las cifras de quemaduras y accidentes",
+          "url": "https://www.lafm.com.co/sociedad/polvora-lesionados-colombia-cifras-quemados-sanciones-heridos-421264"
+        }
+      ]
+    },
+    {
+      "titulo": "Operación retorno: suspenden el reversible de la vía al Llano y rige pico y placa regional en Bogotá",
+      "categoria": "Movilidad",
+      "importancia": 3,
+      "resumen": "Para el retorno del domingo 27, la Policía de Tránsito suspendió el reversible Villavicencio–Bogotá y Bogotá aplica pico y placa regional en nueve corredores de acceso, según Infobae. La TRM que rige este domingo sigue en $3.386,60, según Teleantioquia.",
+      "por_que_importa": "La movilidad en la temporada afecta el transporte de carga y de pasajeros.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Detalla horarios, vías y multas del pico y placa regional."
+        },
+        {
+          "medio": "Teleantioquia",
+          "enfoque": "Informa la TRM vigente del domingo."
+        }
+      ],
+      "coincidencias": "Las medidas de tránsito para el retorno.",
+      "diferencias": "Ninguna relevante.",
+      "analisis": "Las restricciones buscan reducir congestión tras el puente festivo de Navidad.",
+      "implicaciones": "Empresas de transporte deben ajustar horarios de despacho.",
+      "que_vigilar": "Reapertura del mercado cambiario el lunes 28.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Pico y placa regional: horarios, vías y multas para ingresar a Bogotá el domingo 27 de diciembre",
+          "url": "https://www.infobae.com/colombia/2026/12/27/pico-y-placa-regional-horarios-vias-y-multas-para-ingresar-a-bogota-el-domingo-27-de-diciembre/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Suspenden el reversible de la vía al Llano para el retorno del 27 de diciembre",
+          "url": "https://www.infobae.com/colombia/2026/12/26/suspenden-el-reversible-de-la-via-al-llano-para-el-retorno-de-navidad-y-anuncian-cambios-en-la-salida-norte-de-bogota/"
+        },
+        {
+          "medio": "Teleantioquia",
+          "titulo": "Dólar hoy en Colombia: TRM del 27 de diciembre",
+          "url": "https://www.teleantioquia.co/noticias/dolar-hoy-en-colombia-trm-del-27-de-diciembre-636067"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Buque de guerra de EE. UU. frente a Cuba mientras Trump evalúa acción militar",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "El buque USS Hershel \"Woody\" Williams fue filmado el 24 de diciembre cerca de la costa norte de Cuba; el Pentágono habló de \"eventos de entrenamiento\", según NBC News y ABC News. Trump dijo en Nochebuena que \"en las próximas semanas lo resolveremos\" sobre una posible acción. Según medios locales citados por Al Jazeera, el Pentágono intensificó vuelos de vigilancia y prepara el despliegue de marines a Guantánamo.",
+      "por_que_importa": "Una acción militar en el Caribe tendría efectos regionales, incluidos flujos migratorios y riesgos para el comercio y el turismo.",
+      "perspectivas": [
+        {
+          "medio": "NBC News",
+          "enfoque": "Destaca que Trump sopesa una acción militar."
+        },
+        {
+          "medio": "ABC News",
+          "enfoque": "Pone el foco en la creciente tensión."
+        },
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Resume lo que se sabe y las amenazas de Trump."
+        }
+      ],
+      "coincidencias": "La presencia del buque y la retórica de Trump.",
+      "diferencias": "El Pentágono habla de entrenamiento; la prensa recoge temores de una operación.",
+      "analisis": "Colombia rompió relaciones con Cuba este mes, lo que la alinea con la presión de EE. UU.; una escalada tendría repercusiones diplomáticas regionales.",
+      "implicaciones": "Mayor riesgo geopolítico en el Caribe.",
+      "que_vigilar": "Declaraciones de la Casa Blanca y movimientos militares.",
+      "fuentes": [
+        {
+          "medio": "NBC News",
+          "titulo": "U.S. warship spotted near Cuba as Trump weighs military action",
+          "url": "https://nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+        },
+        {
+          "medio": "ABC News",
+          "titulo": "US Navy warship spotted near Cuba amid mounting tensions",
+          "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "US warship seen near Cuba after Trump's latest threat: What we know so far",
+          "url": "https://aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+        }
+      ]
+    },
+    {
+      "titulo": "Irán dice que cuatro tanqueros se incendiaron al chocar con minas cerca de Ormuz",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "El Ejército de Irán afirmó, según la televisión estatal, que cuatro tanqueros se incendiaron tras chocar con minas cerca del estrecho de Ormuz al intentar cruzar por canales no autorizados por Teherán, según Yahoo News. La versión no fue confirmada de forma independiente. El Brent cerró la semana cerca de US$90.",
+      "por_que_importa": "Cada incidente en Ormuz eleva la prima de riesgo del petróleo.",
+      "perspectivas": [
+        {
+          "medio": "Yahoo News",
+          "enfoque": "Recoge la versión de la televisión estatal iraní."
+        },
+        {
+          "medio": "The Times of Israel",
+          "enfoque": "Cubre la jornada en Israel, incluidos disturbios en Tel Aviv."
+        }
+      ],
+      "coincidencias": "La continuidad de los incidentes en Ormuz.",
+      "diferencias": "Las fechas y la autoría de los incidentes varían entre fuentes.",
+      "analisis": "Irán usa la amenaza de minas para presionar contra el bloqueo de EE. UU.",
+      "implicaciones": "Volatilidad del crudo en la reapertura del lunes.",
+      "que_vigilar": "Precio del petróleo el lunes 28.",
+      "fuentes": [
+        {
+          "medio": "Yahoo News",
+          "titulo": "Four tankers catch fire near Strait of Hormuz, Iran's military says",
+          "url": "https://www.yahoo.com/news/world/articles/four-tankers-catch-fire-near-142419583.html"
+        },
+        {
+          "medio": "The Times of Israel",
+          "titulo": "Dec. 26: Right-wing rioters chant anti-Arab slogans, block Tel Aviv roads, clash with cops",
+          "url": "https://www.timesofisrael.com/liveblog-december-26-2026/"
+        }
+      ]
+    },
+    {
+      "titulo": "Rusia ataca Kiev tras la tregua y Finlandia confirma el derribo de un presunto misil ruso",
+      "categoria": "Europa",
+      "importancia": 4,
+      "resumen": "Rusia atacó Kiev con misiles una hora después del fin de la tregua de Navidad, con al menos un muerto y cortes de agua, según NPR y CBS. Finlandia dijo que el objeto derribado el 23 de diciembre era muy probablemente un misil de crucero ruso con explosivos y convocó al embajador ruso, según Al Jazeera. Las próximas treguas en Ucrania son del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+      "por_que_importa": "Eleva la tensión entre la OTAN y Rusia al cierre del año.",
+      "perspectivas": [
+        {
+          "medio": "NPR",
+          "enfoque": "Informa el ataque a Kiev."
+        },
+        {
+          "medio": "CBS News",
+          "enfoque": "Destaca el impacto en el suministro de agua."
+        },
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Cubre la reacción de Finlandia."
+        }
+      ],
+      "coincidencias": "La reanudación de ataques y la tensión en el norte de Europa.",
+      "diferencias": "La identificación del objeto en Finlandia es preliminar.",
+      "analisis": "Las treguas no han reducido la intensidad general de la guerra.",
+      "implicaciones": "Más gasto de defensa en Europa.",
+      "que_vigilar": "Tregua de Año Nuevo.",
+      "fuentes": [
+        {
+          "medio": "NPR",
+          "titulo": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "medio": "CBS News",
+          "titulo": "Russian attacks leave parts of Kyiv without water after Christmas ceasefire ends, mayor says",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Finland says it likely shot down an armed Russian cruise missile",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Edición de domingo: los mercados de EE. UU. no operaron desde el 24 de diciembre, y los precios de la tabla son los últimos disponibles. La TRM vigente es $3.386,60 hasta la reapertura del lunes 28. El riesgo geopolítico (Cuba, Ormuz, Ucrania) y el riesgo energético local por El Niño son los factores a vigilar en la última semana del año.",
+  "agenda": [
+    "28 de diciembre: reapertura de mercados.",
+    "31 de diciembre a 2 de enero: tregua de Año Nuevo en Ucrania.",
+    "1 de enero de 2027: rigen el nuevo salario mínimo y la Ley de Rescate.",
+    "6 a 8 de enero de 2027: tregua de Navidad ortodoxa en Ucrania.",
+    "16 de enero de 2027: cierre de la temporada de vigilancia de lesiones por pólvora.",
+    "10 de julio de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "Edición de domingo festivo con muy baja producción informativa: la sección Colombia y la sección mundo tienen tres temas cada una, y varios se apoyan en notas del 21 al 26 de diciembre. Las cifras de lesionados por pólvora difieren según el corte del reporte. La advertencia sobre un apagón es el análisis de un exministro, no un anuncio oficial. Las afirmaciones iraníes sobre tanqueros no están verificadas. La presencia del buque frente a Cuba es descrita por el Pentágono como entrenamiento. Los mercados repiten los últimos cierres. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3386.6,
+      "variacion_pct": -1.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 25 dic",
+      "fuente": "Superfinanciera (vía Teleantioquia / Colombia.com)"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.65,
+      "variacion_pct": -3.46,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.29,
+      "variacion_pct": -3.62,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7430.93,
+      "variacion_pct": 0.71,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 25187.15,
+      "variacion_pct": 0.63,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50539.15,
+      "variacion_pct": 0.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Decreto 1985 de 2026",
+      "fuente": "Gobierno (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+      "comentario": "Rige desde el 1 de enero de 2027; auxilio de transporte $294.254."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 17,
+    "medios": [
+      {
+        "medio": "Infobae",
+        "articulos": 5,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "90 Minutos",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La FM",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Teleantioquia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "ABC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Times of Israel",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NPR",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CBS News",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
