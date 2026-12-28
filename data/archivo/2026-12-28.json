@@ -1,0 +1,593 @@
+{
+  "fecha": "2026-12-28",
+  "generado": "2026-12-28T10:39:29.666863Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "De la Espriella lanza la reforma del Estado para recortar 40 % la burocracia y desata polémica por el bombardeo de la vía del Naya; EE. UU. propuso a Irán negociar directamente.",
+  "lo_esencial": [
+    "El presidente ordenó una reforma del Estado para reducir 40 % el costo burocrático, con fusión de ministerios y revisión de las CAR.",
+    "El bombardeo a la vía del Naya enfrenta al Gobierno con comunidades indígenas, que denuncian que 10.000 personas quedaron aisladas.",
+    "El mercado cambiario reabre con la TRM en $3.386,60.",
+    "EE. UU. propuso a Irán negociaciones directas a inicios de diciembre; Teherán no ha respondido.",
+    "Crece la tensión entre EE. UU. y Cuba; CARICOM ofrece mediar.",
+    "Asia cae por la ley de chips de EE. UU. y el petróleo sube levemente."
+  ],
+  "colombia": [
+    {
+      "titulo": "De la Espriella ordena reforma del Estado para recortar 40 % el costo de la burocracia",
+      "categoria": "Gobierno",
+      "importancia": 5,
+      "resumen": "Con las facultades extraordinarias de la Ley 2646 de 2026, el presidente ordenó el 26 de diciembre una reforma estructural para reducir en 40 % el costo burocrático, según el Ministerio de Hacienda, El Heraldo y La República. El memorando de 12 directrices contempla fusionar o suprimir ministerios con funciones afines, recortar hasta 70 % los contratos de prestación de servicios, eliminar nóminas paralelas y evaluar el cierre de embajadas y de las CAR, cuyas funciones pasarían al Ministerio de Ambiente, según El Tiempo y Vanguardia. Se creó una Dirección Presidencial de la Reforma del Estado, con el vicepresidente José Manuel Restrepo.",
+      "por_que_importa": "Puede cambiar la estructura del Estado, la contratación pública y la relación de las empresas con las entidades.",
+      "perspectivas": [
+        {
+          "medio": "Ministerio de Hacienda",
+          "enfoque": "Presenta la reforma como parte del ajuste fiscal."
+        },
+        {
+          "medio": "El Tiempo",
+          "enfoque": "Detalla las cartas del Gobierno: menos ministerios, recorte de OPS y revisión de las CAR."
+        },
+        {
+          "medio": "El Espectador",
+          "enfoque": "Recoge el debate sobre la concentración de poder que implican las facultades."
+        },
+        {
+          "medio": "La República",
+          "enfoque": "Destaca la meta del 40 %."
+        }
+      ],
+      "coincidencias": "La meta del 40 % y el plazo de seis meses.",
+      "diferencias": "El Gobierno la presenta como austeridad; críticos citados por la prensa advierten sobre concentración de poder.",
+      "analisis": "No hay aún cifras de ahorro desglosadas ni calendario de fusiones. Los decretos con fuerza de ley deberán expedirse antes de junio de 2027 y podrán ser demandados.",
+      "implicaciones": "Contratistas del Estado y proveedores deben prever recortes en contratos de servicios; las CAR podrían desaparecer o fusionarse.",
+      "que_vigilar": "Primeros decretos de fusión y su revisión judicial.",
+      "fuentes": [
+        {
+          "medio": "Ministerio de Hacienda",
+          "titulo": "Presidente De La Espriella ordena reforma estructural del Estado para reducir en un 40 % el costo de la burocracia",
+          "url": "https://www.minhacienda.gov.co/w/presidente-ordena-reforma-del-estado-burocracia"
+        },
+        {
+          "medio": "El Tiempo",
+          "titulo": "Gobierno De La Espriella destapa sus cartas para el recorte del Estado: menos ministerios, recorte de OPS y revisión de las CAR",
+          "url": "https://www.eltiempo.com/politica/gobierno/gobierno-de-la-espriella-destapa-sus-cartas-para-el-recorte-del-estado-menos-ministerios-recorte-de-ops-y-revision-de-las-car-3612058"
+        },
+        {
+          "medio": "El Espectador",
+          "titulo": "Congreso aprueba las facultades extraordinarias a De la Espriella para recortar el Estado",
+          "url": "https://www.elespectador.com/politica/congreso-aprueba-las-facultades-extraordinarias-a-de-la-espriella-para-recortar-el-estado/"
+        },
+        {
+          "medio": "La República",
+          "titulo": "Abelardo de la Espriella ordena reducir 40% el costo burocrático del Estado",
+          "url": "https://www.larepublica.co/economia/abelardo-de-la-espriella-ordena-reducir-40-el-costo-burocratico-del-estado-4554755"
+        }
+      ]
+    },
+    {
+      "titulo": "Polémica por el bombardeo a la vía del Naya: Gobierno dice que era de disidencias; indígenas afirman que la construyeron ellos",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "El Gobierno bombardeó una vía de unos 14 km entre el norte del Cauca y Jamundí (Valle), que el presidente calificó de \"carretera ilegal\" construida por el frente Jaime Martínez de las disidencias, según El Espectador. El CRIC y la Asociación Sa'th Fxi'nxi Kiwe rechazaron la acción y dijeron que la vía fue construida con aportes y trabajo comunitario; afirman que unas 10.000 personas de 16 comunidades quedaron sin su única salida terrestre, según Infobae y El País. Congresistas de oposición y la Defensoría cuestionaron la medida, según la prensa.",
+      "por_que_importa": "Plantea un debate sobre los límites de las operaciones militares contra infraestructura de uso civil.",
+      "perspectivas": [
+        {
+          "medio": "El Espectador",
+          "enfoque": "Cubre la polémica entre congresistas y la versión de los indígenas."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Destaca el aislamiento denunciado por las comunidades del Alto Naya."
+        },
+        {
+          "medio": "El País (Cali)",
+          "enfoque": "Recoge la denuncia de que la vía fue construida por las comunidades."
+        }
+      ],
+      "coincidencias": "Que la vía fue destruida y que hay disputa sobre su origen.",
+      "diferencias": "El Gobierno atribuye la vía a las disidencias; las comunidades dicen que es suya. No hay verificación independiente.",
+      "analisis": "La operación refleja la estrategia de atacar economías ilícitas, pero el costo humanitario puede generar acciones judiciales y tensión con comunidades indígenas.",
+      "implicaciones": "Riesgo de protestas y bloqueos en el Cauca, una región clave para el corredor del suroccidente.",
+      "que_vigilar": "Respuesta del Gobierno a la Defensoría y posibles acciones judiciales.",
+      "fuentes": [
+        {
+          "medio": "El Espectador",
+          "titulo": "Bombardeo del gobierno De la Espriella a la vía del Naya abrió polémica entre congresistas",
+          "url": "https://www.elespectador.com/politica/bombardeo-del-gobierno-de-la-espriella-a-la-via-del-naya-abrio-polemica-entre-congresistas/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Indígenas del Alto Naya denuncian aislamiento tras bombardeo del Gobierno",
+          "url": "https://www.infobae.com/colombia/2026/12/27/alto-naya-indigenas-denuncian-aislamiento-tras-operativo-que-destruyo-via-de-14-km-atribuida-a-las-disidencias/"
+        },
+        {
+          "medio": "El País (Cali)",
+          "titulo": "Comunidades indígenas del Cauca denuncian que vía bombardeada fue construida por ellos y afectó a 10.000 personas",
+          "url": "https://www.elpais.com.co/colombia/comunidades-indigenas-del-cauca-denuncian-que-via-bombardeada-fue-construida-por-ellos-y-afecto-a-10000-personas-2710.html"
+        }
+      ]
+    },
+    {
+      "titulo": "Reabre el mercado cambiario con la TRM en $3.386,60, la más baja en semanas",
+      "categoria": "Mercados",
+      "importancia": 3,
+      "resumen": "El mercado cambiario reabre hoy con la TRM en $3.386,60, la misma que rige desde el viernes, según Teleantioquia; es $64,30 menos que la del 24 de diciembre. En Asia, las bolsas caen por la ley estadounidense sobre chips y el petróleo sube levemente, según AP.",
+      "por_que_importa": "La tasa de cambio de cierre de año sirve de referencia para balances empresariales.",
+      "perspectivas": [
+        {
+          "medio": "Teleantioquia",
+          "enfoque": "Informa la TRM vigente."
+        },
+        {
+          "medio": "AP (vía WTOP)",
+          "enfoque": "Describe el tono de los mercados globales."
+        }
+      ],
+      "coincidencias": "El nivel bajo del dólar frente a semanas anteriores.",
+      "diferencias": "Ninguna relevante.",
+      "analisis": "Un tono de aversión al riesgo en Asia podría presionar al peso en la reapertura.",
+      "implicaciones": "Importadores pueden cubrir pagos de enero a niveles favorables.",
+      "que_vigilar": "Cierre del dólar hoy y última semana del año.",
+      "fuentes": [
+        {
+          "medio": "Teleantioquia",
+          "titulo": "Dólar hoy en Colombia: TRM del 28 de diciembre",
+          "url": "https://www.teleantioquia.co/noticias/dolar-hoy-en-colombia-trm-del-28-de-diciembre-636114"
+        },
+        {
+          "medio": "AP (vía WTOP)",
+          "titulo": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+          "url": "https://wtop.com/world/2026/12/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "EE. UU. propuso a Irán negociaciones directas; Teherán aún no responde",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Un alto funcionario iraní dijo a Reuters que el vicepresidente JD Vance propuso a inicios de diciembre negociaciones directas para romper el estancamiento y evitar más combates; Teherán no ha respondido, según U.S. News y Al-Monitor. Según Axios, citado por la prensa, la carta también la firmó el secretario del Tesoro, Scott Bessent, y descartaba alivio inmediato de sanciones o del bloqueo a cambio de negociar. Trump dijo que decidirá los próximos pasos en el nuevo año.",
+      "por_que_importa": "Una negociación directa podría reducir el riesgo en Ormuz y el precio del petróleo.",
+      "perspectivas": [
+        {
+          "medio": "U.S. News (Reuters)",
+          "enfoque": "Informa la propuesta según la fuente iraní."
+        },
+        {
+          "medio": "Al-Monitor",
+          "enfoque": "Destaca el contexto del estancamiento diplomático."
+        },
+        {
+          "medio": "Arab News",
+          "enfoque": "Indica que Irán reconoce haber recibido un mensaje."
+        }
+      ],
+      "coincidencias": "Que hubo una propuesta de diálogo directo sin respuesta iraní.",
+      "diferencias": "Las fuentes difieren en el tono de la reacción iraní.",
+      "analisis": "Sin alivio de sanciones sobre la mesa, Irán tiene pocos incentivos inmediatos para aceptar; los ataques en Ormuz siguen siendo su palanca.",
+      "implicaciones": "Una apertura diplomática sería bajista para el crudo; un rechazo mantendría la prima de riesgo.",
+      "que_vigilar": "Respuesta de Teherán y decisiones de Trump en enero.",
+      "fuentes": [
+        {
+          "medio": "U.S. News",
+          "titulo": "US Asked Iran for Direct Talks, Says Senior Iranian Official",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-27/us-asked-iran-for-direct-talks-says-senior-iranian-official"
+        },
+        {
+          "medio": "Al-Monitor",
+          "titulo": "US asked Iran for direct talks, says senior Iranian official",
+          "url": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official"
+        },
+        {
+          "medio": "Arab News",
+          "titulo": "Iran says received message from US regarding direct negotiations",
+          "url": "https://www.arabnews.com/middle-east/iran-says-received-message-from-us-regarding-direct-negotiations-3017976"
+        }
+      ]
+    },
+    {
+      "titulo": "Cuba: legisladores de EE. UU. alertan por posible acción militar; CARICOM ofrece mediar",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Tras los mensajes de Trump sobre una posible acción militar y la presencia de un buque estadounidense cerca de la isla, legisladores de EE. UU. expresaron alarma, según resúmenes del 27 de diciembre. CARICOM se ofreció como \"interlocutor\" y el presidente cubano dijo que su país no es una amenaza para EE. UU. El Pentágono describió la presencia naval como entrenamiento, según NBC News.",
+      "por_que_importa": "Una escalada en el Caribe afectaría la estabilidad regional y podría generar flujos migratorios.",
+      "perspectivas": [
+        {
+          "medio": "NBC News",
+          "enfoque": "Destaca que Trump sopesa una acción militar."
+        },
+        {
+          "medio": "Daily Geopolitical Brief",
+          "enfoque": "Resume la reacción de legisladores y de CARICOM."
+        }
+      ],
+      "coincidencias": "El aumento de la tensión.",
+      "diferencias": "El Pentágono habla de entrenamiento; la prensa recoge temores de una operación.",
+      "analisis": "Colombia, que rompió relaciones con Cuba este mes, quedaría en una posición diplomática alineada con Washington.",
+      "implicaciones": "Mayor riesgo geopolítico regional.",
+      "que_vigilar": "Decisiones de la Casa Blanca en las próximas semanas.",
+      "fuentes": [
+        {
+          "medio": "NBC News",
+          "titulo": "U.S. warship spotted near Cuba as Trump weighs military action",
+          "url": "https://nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
+        },
+        {
+          "medio": "Daily Geopolitical Brief",
+          "titulo": "Daily Geopolitical Brief, 27 December 2026",
+          "url": "https://dailygeopoliticalbrief.substack.com/p/daily-geopolitical-brief-27-december"
+        }
+      ]
+    },
+    {
+      "titulo": "Asia cae por la ley de chips de EE. UU.; el petróleo sube en el inicio de la última semana del año",
+      "categoria": "Mercados",
+      "importancia": 4,
+      "resumen": "El lunes 28, el Kospi cayó hasta 2,1 %, el Hang Seng 1 % y el Nikkei cerca de 0,5 %, arrastrados por acciones de IA y chips tras la ley del Congreso de EE. UU. que restringe ventas a China, según AP. Los futuros del S&P 500 bajaban 0,3 %. El Brent subía 0,3 % a US$88,49 y el WTI a US$81,18.",
+      "por_que_importa": "Un tono negativo global puede presionar el peso en su reapertura.",
+      "perspectivas": [
+        {
+          "medio": "AP (vía WTOP)",
+          "enfoque": "Vincula la caída a las restricciones a chips."
+        },
+        {
+          "medio": "Political.org",
+          "enfoque": "Destaca el impacto en acciones de IA."
+        }
+      ],
+      "coincidencias": "La caída en Asia y el leve alza del crudo.",
+      "diferencias": "Una fuente cita un Brent cercano a US$91, que no coincide con AP.",
+      "analisis": "La ley de chips aún espera la firma de Trump; su destino pesa en los mercados tecnológicos.",
+      "implicaciones": "Volatilidad en la última semana del año.",
+      "que_vigilar": "Apertura de Wall Street y decisión de Trump sobre la ley.",
+      "fuentes": [
+        {
+          "medio": "AP (vía WTOP)",
+          "titulo": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+          "url": "https://wtop.com/world/2026/12/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+        },
+        {
+          "medio": "Political.org",
+          "titulo": "Asian Shares, US Futures Slip as Chip Curbs Hit AI Stocks; Oil Edges Up",
+          "url": "https://political.org/2026/12/27/asian-shares-us-futures-slip-as-chip-curbs-hit-ai-stocks-oil-edges-up"
+        }
+      ]
+    },
+    {
+      "titulo": "Israel: ataque contra el jefe militar de Hezbolá y protestas violentas en Tel Aviv contra el nuevo gobierno",
+      "categoria": "Geopolítica",
+      "importancia": 3,
+      "resumen": "Israel dijo haber atacado al jefe de Estado Mayor militar de Hezbolá en un bombardeo al sur de Beirut, según resúmenes del 27 de diciembre. En Tel Aviv, manifestantes de derecha bloquearon vías y se enfrentaron con la policía en protestas contra el gobierno de Gadi Eisenkot, según The Times of Israel.",
+      "por_que_importa": "La inestabilidad interna israelí y la tensión con Hezbolá añaden riesgo regional.",
+      "perspectivas": [
+        {
+          "medio": "The Times of Israel",
+          "enfoque": "Cubre los disturbios en Tel Aviv."
+        },
+        {
+          "medio": "Profile News",
+          "enfoque": "Resume la situación en Líbano, Irán y Ormuz."
+        }
+      ],
+      "coincidencias": "El aumento de la tensión interna y regional.",
+      "diferencias": "El resultado del ataque contra el jefe de Hezbolá no está confirmado.",
+      "analisis": "El gobierno de minoría de Eisenkot enfrenta presión en las calles y en la frontera norte.",
+      "implicaciones": "Riesgo geopolítico persistente en Medio Oriente.",
+      "que_vigilar": "Respuesta de Hezbolá y estabilidad de la coalición israelí.",
+      "fuentes": [
+        {
+          "medio": "The Times of Israel",
+          "titulo": "Dec. 26: Right-wing rioters chant anti-Arab slogans, block Tel Aviv roads, clash with cops",
+          "url": "https://www.timesofisrael.com/liveblog-december-26-2026/"
+        },
+        {
+          "medio": "Profile News",
+          "titulo": "Daily Report December 27 2026: Lebanon, Iran and Hormuz",
+          "url": "https://www.profilenews.com/en/daily-report-december-27-2026/"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Los mercados retoman la última semana del año con cautela: Asia cae por las restricciones de EE. UU. a chips para China y el petróleo sube levemente. La tabla muestra los últimos cierres de Wall Street (24 de diciembre) y del crudo (23 de diciembre). El peso reabre con la TRM en $3.386,60. La reforma del Estado y la ejecución de la Ley de Rescate serán claves para la percepción fiscal de 2027.",
+  "agenda": [
+    "Hoy, 28 de diciembre: reapertura de mercados en Colombia y EE. UU.",
+    "31 de diciembre a 2 de enero: tregua de Año Nuevo en Ucrania.",
+    "1 de enero de 2027: rigen el nuevo salario mínimo y la Ley de Rescate.",
+    "Enero de 2027: Trump decidirá los próximos pasos en la guerra con Irán, según Reuters.",
+    "Junio de 2027: vencen las facultades extraordinarias para la reforma del Estado.",
+    "10 de julio de 2027: vence la tregua comercial EE. UU.–China."
+  ],
+  "balance_cobertura": "La sección Colombia tiene tres temas; el tema cambiario es de menor peso informativo. No hay cifras oficiales de ahorro desglosadas de la reforma del Estado. El origen de la vía del Naya está en disputa entre el Gobierno y las comunidades, sin verificación independiente. La información sobre Cuba, Israel y Hezbolá se apoya en parte en resúmenes secundarios. Los mercados de la tabla repiten los últimos cierres disponibles; los datos de Asia son de la sesión del lunes. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3386.6,
+      "variacion_pct": -1.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 25 dic",
+      "fuente": "Superfinanciera (vía Teleantioquia / Colombia.com)"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent (feb.)",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 90.65,
+      "variacion_pct": -3.46,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 81.29,
+      "variacion_pct": -3.62,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 23 dic",
+      "fuente": "NewsBreak / BBN Times"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7430.93,
+      "variacion_pct": 0.71,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 25187.15,
+      "variacion_pct": 0.63,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 50539.15,
+      "variacion_pct": 0.86,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 24 dic",
+      "fuente": "AP (vía Yahoo Finance)"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Decreto 1985 de 2026",
+      "fuente": "Gobierno (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+      "comentario": "Rige desde el 1 de enero de 2027; auxilio de transporte $294.254."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 18,
+    "medios": [
+      {
+        "medio": "El Espectador",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "AP (vía WTOP)",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Ministerio de Hacienda",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Tiempo",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "La República",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Infobae",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El País (Cali)",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Teleantioquia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "U.S. News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Al-Monitor",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Arab News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Daily Geopolitical Brief",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Political.org",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "The Times of Israel",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Profile News",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}
