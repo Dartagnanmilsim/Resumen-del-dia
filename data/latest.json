@@ -1,319 +1,389 @@
 {
-  "fecha": "2026-12-29",
-  "generado": "2026-12-29T10:39:16.171014Z",
+  "fecha": "2026-12-30",
+  "generado": "2026-12-30T10:40:28.289401Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "EE. UU. bombardea La Habana y Colombia respalda a Trump mientras la región se divide; Irán rechaza negociar directamente con Washington.",
+  "titular_del_dia": "Colombia y Cuba chocan en la ONU por el ataque de EE. UU., que el Consejo de Seguridad discute sin tomar medidas; desde el 1 de enero rige el IVA a compras internacionales de bajo valor.",
   "lo_esencial": [
-    "EE. UU. atacó instalaciones militares en La Habana; Trump dice que la operación \"no ha terminado\".",
-    "El presidente De la Espriella respaldó el ataque; la oposición y varios gobiernos de la región lo rechazaron.",
-    "La oposición califica de \"masacre laboral\" la reforma del Estado que busca recortar 40 % la burocracia.",
-    "Irán rechazó negociar directamente con EE. UU. mientras sigan las sanciones y el bloqueo.",
-    "Wall Street cayó levemente; la TRM sube a $3.406,91.",
-    "Rusia intensificó ataques en Ucrania tras el fin de la tregua de Navidad."
+    "El embajador Gaona llamó \"infame\" al régimen cubano en la ONU; Cuba respondió que el Gobierno colombiano irá al \"basurero de la historia\".",
+    "El Consejo de Seguridad cerró sin acción su sesión sobre el ataque a La Habana; Guterres lo calificó de violación del derecho internacional.",
+    "Desde el 1 de enero, envíos internacionales de hasta US$200 pagarán IVA del 19 % por la Ley de Rescate.",
+    "El ELN llamó a un \"frente común\" para sacar del poder a De la Espriella en 2027; el Gobierno suma 233 extradiciones.",
+    "Irán condiciona el diálogo; según un funcionario de EE. UU., Trump evalúa reanudar la guerra.",
+    "Rusia y Ucrania canjean 1.400 prisioneros el 30 y 31 de diciembre; Zelenski alerta de un ataque de fin de año."
   ],
   "colombia": [
     {
-      "titulo": "De la Espriella respalda el ataque de EE. UU. contra Cuba; la oposición lo rechaza",
-      "categoria": "Política exterior",
+      "titulo": "Choque Colombia–Cuba en el Consejo de Seguridad de la ONU",
+      "categoria": "Relaciones exteriores",
       "importancia": 5,
-      "resumen": "El presidente De la Espriella celebró en X la operación militar de EE. UU. contra instalaciones en La Habana y pidió a otras democracias sumarse a esa postura, según Bloomberg Línea y Colombia.com. Univision describe a Colombia como uno de los países que respaldaron a Trump, mientras la ONU, México, Brasil, Francia, China y Rusia rechazaron el ataque. En Colombia, el senador Iván Cepeda rechazó la acción, el expresidente Juan Manuel Santos la calificó de \"incursión ilegal\" y el expresidente Gustavo Petro convocó un plantón, según la prensa.",
-      "por_que_importa": "Consolida el alineamiento de Colombia con Washington, con efectos en su relación con vecinos y en foros multilaterales.",
+      "resumen": "En la sesión de emergencia del 29 de diciembre por el ataque de EE. UU. a La Habana, el embajador Mauricio Gaona calificó de \"infame\" al régimen cubano y recordó su acogida a guerrillas como el ELN y las FARC. El representante cubano, Ernesto Soberón, respondió que el Gobierno colombiano irá al \"basurero de la historia\" y negó que Cuba sea una amenaza.",
+      "por_que_importa": "Ubica a Colombia como el aliado regional más visible de Washington en la crisis con Cuba, en un momento en que la mayoría del Consejo criticó el ataque.",
       "perspectivas": [
         {
-          "medio": "Bloomberg Línea",
-          "enfoque": "Recoge la posición presidencial y la reacción de la oposición."
+          "medio": "Semana",
+          "enfoque": "Destaca la dureza de la respuesta cubana: \"Cuba estalla contra Colombia\"."
         },
         {
-          "medio": "Univision",
-          "enfoque": "Contrasta la condena de la ONU con el respaldo colombiano."
+          "medio": "Cambio",
+          "enfoque": "Reconstruye el cruce de intervenciones entre Gaona, Soberón y el embajador de EE. UU., Mike Waltz."
         },
         {
-          "medio": "Colombia.com",
-          "enfoque": "Informa lo que dijo el presidente."
+          "medio": "El Colombiano",
+          "enfoque": "Pone en primer plano la frase de Gaona: un poder que reprime a millones \"es sencillamente una tiranía\"."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Enfatiza el respaldo de Bogotá a la operación de EE. UU. y las críticas históricas de Gaona a La Habana."
         }
       ],
-      "coincidencias": "Que el Gobierno respaldó el ataque y la oposición lo rechazó.",
-      "diferencias": "El Gobierno lo presenta como defensa de la democracia; la oposición y varios gobiernos de la región, como una violación de la soberanía cubana.",
-      "analisis": "La postura refuerza la relación con EE. UU., que acaba de cerrar un acuerdo comercial con Colombia, pero distancia al país de México y Brasil.",
-      "implicaciones": "Posibles tensiones diplomáticas regionales; beneficio potencial en la relación comercial con EE. UU.",
-      "que_vigilar": "Reunión del Consejo de Seguridad de la ONU y reacciones regionales.",
+      "coincidencias": "Todos los medios registran el cruce verbal y la frase cubana sobre el \"basurero de la historia\".",
+      "diferencias": "Difieren en el alcance del apoyo colombiano: Infobae lo describe como defensa explícita del ataque; otras notas lo centran en la crítica al régimen cubano.",
+      "analisis": "El Gobierno De la Espriella convierte la política exterior en extensión de su agenda de seguridad (ELN, narcotráfico). Para sus defensores es coherencia; para sus críticos en la oposición, un alineamiento que aísla a Colombia en la región.",
+      "implicaciones": "Empresas con negocios en Cuba o con exposición a turismo y comercio caribeño deben prever más fricción diplomática. Riesgo bajo para el comercio total, que es marginal.",
+      "que_vigilar": "Si La Habana o Bogotá toman medidas formales sobre relaciones bilaterales; posición de otros gobiernos latinoamericanos.",
       "fuentes": [
         {
-          "medio": "Bloomberg Línea",
-          "titulo": "De la Espriella aplaudió ataque a Cuba e hizo invitación a otros países: oposición también se pronunció",
-          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/ataque-de-estados-unidos-a-cuba-que-dijo-de-la-espriella-y-como-reacciono-la-oposicion-en-colombia/"
+          "medio": "Semana",
+          "titulo": "Cuba estalla contra Colombia en la ONU y lo manda al “basurero de la historia” por defender ataque de EE.UU.",
+          "url": "https://www.semana.com/mundo/articulo/cuba-estalla-contra-colombia-en-la-onu-y-lo-manda-al-basurero-de-la-historia-por-defender-ataque-de-ee-uu/202625/"
         },
         {
-          "medio": "Univision",
-          "titulo": "La reacción mundial al ataque de Estados Unidos contra Cuba: la ONU condena y Colombia respalda a Trump",
-          "url": "https://www.univision.com/noticias/america-latina/la-reaccion-mundial-al-ataque-de-estados-unidos-contra-cuba-la-onu-condena-y-colombia-respalda-a-trump"
+          "medio": "Cambio",
+          "titulo": "Colombia y Cuba chocan en la ONU por el ataque de Estados Unidos: qué dijeron Gaona y Soberón",
+          "url": "https://cambiocolombia.com/internacional/articulo/2026/12/el-basurero-de-la-historia-y-los-dos-asientos-de-washington-asi-fue-el-cruce-entre-colombia-y-cuba-en-la-onu"
         },
         {
-          "medio": "Colombia.com",
-          "titulo": "Qué dijo De la Espriella del ataque de Estados Unidos a Cuba",
-          "url": "https://www.colombia.com/actualidad/internacionales/que-dijo-de-la-espriella-del-ataque-de-estados-unidos-a-cuba-618356"
+          "medio": "El Colombiano",
+          "titulo": "Mauricio Gaona sobre Cuba ante la ONU: “Un poder que reprime la libertad de millones es sencillamente una tiranía”",
+          "url": "https://www.elcolombiano.com/colombia/mauricio-gaona-habla-ante-onu-sobre-cuba-HG45343466"
         },
         {
-          "medio": "CW+",
-          "titulo": "Ataque de Estados Unidos a Cuba: reacciones en Colombia",
-          "url": "https://cwmas.com.co/poder/2026/12/28/ataque-estados-unidos-cuba-reacciones-colombia/"
+          "medio": "Infobae",
+          "titulo": "Mauricio Gaona, embajador de Colombia ante la ONU, lanzó duras críticas contra el régimen cubano",
+          "url": "https://www.infobae.com/colombia/2026/12/29/mauricio-gaona-embajador-de-colombia-ante-la-onu-lanzo-duras-criticas-contra-el-regimen-cubano-el-lugar-de-cuba-en-la-historia-es-el-de-la-infamia/"
         }
       ]
     },
     {
-      "titulo": "Reforma del Estado: la oposición la llama \"masacre laboral\"; el Gobierno insiste en recortar 40 % la burocracia",
-      "categoria": "Gobierno",
+      "titulo": "Ley de Rescate: desde el 1 de enero, IVA del 19 % a compras internacionales de bajo valor",
+      "categoria": "Economía y política fiscal",
+      "importancia": 5,
+      "resumen": "La Ley 2646 de 2026, sancionada el 24 de diciembre, elimina la exclusión de IVA para envíos de hasta US$200 por tráfico postal o entrega rápida desde el 1 de enero de 2027, incluidos los que llegan por casilleros. Infobae reporta además que los CDT no reclamados pasan a alimentar un fondo judicial ya existente.",
+      "por_que_importa": "Es el primer efecto tangible de la reforma para el consumidor y cambia la competencia entre comercio local y plataformas como Temu, Shein y Amazon.",
+      "perspectivas": [
+        {
+          "medio": "El Colombiano",
+          "enfoque": "Lo presenta como un \"golpe\" que arranca en enero, con IVA a compras en línea y celulares."
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "enfoque": "Explica la mecánica del cobro y señala que el Gobierno tiene tres meses para eliminar el arancel de 0 % a envíos desde países sin tratado."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Se centra en el bolsillo del usuario: alzas de precios en plataformas y el cambio sobre CDT no reclamados."
+        },
+        {
+          "medio": "Cambio",
+          "enfoque": "Ordena el calendario de cobros 2027–2029 y advierte que varios alivios llegarán más tarde."
+        }
+      ],
+      "coincidencias": "Coinciden en la fecha de entrada en vigor (1 de enero de 2027) y en el umbral de US$200.",
+      "diferencias": "Algunos medios subrayan el costo para el consumidor; otros, la nivelación de cargas con el comercio formal local. Ninguna fuente consultada detalla plazos para reclamar CDT.",
+      "analisis": "Para el Gobierno la medida corrige una ventaja tributaria de las plataformas extranjeras; gremios del comercio la pedían. Sus críticos advierten un efecto regresivo en consumo de bajo monto.",
+      "implicaciones": "Comercio minorista local gana competitividad relativa; logística de casilleros y courier puede ver menos volumen. Las empresas deben revisar precios y retenciones de enero.",
+      "que_vigilar": "Decreto sobre aranceles de envíos de bajo valor; reglamentación del cobro por las plataformas; texto oficial sobre CDT no reclamados.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Gobierno de Abelardo de la Espriella incluyó cambios para los CDT en la Ley de Rescate: puede perder su dinero si no lo reclama",
+          "url": "https://www.infobae.com/colombia/2026/12/29/gobierno-de-abelardo-de-la-espriella-incluyo-cambios-para-los-cdt-en-la-ley-de-rescate-puede-perder-su-dinero-si-no-lo-reclama/"
+        },
+        {
+          "medio": "El Colombiano",
+          "titulo": "Golpe de la Ley de Rescate arranca en enero con IVA de 19% a compras en línea y celulares",
+          "url": "https://www.elcolombiano.com/negocios/ley-rescate-fiscal-nuevos-impuestos-colombia-2027-FD45136740"
+        },
+        {
+          "medio": "Bloomberg Línea",
+          "titulo": "Compras en Temu y Shein de hasta US$200 pagarían IVA de 19%: cómo se cobraría en cada pedido y desde qué fecha",
+          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/compras-en-temu-y-shein-de-hasta-us200-pagarian-iva-de-19-como-se-cobraria-en-cada-pedido-y-desde-que-fecha/"
+        },
+        {
+          "medio": "Cambio",
+          "titulo": "Ley de Rescate: calendario de impuestos de 2027 a 2029 y fechas en que empieza cada cobro",
+          "url": "https://cambiocolombia.com/economia/articulo/2026/12/asi-es-el-calendario-de-los-impuestos-con-la-ley-de-rescate-los-cobros-tienen-fecha-pero-varios-alivios-tendran-que-esperar"
+        }
+      ]
+    },
+    {
+      "titulo": "ELN llama a un \"frente común\" para sacar del poder a De la Espriella; Gobierno suma 233 extradiciones",
+      "categoria": "Orden público",
       "importancia": 4,
-      "resumen": "El representante Gabriel Becerra, del Pacto Histórico, calificó el anuncio de reforma del Estado como una \"masacre laboral\", según Prensa Latina. Vanguardia resume cinco claves: fusión de ministerios, recorte de hasta 70 % en contratos de prestación de servicios, revisión de las CAR, cierre de embajadas y una dirección presidencial para ejecutarla antes de junio de 2027. Según Razón Pública, el presupuesto de Defensa y Policía crece mientras otros rubros pierden recursos.",
-      "por_que_importa": "Miles de contratistas y empleados públicos podrían verse afectados; cambia el mapa institucional con el que interactúan las empresas.",
+      "resumen": "En su mensaje de Año Nuevo, el ELN convocó a un \"frente de resistencia\" para poner fin al Gobierno en 2027 y advirtió que \"vienen tiempos de represión y guerra\". El mensaje no anuncia tregua ni ofensiva. El mismo día, el presidente informó que firmó 23 extradiciones más, para un total de 233 en 143 días de gobierno.",
+      "por_que_importa": "Confirma que no hay canal de diálogo con el ELN y que la confrontación seguirá en 2027, con riesgos para zonas como el Catatumbo y la infraestructura energética.",
       "perspectivas": [
         {
-          "medio": "Vanguardia",
-          "enfoque": "Explica las cinco claves de la reforma."
+          "medio": "Infobae",
+          "enfoque": "Destaca la frase \"tiempos de represión y guerra\" y, en otra nota, las críticas del jefe del ELN, Antonio García, a las recompensas del Gobierno."
         },
         {
-          "medio": "Prensa Latina",
-          "enfoque": "Recoge la crítica de la oposición."
+          "medio": "Minuto30",
+          "enfoque": "Resalta el llamado a un frente común y describe la posición oficial como de cierre total."
         },
         {
-          "medio": "Razón Pública",
-          "enfoque": "Analiza el giro hacia más fuerza pública y menos inversión social."
+          "medio": "El Universal",
+          "enfoque": "Se enfoca en la cifra de extradiciones como indicador de la línea dura del Gobierno."
         }
       ],
-      "coincidencias": "El alcance de la reforma y su plazo.",
-      "diferencias": "El Gobierno la ve como austeridad necesaria; la oposición, como un golpe al empleo público.",
-      "analisis": "La ejecución por decreto agiliza la reforma, pero abre la puerta a demandas y protestas sindicales.",
-      "implicaciones": "Contratistas del Estado deben prever terminaciones o renegociaciones en 2027.",
-      "que_vigilar": "Primeros decretos y reacción sindical.",
+      "coincidencias": "Todos reportan el llamado a un frente para sacar al presidente en 2027.",
+      "diferencias": "Unos lo leen como amenaza política y militar; otros como señal de debilidad del grupo ante la ofensiva oficial. No se encontró una respuesta oficial textual al mensaje.",
+      "analisis": "La estrategia oficial combina ofensiva militar, recompensas de $4.000–5.000 millones por cabecillas y extradiciones. Sus defensores la ven como recuperación de autoridad; sus críticos advierten riesgo de escalada sin salida negociada.",
+      "implicaciones": "Empresas con operaciones en zonas de presencia del ELN (oleoductos, minería, transporte) deben mantener protocolos de seguridad reforzados en enero.",
+      "que_vigilar": "Ataques a infraestructura en las primeras semanas de 2027; respuesta formal del Gobierno al mensaje.",
       "fuentes": [
         {
-          "medio": "Vanguardia",
-          "titulo": "Cinco claves de la reforma del Estado que puso en marcha De la Espriella",
-          "url": "https://www.vanguardia.com/colombia/2026/12/27/cinco-claves-de-la-reforma-del-estado-que-puso-en-marcha-de-la-espriella/"
+          "medio": "Infobae",
+          "titulo": "En mensaje de Año Nuevo, el ELN planteó un “frente de resistencia” para sacar del poder a Abelardo de la Espriella en 2027",
+          "url": "https://www.infobae.com/colombia/2026/12/29/en-mensaje-de-ano-nuevo-el-eln-planteo-un-frente-de-resistencia-para-sacar-del-poder-a-abelardo-de-la-espriella-en-2027-vienen-tiempos-de-represion-y-guerra/"
         },
         {
-          "medio": "Prensa Latina",
-          "titulo": "Colombia: Califican como masacre laboral aviso de reforma del Estado",
-          "url": "https://www.prensa-latina.cu/2026/12/26/colombia-califican-como-masacre-laboral-aviso-de-reforma-del-estado/"
+          "medio": "Minuto30",
+          "titulo": "ELN llama a un frente común contra De la Espriella en 2027",
+          "url": "https://www.minuto30.com/eln-llama-a-un-frente-comun-de-lucha-para-sacar-del-poder-a-de-la-espriella-en-2027/2466906/"
         },
         {
-          "medio": "Razón Pública",
-          "titulo": "De la Espriella: más fuerza pública, menos Estado e inversión social",
-          "url": "https://razonpublica.com/de-la-espriella-mas-fuerza-publica-menos-estado-e-inversion-social/"
+          "medio": "El Universal",
+          "titulo": "Abelardo de la Espriella firma 23 nuevas extradiciones y eleva la cifra a 233",
+          "url": "https://www.eluniversal.com.co/colombia/2026/12/29/abelardo-de-la-espriella-firma-23-nuevas-extradiciones-y-eleva-la-cifra-a-233/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Antonio García cuestionó las recompensas de De la Espriella contra el ELN",
+          "url": "https://www.infobae.com/colombia/2026/12/29/antonio-garcia-lider-del-eln-cuestiono-las-recompensas-que-ofrecio-abelardo-de-la-espriella-por-los-cabecillas-del-grupo-guerrillero-por-eso-pasa-lo-que-pasa/"
         }
       ]
     },
     {
-      "titulo": "El dólar sube levemente: la TRM de hoy es $3.406,91",
-      "categoria": "Mercados",
+      "titulo": "Salud y recorte del Estado: plan de choque cerca de la meta y sindicatos en alerta",
+      "categoria": "Gobierno",
       "importancia": 3,
-      "resumen": "La TRM para el martes 29 es $3.406,91, $20,31 más que la anterior (0,60 %), según Teleantioquia y Colombia.com. El movimiento ocurre en medio de la tensión por el ataque de EE. UU. a Cuba y de la caída leve de Wall Street.",
-      "por_que_importa": "La tasa de cierre de año es referencia para balances y presupuestos de 2027.",
+      "resumen": "Según Infobae, el Plan de Choque en Salud ha atendido a 1.652.855 personas, pero más de 200.000 pacientes siguen esperando respuesta y la entrega de medicamentos va en 84,82 %. Paralelamente, sindicatos del Ministerio de Educación rechazaron las órdenes de reducción de personal derivadas de la reforma que permite recortar el Estado hasta 40 %.",
+      "por_que_importa": "Salud y empleo público son los dos frentes donde la austeridad del Gobierno toca a más ciudadanos; ambos condicionan la gobernabilidad en 2027.",
       "perspectivas": [
         {
-          "medio": "Teleantioquia",
-          "enfoque": "Informa la TRM y su variación."
+          "medio": "Infobae",
+          "enfoque": "Mide el plan de salud con cifras de avance y destaca el rezago en pacientes y medicamentos."
         },
         {
-          "medio": "Colombia.com",
-          "enfoque": "Reporta la TRM y cotizaciones de casas de cambio."
+          "medio": "Red+ Noticias",
+          "enfoque": "Da voz a los trabajadores del Ministerio de Educación y su consigna \"No aceptaremos\" frente a la ministra Ilva Hoyos."
         }
       ],
-      "coincidencias": "El valor de la TRM.",
-      "diferencias": "Una fuente extranjera publicó la tasa anterior como vigente.",
-      "analisis": "La aversión al riesgo por la crisis de Cuba puede presionar al peso en los últimos días del año.",
-      "implicaciones": "Empresas con pagos en dólares en enero deben revisar coberturas.",
-      "que_vigilar": "Cierre del dólar el 30 y 31 de diciembre.",
+      "coincidencias": "Ambos temas muestran resultados parciales y resistencias a la reestructuración.",
+      "diferencias": "Infobae enfatiza avances con pendientes; Red+ se centra en el conflicto laboral.",
+      "analisis": "El Gobierno defiende el recorte como necesario para la sostenibilidad fiscal; los sindicatos lo califican de despido masivo. La tensión puede trasladarse a paros en enero.",
+      "implicaciones": "Proveedores del sector salud y contratistas del Estado deben anticipar cambios en contratación y pagos.",
+      "que_vigilar": "Decretos de fusión de ministerios y supresión de entidades; balance final del plan de choque.",
       "fuentes": [
         {
-          "medio": "Teleantioquia",
-          "titulo": "Dólar hoy en Colombia: TRM del 29 de diciembre",
-          "url": "https://www.teleantioquia.co/noticias/dolar-hoy-en-colombia-trm-del-29-de-diciembre-636265"
+          "medio": "Infobae",
+          "titulo": "Plan de Choque en Salud del Gobierno De la Espriella se acerca a la meta, pero más de 200.000 pacientes aún esperan respuesta",
+          "url": "https://www.infobae.com/colombia/2026/12/29/plan-de-choque-en-salud-del-gobierno-de-la-espriella-se-acerca-a-la-meta-pero-mas-de-200000-pacientes-aun-esperan-respuesta/"
         },
         {
-          "medio": "Colombia.com",
-          "titulo": "Precio del dólar hoy en Colombia: cotización de este martes 29 de diciembre de 2026",
-          "url": "https://www.colombia.com/actualidad/economia/precio-del-dolar-hoy-en-colombia-martes-29-de-diciembre-de-2026-618480"
+          "medio": "Red+ Noticias",
+          "titulo": "'No aceptaremos': Trabajadores del Ministerio de Educación alzan su voz contra Ilva Hoyos ante nueva realidad en Colombia",
+          "url": "https://redmas.com.co/colombia/no-aceptaremos-trabajadores-del-ministerio-de-educacion-alzan-su-voz-contra-ilva-hoyos-ante-nueva-realidad-en-colombia-20261229-0015.html"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "EE. UU. bombardea instalaciones militares en La Habana; Trump dice que \"no hemos terminado\"",
+      "titulo": "La ONU discute el ataque de EE. UU. a Cuba sin tomar medidas",
       "categoria": "Geopolítica",
       "importancia": 5,
-      "resumen": "Aviones F-35 de EE. UU. atacaron en la madrugada del 28 de diciembre instalaciones militares y un astillero naval en el puerto de La Habana, que Washington vinculó a un programa de drones y misiles, según CBS, NPR y ABC News. Trump dijo que no tenía indicios de que Cuba fuera a atacar, pero que la acumulación de armas era preocupante, y advirtió que \"todas las opciones\" siguen abiertas. Según The Washington Post, La Habana rompió relaciones diplomáticas con EE. UU.; Cuba pidió una reunión urgente del Consejo de Seguridad de la ONU. Es la mayor escalada contra Cuba desde 1961, según la prensa.",
-      "por_que_importa": "Abre un nuevo frente militar en el Caribe con riesgos para la estabilidad regional, la migración y el comercio.",
+      "resumen": "El Consejo de Seguridad cerró el 29 de diciembre su sesión de emergencia, pedida por Cuba, sin adoptar ninguna acción. El secretario general, António Guterres, calificó el ataque al astillero naval de La Habana como \"violación del derecho internacional\". China, Rusia y Francia lo criticaron; EE. UU. lo defendió con apoyo de Colombia. Díaz-Canel lo llamó un ataque \"limitado pero injustificado\" con un herido.",
+      "por_que_importa": "Muestra el aislamiento diplomático de Washington en este tema y fija precedente sobre el uso de la fuerza en el hemisferio.",
       "perspectivas": [
         {
-          "medio": "CBS News",
-          "enfoque": "Describe la operación tras semanas de anticipación."
-        },
-        {
-          "medio": "NPR",
-          "enfoque": "Destaca la advertencia de Trump de que la operación no ha terminado."
+          "medio": "Al Jazeera",
+          "enfoque": "Encuadra el debate en el derecho internacional y el choque entre miembros del Consejo."
         },
         {
           "medio": "The Washington Post",
-          "enfoque": "Informa la ruptura de relaciones por parte de La Habana."
+          "enfoque": "Subraya que aliados y rivales de EE. UU. coincidieron en criticar el ataque."
         },
         {
-          "medio": "ABC News",
-          "enfoque": "Recoge la frase de Trump sobre posibles nuevas acciones."
+          "medio": "NPR",
+          "enfoque": "Pone el foco en la defensa de EE. UU.: según Trump, Cuba acumulaba armas y tecnología que amenazan a su país."
+        },
+        {
+          "medio": "UPI",
+          "enfoque": "Resalta el llamado del Consejo a una solución pacífica."
         }
       ],
-      "coincidencias": "La ocurrencia del ataque y sus objetivos declarados.",
-      "diferencias": "Las cifras de heridos varían; expertos citados por NBC dudan de que los drones cubanos fueran una amenaza seria.",
-      "analisis": "El ataque marca una política de fuerza en el hemisferio; la reacción regional está dividida.",
-      "implicaciones": "Mayor riesgo geopolítico para América Latina; posible volatilidad en mercados regionales.",
-      "que_vigilar": "Consejo de Seguridad de la ONU y eventuales nuevas fases de la operación.",
+      "coincidencias": "Todos coinciden en que no hubo resolución y en la condena de Guterres.",
+      "diferencias": "Medios estadounidenses dan más espacio a la justificación de Washington (programa de drones y misiles); Al Jazeera, a la legalidad.",
+      "analisis": "EE. UU. usa su veto implícito para bloquear cualquier condena. El episodio refuerza la polarización regional entre gobiernos alineados con Trump y los críticos.",
+      "implicaciones": "Riesgo geopolítico en el Caribe; posible impacto en turismo y rutas marítimas. Volatilidad acotada en mercados.",
+      "que_vigilar": "Nuevas acciones militares, sanciones o represalias cubanas; votación en la Asamblea General.",
       "fuentes": [
         {
-          "medio": "CBS News",
-          "titulo": "U.S. military launches strikes against Cuba following weeks of anticipated action",
-          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
-        },
-        {
-          "medio": "NPR",
-          "titulo": "Trump says 'we're not finished' after U.S. strikes Cuba",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+          "medio": "Al Jazeera",
+          "titulo": "UN Security Council members spar over US strike on Cuba, international law",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
         },
         {
           "medio": "The Washington Post",
-          "titulo": "Trump launches U.S. strike on alleged Cuban drone sites, says all 'options' remain available; Havana cuts diplomatic ties",
-          "url": "https://www.washingtonpost.com/national-security/2026/12/28/live-updates-us-strikes-cuban-drone-missile-sites-trump-says/"
+          "titulo": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/29/un-chief-china-russia-condemn-trumps-cuba-strikes-emergency-meeting/"
         },
         {
-          "medio": "ABC News",
-          "titulo": "US strikes Cuba and Trump suggests 'we may go all the way'",
-          "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+          "medio": "NPR",
+          "titulo": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+        },
+        {
+          "medio": "UPI",
+          "titulo": "U.N. Security Council calls for peaceful resolution between U.S., Cuba",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885"
         }
       ]
     },
     {
-      "titulo": "Irán rechaza negociar directamente con EE. UU. mientras sigan las sanciones y el bloqueo",
+      "titulo": "Irán condiciona el diálogo y Trump evalúa reanudar la guerra",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Irán reiteró que una negociación directa con EE. UU. no tiene sentido si no incluye sanciones y el bloqueo. Según un funcionario estadounidense citado por Canal 12 de Israel, Trump considera \"seriamente\" reanudar la guerra, aunque no ha decidido. El Ejército de EE. UU. dijo haber destruido un dron marítimo iraní sospechoso de sembrar minas en Ormuz.",
+      "por_que_importa": "Ormuz es clave para el petróleo; una reanudación del conflicto presionaría al alza el crudo, con efecto directo en ingresos fiscales de Colombia.",
+      "perspectivas": [
+        {
+          "medio": "The Times of Israel",
+          "enfoque": "Prioriza la posibilidad de una nueva ofensiva de EE. UU."
+        },
+        {
+          "medio": "Critical Threats (AEI/ISW)",
+          "enfoque": "Detalla el incidente en Ormuz y la crisis interna iraní: escasez simultánea de electricidad, gas y gasolina."
+        }
+      ],
+      "coincidencias": "Coinciden en que el diálogo está estancado.",
+      "diferencias": "La prensa israelí enfatiza la opción militar; los análisis especializados, la fragilidad económica de Irán.",
+      "analisis": "Teherán busca alivio económico antes de negociar; Washington mantiene presión militar. La falta de canal directo eleva el riesgo de errores de cálculo.",
+      "implicaciones": "Prima de riesgo en petróleo y seguros marítimos. Exportadores de crudo colombianos podrían beneficiarse en precio, con más volatilidad.",
+      "que_vigilar": "Decisión de Trump en enero; nuevos incidentes en Ormuz.",
+      "fuentes": [
+        {
+          "medio": "The Times of Israel",
+          "titulo": "Dec. 29: Trump ‘seriously considering renewing Iran war’ — report",
+          "url": "https://www.timesofisrael.com/liveblog-december-29-2026/"
+        },
+        {
+          "medio": "Critical Threats",
+          "titulo": "Iran Update: December 29, 2026",
+          "url": "https://www.criticalthreats.org/analysis/iran-update-december-29-2026"
+        }
+      ]
+    },
+    {
+      "titulo": "Ucrania: canje de 1.400 prisioneros y alerta por ataque de Año Nuevo",
       "categoria": "Geopolítica",
       "importancia": 4,
-      "resumen": "El portavoz de la Cancillería iraní, Esmaeil Baghaei, dijo que Teherán no negociará si no se incluyen las sanciones y el bloqueo naval, y acusó a Washington de filtrar la propuesta como propaganda, según Iran International y Newsmax. The National informa que la carta de Vance y Bessent proponía contacto directo en pocos días. Trump advirtió que Irán está en \"territorio muy peligroso\".",
-      "por_que_importa": "Sin diálogo, el riesgo de nuevos combates y de interrupciones en Ormuz sigue alto.",
+      "resumen": "Rusia y Ucrania intercambiarán 1.400 prisioneros el 30 y 31 de diciembre, última parte de un acuerdo por 3.400, según el negociador ruso Vladimir Medinsky. Las partes pactaron pausas de 48 horas en Año Nuevo y la Navidad ortodoxa. Zelenski advirtió que Rusia prepara un ataque masivo con misiles antes de la tregua.",
+      "por_que_importa": "Los gestos humanitarios conviven con la escalada militar; la guerra sigue afectando el suministro de energía global.",
       "perspectivas": [
         {
-          "medio": "Iran International",
-          "enfoque": "Informa los términos del rechazo."
+          "medio": "Reuters (vía US News)",
+          "enfoque": "Informa el canje y las treguas como avances concretos."
         },
         {
-          "medio": "The National",
-          "enfoque": "Detalla el contenido de la carta estadounidense."
+          "medio": "Al Jazeera",
+          "enfoque": "Destaca la advertencia de Zelenski sobre unos 70 misiles listos."
         },
         {
-          "medio": "Newsmax",
-          "enfoque": "Recoge la frase iraní de que \"esto no es diplomacia\"."
+          "medio": "Kyiv Post (ISW)",
+          "enfoque": "Reporta que ninguna de las partes avanzó en el terreno el 29 de diciembre."
         }
       ],
-      "coincidencias": "El rechazo iraní a negociar en las condiciones actuales.",
-      "diferencias": "Irán dice que su propuesta previa de siete condiciones sigue vigente; EE. UU. no ofrece alivio inmediato.",
-      "analisis": "Con ambos lados firmes, la escalada en el Golfo podría continuar en 2027.",
-      "implicaciones": "Prima de riesgo sostenida en el petróleo.",
-      "que_vigilar": "Decisión de Trump sobre Irán en enero.",
+      "coincidencias": "Coinciden en el canje y en la continuidad de los ataques con drones.",
+      "diferencias": "Difieren en el conteo de drones de la noche del 28 al 29 (169 frente a 299 según la fuente).",
+      "analisis": "Las treguas cortas no cambian la dinámica de desgaste. El canje se presenta como fruto de la mediación de EE. UU.",
+      "implicaciones": "Persisten riesgos para la infraestructura energética de Rusia y Ucrania, que sostiene precios altos del crudo.",
+      "que_vigilar": "Cumplimiento del canje y de la tregua; posible ataque de fin de año.",
       "fuentes": [
         {
-          "medio": "Iran International",
-          "titulo": "Iran rejects US terms for direct talks, demands end to sanctions and blockade",
-          "url": "https://iranintl.com/en/202612285828"
+          "medio": "US News",
+          "titulo": "Russia, Ukraine to Exchange 1,400 Prisoners of War on December 30 to 31",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-29/russia-ukraine-to-exchange-1-400-prisoners-of-war-on-december-30-to-31"
         },
         {
-          "medio": "The National",
-          "titulo": "Trump's secret letter to Iran: Tehran rejects offer of direct talks to avert renewed war",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/28/trumps-secret-letter-to-iran-tehran-rejects-offer-for-direct-talks-to-avert-renewed-war/"
+          "medio": "Al Jazeera",
+          "titulo": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
         },
         {
-          "medio": "Newsmax",
-          "titulo": "Iran Rejects US Talks: 'This Is Not Diplomacy'",
-          "url": "https://www.newsmax.com/world/globaltalk/iran-talks-diplomacy/2026/12/28/id/1280965"
+          "medio": "Kyiv Post",
+          "titulo": "ISW Russian Offensive Campaign Assessment, December 29, 2026",
+          "url": "https://www.kyivpost.com/post/94199"
         }
       ]
     },
     {
-      "titulo": "Wall Street cae levemente por la crisis de Cuba y la ley de chips",
+      "titulo": "Wall Street cae por tecnología y el Brent cierra bajo US$90",
       "categoria": "Mercados",
       "importancia": 3,
-      "resumen": "El lunes 28 el S&P 500 bajó 0,16 % a 7.418,97, el Dow 0,11 % y el Nasdaq 0,38 %, en una sesión de bajo volumen afectada por el ataque a Cuba y la ley que restringe ventas de chips a China, según Yahoo Finance y Portfolio Terminal. El Brent cerró cerca de US$90,15 y el WTI de US$79,89, según un reporte de mercado.",
-      "por_que_importa": "La aversión al riesgo puede pesar sobre el peso en el cierre del año.",
+      "resumen": "El 29 de diciembre el S&P 500 bajó 0,34 % a 7.393,40, el Nasdaq 0,61 % a 24.936,33 y el Dow 0,05 % a 50.455,94. Los rendimientos de los bonos subieron. El Brent cedió 78 centavos a US$89,37 pese a nuevos temores por ataques a buques en el Golfo, según Nation Thailand.",
+      "por_que_importa": "Cierre de año con tono defensivo; el petróleo sigue cerca de máximos del año (+~50 % en 2026), clave para la balanza colombiana.",
       "perspectivas": [
         {
-          "medio": "Yahoo Finance",
-          "enfoque": "Vincula la caída a Cuba y los chips."
+          "medio": "AP (vía Yahoo Finance)",
+          "enfoque": "Reporta el cierre general a la baja y la subida de rendimientos."
         },
         {
-          "medio": "Portfolio Terminal",
-          "enfoque": "Presenta las cifras de cierre."
+          "medio": "Nation Thailand",
+          "enfoque": "Enfatiza que el Brent cayó pese a los ataques a tanqueros."
+        },
+        {
+          "medio": "Invezz",
+          "enfoque": "Explica por qué el crudo sube en 2026 pese a pronósticos de petróleo más barato en 2027."
         }
       ],
-      "coincidencias": "Caídas moderadas en un mercado de fin de año.",
-      "diferencias": "Algunas fuentes publicaron cifras de sesiones anteriores.",
-      "analisis": "El mercado reaccionó con moderación a la crisis de Cuba; la atención está en 2027 y la Fed.",
-      "implicaciones": "Volatilidad acotada en los últimos días del año.",
-      "que_vigilar": "Cierres del 30 y 31 de diciembre.",
+      "coincidencias": "Coinciden en la caída de bolsas y del crudo en la sesión.",
+      "diferencias": "Las cifras exactas de cierre del crudo difieren entre fuentes.",
+      "analisis": "El mercado sopesa riesgo geopolítico (Cuba, Irán, Ucrania) frente a expectativas de mayor oferta en 2027.",
+      "implicaciones": "Para Colombia, crudo alto sostiene ingresos de Ecopetrol y regalías; un dólar estable cerca de $3.400 ayuda a importadores.",
+      "que_vigilar": "Últimas sesiones del año; vencimiento del contrato de febrero del Brent el 30 de diciembre.",
       "fuentes": [
         {
           "medio": "Yahoo Finance",
-          "titulo": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html"
+          "titulo": "How major US stock indexes fared Tuesday 12/29/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
         },
         {
-          "medio": "Portfolio Terminal",
-          "titulo": "December 28, 2026 Stock Market Close",
-          "url": "https://portfolio-terminal.com/markets/stock-market-close/december-28-2026"
-        }
-      ]
-    },
-    {
-      "titulo": "Ucrania: Rusia lanza una ola de ataques tras la tregua; Kiev golpea una planta de misiles rusa con armas propias",
-      "categoria": "Geopolítica",
-      "importancia": 3,
-      "resumen": "Rusia lanzó ataques en varias regiones de Ucrania tras el fin de la tregua de Navidad, con al menos 13 muertos, según Democracy Now. Ucrania dijo haber atacado una planta rusa de misiles usando por primera vez solo misiles de fabricación propia.",
-      "por_que_importa": "Muestra que las treguas cortas no han reducido la intensidad del conflicto.",
-      "perspectivas": [
-        {
-          "medio": "Democracy Now",
-          "enfoque": "Resume los ataques y la respuesta ucraniana."
+          "medio": "Nation Thailand",
+          "titulo": "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks",
+          "url": "https://www.nationthailand.com/news/world/40075221"
         },
         {
-          "medio": "NPR",
-          "enfoque": "Había informado el ataque a Kiev al fin de la tregua."
-        }
-      ],
-      "coincidencias": "La reanudación de la violencia tras la tregua.",
-      "diferencias": "Las cifras de víctimas varían entre fuentes.",
-      "analisis": "La capacidad ucraniana de producir misiles propios reduce su dependencia de aliados.",
-      "implicaciones": "Riesgo persistente para la energía europea.",
-      "que_vigilar": "Tregua de Año Nuevo (31 de diciembre a 2 de enero).",
-      "fuentes": [
-        {
-          "medio": "Democracy Now",
-          "titulo": "Headlines for December 28, 2026",
-          "url": "https://www.democracynow.org/2026/12/28/headlines"
-        },
-        {
-          "medio": "NPR",
-          "titulo": "Russia hits Kyiv with missiles after Christmas truce ends",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+          "medio": "Invezz",
+          "titulo": "Why oil prices are rising despite forecasts of cheaper crude in 2027",
+          "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
         }
       ]
     }
   ],
-  "lectura_mercados": "Los mercados reaccionaron con moderación al ataque de EE. UU. contra Cuba: Wall Street cayó menos de 0,4 % en una sesión de bajo volumen y el petróleo se mantuvo cerca de US$90 (Brent). La TRM sube a $3.406,91. El rechazo iraní a negociar mantiene la prima de riesgo en el crudo de cara a 2027.",
+  "lectura_mercados": "Wall Street cerró el 29 de diciembre a la baja, arrastrada por tecnología: el Nasdaq perdió 0,61 %. El Brent bajó a US$89,37 pese a la tensión en el Golfo, aunque acumula una fuerte alza en el año. La TRM sube a $3.419,64 (+0,37 %). El riesgo geopolítico (Cuba, Irán, Ucrania) sigue siendo el principal motor de volatilidad para el cierre de año.",
   "agenda": [
-    "Próximos días: reunión de emergencia del Consejo de Seguridad de la ONU sobre Cuba.",
-    "30 de diciembre: plazo legal para el decreto del salario mínimo (ya expedido).",
-    "31 de diciembre a 2 de enero: tregua de Año Nuevo en Ucrania.",
-    "1 de enero de 2027: rigen el nuevo salario mínimo y la Ley de Rescate.",
+    "30 y 31 de diciembre: canje de 1.400 prisioneros entre Rusia y Ucrania.",
+    "31 de diciembre: último día hábil del año en mercados.",
+    "1 de enero de 2027: rigen el nuevo salario mínimo, el IVA a compras internacionales de bajo valor y la Ley de Rescate.",
     "Enero de 2027: Trump decidirá los próximos pasos con Irán.",
+    "Marzo de 2027: plazo de tres meses para que el Gobierno decida sobre aranceles a envíos de bajo valor.",
     "Junio de 2027: vencen las facultades extraordinarias para la reforma del Estado."
   ],
-  "balance_cobertura": "La sección Colombia tiene tres temas. No se encontró un comunicado de la Cancillería colombiana sobre el ataque a Cuba; la postura proviene de publicaciones del presidente en redes, según la prensa. Las cifras de heridos en Cuba varían entre fuentes. Expertos citados por NBC cuestionan que los drones cubanos fueran una amenaza seria. Los cierres del petróleo del 28 de diciembre provienen de un solo reporte, por lo que no se calcula su variación. Las cifras de víctimas en Ucrania varían. No se encontraron cierres confiables de oro, café ni COLCAP.",
+  "balance_cobertura": "Se confirmaron 4 temas por sección con notas del 29 de diciembre. La cobertura colombiana del choque con Cuba en la ONU varía en el tono: Semana y Cambio enfatizan la réplica cubana; El Colombiano e Infobae, el discurso de Gaona. Una nota afirma que hubo ruptura de relaciones entre Colombia y Cuba, pero no se pudo confirmar con una segunda fuente y se dejó fuera; tampoco se confirmó con varias fuentes que Cuba rompió relaciones con EE. UU. No se halló una respuesta oficial textual al mensaje del ELN. Sobre crudo: el Brent de Nation Thailand (89,37) no coincide con el de Investing (88,80); el WTI aparece en 78,93 y 78,72 según la fuente, por lo que su variación se deja en blanco. El cambio sobre reglas de traslado a Colpensiones solo apareció en un boletín y no se incluyó. No se actualizaron oro, café ni COLCAP por falta de fuentes fechadas confiables. Los datos macro se mantienen respecto a la edición anterior.",
   "mercados": [
     {
       "id": "trm",
@@ -321,10 +391,10 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3406.91,
-      "variacion_pct": 0.6,
+      "valor": 3419.64,
+      "variacion_pct": 0.37,
       "variacion_mes_pct": null,
-      "vigencia": "Vigente 29 dic",
+      "vigencia": "Vigente 30 dic",
       "fuente": "Superfinanciera (vía Teleantioquia)"
     },
     {
@@ -333,11 +403,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 90.15,
-      "variacion_pct": null,
+      "valor": 89.37,
+      "variacion_pct": -0.87,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 28 dic",
-      "fuente": "Reporte de mercado (una sola fuente)"
+      "vigencia": "Cierre 29 dic",
+      "fuente": "Nation Thailand"
     },
     {
       "id": "wti",
@@ -345,11 +415,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 79.89,
+      "valor": 78.93,
       "variacion_pct": null,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 28 dic",
-      "fuente": "Reporte de mercado (una sola fuente)"
+      "vigencia": "Cierre 29 dic",
+      "fuente": "Nation Thailand (cifras discrepantes)"
     },
     {
       "id": "sp500",
@@ -357,11 +427,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 7418.97,
-      "variacion_pct": -0.16,
+      "valor": 7393.4,
+      "variacion_pct": -0.34,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 28 dic",
-      "fuente": "Portfolio Terminal / Yahoo Finance"
+      "vigencia": "Cierre 29 dic",
+      "fuente": "AP vía Yahoo Finance"
     },
     {
       "id": "nasdaq",
@@ -369,11 +439,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 25090.63,
-      "variacion_pct": -0.38,
+      "valor": 24936.33,
+      "variacion_pct": -0.61,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 28 dic",
-      "fuente": "Portfolio Terminal / Yahoo Finance"
+      "vigencia": "Cierre 29 dic",
+      "fuente": "AP vía Yahoo Finance"
     },
     {
       "id": "dow",
@@ -381,11 +451,11 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 50481.92,
-      "variacion_pct": -0.11,
+      "valor": 50455.94,
+      "variacion_pct": -0.05,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 28 dic",
-      "fuente": "Portfolio Terminal / Yahoo Finance"
+      "vigencia": "Cierre 29 dic",
+      "fuente": "AP vía Yahoo Finance"
     }
   ],
   "macro": [
@@ -519,16 +589,31 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 20,
+    "total_articulos": 26,
     "medios": [
       {
-        "medio": "Colombia.com",
+        "medio": "Infobae",
+        "articulos": 5,
+        "ok": true
+      },
+      {
+        "medio": "Cambio",
         "articulos": 2,
         "ok": true
       },
       {
-        "medio": "NPR",
+        "medio": "El Colombiano",
         "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 1,
         "ok": true
       },
       {
@@ -537,37 +622,17 @@
         "ok": true
       },
       {
-        "medio": "Univision",
+        "medio": "Minuto30",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "CW+",
+        "medio": "El Universal",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Vanguardia",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Prensa Latina",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Razón Pública",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Teleantioquia",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "CBS News",
+        "medio": "Red+ Noticias",
         "articulos": 1,
         "ok": true
       },
@@ -577,22 +642,32 @@
         "ok": true
       },
       {
-        "medio": "ABC News",
+        "medio": "NPR",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Iran International",
+        "medio": "UPI",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "The National",
+        "medio": "The Times of Israel",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Newsmax",
+        "medio": "Critical Threats",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "US News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Kyiv Post",
         "articulos": 1,
         "ok": true
       },
@@ -602,12 +677,12 @@
         "ok": true
       },
       {
-        "medio": "Portfolio Terminal",
+        "medio": "Nation Thailand",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Democracy Now",
+        "medio": "Invezz",
         "articulos": 1,
         "ok": true
       }
