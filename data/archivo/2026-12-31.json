@@ -1,0 +1,652 @@
+{
+  "fecha": "2026-12-31",
+  "generado": "2026-12-31T10:39:48.442277Z",
+  "modelo": null,
+  "demo": false,
+  "titular_del_dia": "La Fed anticipa más alzas de tasas y el dólar cierra el año en $3.466 en Colombia, mientras la Ley de Rescate enfrenta nuevas demandas y crece la tensión en Ormuz.",
+  "lo_esencial": [
+    "La TRM de fin de año es $3.466,66 (+1,4 %) y rige hasta el 4 de enero.",
+    "Las actas de la Fed muestran que casi todos sus miembros ven apropiadas nuevas alzas de tasas; Wall Street y el petróleo cayeron.",
+    "Nuevas demandas buscan tumbar las facultades del presidente para reformar el Estado y el traslado de CDT no reclamados.",
+    "MinDefensa reporta caída de 50 % en hurtos y de 1,3 % en homicidios en 133 días; otros delitos aumentaron, según la prensa.",
+    "Trump evalúa reanudar ataques a Irán mientras tanqueros chocan con minas cerca de Ormuz.",
+    "Cuba descarta negociar con EE. UU.; Rusia y Ucrania canjean prisioneros y entran en tregua de Año Nuevo."
+  ],
+  "colombia": [
+    {
+      "titulo": "El dólar cierra 2026 al alza: TRM de $3.466,66 para fin de año",
+      "categoria": "Economía",
+      "importancia": 5,
+      "resumen": "El dólar subió con fuerza el 30 de diciembre: según Semana y RCN se negoció en promedio a $3.466,43, $46,79 más que la TRM del día, con máximo de $3.495. La TRM del 31 de diciembre quedó en $3.466,66 y rige hasta el lunes 4 de enero por el festivo de Año Nuevo.",
+      "por_que_importa": "Es la tasa de cierre de año: la usan empresas y personas para valorar activos y pasivos en dólares en estados financieros y declaraciones tributarias.",
+      "perspectivas": [
+        {
+          "medio": "Semana",
+          "enfoque": "Destaca que la divisa está \"más cara\" en la última jornada del año."
+        },
+        {
+          "medio": "Noticias RCN",
+          "enfoque": "Habla de una \"fuerte subida\" sorpresiva antes de finalizar 2026 y detalla máximos y mínimos."
+        },
+        {
+          "medio": "Teleantioquia",
+          "enfoque": "Informa la TRM oficial del 31 de diciembre con fines prácticos."
+        }
+      ],
+      "coincidencias": "Coinciden en el promedio de $3.466,43 y en el alza cercana a $47.",
+      "diferencias": "Las cifras de cierre varían entre fuentes ($3.459 a $3.470) según la métrica (promedio o último precio).",
+      "analisis": "El alza coincide con un dólar global más firme tras las actas hawkish de la Fed y la caída del petróleo, dos factores que suelen presionar al peso. Las notas consultadas no atribuyen el movimiento a una causa única.",
+      "implicaciones": "Importadores enfrentan un costo mayor en enero; la TRM del 31 de diciembre afecta el ajuste por diferencia en cambio en balances de 2026.",
+      "que_vigilar": "Apertura del lunes 4 de enero; petróleo y tono de la Fed.",
+      "fuentes": [
+        {
+          "medio": "Semana",
+          "titulo": "Así cerró el precio del dólar hoy, 30 de diciembre: la moneda estadounidense está más cara",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/asi-cerro-el-precio-del-dolar-hoy-30-de-diciembre-la-moneda-estadounidense-esta-mas-cara/202616/"
+        },
+        {
+          "medio": "Noticias RCN",
+          "titulo": "Dólar sorprendió con fuerte subida en Colombia antes de finalizar 2026: así cerró hoy",
+          "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-hoy-30-de-diciembre-asi-cerro-1096305"
+        },
+        {
+          "medio": "Teleantioquia",
+          "titulo": "Dólar hoy en Colombia: TRM del 31 de diciembre",
+          "url": "https://www.teleantioquia.co/noticias/dolar-hoy-en-colombia-trm-del-31-de-diciembre-636499"
+        }
+      ]
+    },
+    {
+      "titulo": "Nuevas demandas contra la Ley de Rescate: facultades para recortar el Estado y CDT no reclamados",
+      "categoria": "Política fiscal",
+      "importancia": 5,
+      "resumen": "La congresista Laura Daniela Beltrán y el activista Alejo Vergel anunciaron una demanda contra el artículo 7 de la Ley 2646 de 2026, que da facultades al presidente para suprimir y fusionar entidades; piden suspenderlo provisionalmente. El activista Jerome Sanabria prepara otra contra el artículo que traslada los CDT no reclamados por más de tres años, por considerar que vulnera la propiedad privada.",
+      "por_que_importa": "Las facultades del artículo 7 son la base de la reforma que busca bajar 40 % el costo de la burocracia; si la Corte las suspende, el plan se frena.",
+      "perspectivas": [
+        {
+          "medio": "Infobae",
+          "enfoque": "Presenta la demanda como iniciativa de la oposición para tumbar las facultades de recorte de cargos."
+        },
+        {
+          "medio": "Minuto30",
+          "enfoque": "Detalla el contenido jurídico de la demanda y la solicitud de suspensión provisional."
+        },
+        {
+          "medio": "Infobae (CDT)",
+          "enfoque": "Enfoca la demanda sobre CDT como defensa de la propiedad de los ahorradores."
+        }
+      ],
+      "coincidencias": "Coinciden en que son anuncios o radicaciones recientes y que la Corte no se ha pronunciado.",
+      "diferencias": "Infobae enmarca las demandas en la confrontación con la oposición; Minuto30 se centra en los argumentos jurídicos.",
+      "analisis": "El Gobierno sostiene que la reforma del Estado es necesaria para la sostenibilidad fiscal; los demandantes alegan que las facultades son excesivas. La decisión dependerá de la Corte, que suele tardar meses.",
+      "implicaciones": "Contratistas y proveedores del Estado deben prever incertidumbre en la reestructuración. Bancos deben revisar sus procesos sobre CDT inactivos.",
+      "que_vigilar": "Admisión de las demandas y eventual decisión sobre suspensión provisional; primeros decretos de fusión.",
+      "fuentes": [
+        {
+          "medio": "Infobae",
+          "titulo": "Oposición anunció nueva demanda contra la Ley de Rescate de Abelardo de la Espriella: buscan tumbar artículo que le dio facultades al presidente para recorte de cargos públicos",
+          "url": "https://www.infobae.com/colombia/2026/12/30/oposicion-anuncio-nueva-demanda-contra-la-ley-de-rescate-de-abelardo-de-la-espriella-buscan-tumbar-articulo-que-le-dio-facultades-al-presidente-para-recorte-de-cargos-publicos/"
+        },
+        {
+          "medio": "Minuto30",
+          "titulo": "Nueva demanda contra la Ley de Rescate: quieren tumbar las facultades para recortar cargos",
+          "url": "https://www.minuto30.com/demanda-ley-de-rescate-articulo-7-facultades-recorte-cargos/2467220/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Jerome Sanabria prepara demanda contra artículo de la Ley de Rescate Económico que ordena trasladar los CDT no reclamados",
+          "url": "https://www.infobae.com/colombia/2026/12/31/jerome-sanabria-prepara-demanda-contra-articulo-de-la-ley-de-rescate-economico-que-ordena-trasladar-los-cdt-no-reclamados/"
+        }
+      ]
+    },
+    {
+      "titulo": "Balance de seguridad de 133 días: caen hurtos y homicidios, suben otros delitos",
+      "categoria": "Orden público",
+      "importancia": 4,
+      "resumen": "El Ministerio de Defensa comparó el periodo del 7 de agosto al 17 de diciembre de 2026 con el mismo lapso de 2022. Los homicidios pasaron de 4.978 a 4.913 (−1,3 %) y el hurto a personas cayó 50 %. Reporta 283 toneladas de cocaína incautadas y 228 integrantes de grupos armados muertos en operaciones. Según IFM Noticias e Infobae, otros delitos como secuestro, terrorismo y ataques a la Fuerza Pública aumentaron.",
+      "por_que_importa": "La seguridad es la bandera del Gobierno; los datos definen el debate político de 2027 y el riesgo operativo para empresas en regiones.",
+      "perspectivas": [
+        {
+          "medio": "El Espectador",
+          "enfoque": "Destaca que el Gobierno compara sus cifras con el mandato de Petro."
+        },
+        {
+          "medio": "Infobae",
+          "enfoque": "Equilibra el anuncio: bajan homicidios y masacres, pero otros delitos \"se dispararon\"."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Pone el foco en las 228 bajas de integrantes de grupos armados."
+        },
+        {
+          "medio": "Minuto30",
+          "enfoque": "Resalta la cifra absoluta de homicidios (4.913) y la incautación de cocaína."
+        }
+      ],
+      "coincidencias": "Coinciden en la caída del 50 % en hurto a personas y en el periodo comparado.",
+      "diferencias": "Difieren en el énfasis: logros operativos frente a aumento de secuestro y terrorismo. Las cifras de masacres varían entre fuentes.",
+      "analisis": "La comparación con 2022 (primer año del gobierno anterior) es una elección del Ministerio. Semana señala que las cifras deberán contrastarse con registros forenses y judiciales.",
+      "implicaciones": "Las empresas con operaciones rurales deben seguir de cerca secuestro y extorsión, que no muestran mejora en las notas consultadas.",
+      "que_vigilar": "Cifras oficiales de cierre de año de Medicina Legal y la Policía.",
+      "fuentes": [
+        {
+          "medio": "El Espectador",
+          "titulo": "Gobierno De la Espriella asegura que mejoró cifras de seguridad frente al mandato de Petro",
+          "url": "https://www.elespectador.com/judicial/gobierno-de-la-espriella-asegura-que-mejoro-cifras-de-seguridad-frente-al-mandato-de-petro/"
+        },
+        {
+          "medio": "Infobae",
+          "titulo": "Gobierno de Abelardo de la Espriella anunció que redujo homicidios y masacres en sus primeros cinco meses, pero otros delitos se dispararon",
+          "url": "https://www.infobae.com/colombia/2026/12/30/gobierno-de-abelardo-de-la-espriella-anuncio-que-redujo-homicidios-y-masacres-en-sus-primeros-cinco-meses-pero-otros-delitos-se-dispararon/"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "MinDefensa reportó 228 bajas de integrantes de grupos al margen de la ley: este es el informe completo",
+          "url": "https://www.semana.com/nacion/articulo/mindefensa-reporto-228-bajas-de-integrantes-de-grupos-al-margen-de-la-ley-este-es-el-informe-completo/202614/"
+        },
+        {
+          "medio": "Minuto30",
+          "titulo": "Balance de seguridad de los 133 días: 4.913 homicidios y 283 toneladas de cocaína",
+          "url": "https://www.minuto30.com/balance-seguridad-133-dias-gobierno-de-la-espriella/2467240/"
+        }
+      ]
+    }
+  ],
+  "mundo": [
+    {
+      "titulo": "Actas de la Fed: casi todos ven más alzas de tasas; caen bolsas y petróleo",
+      "categoria": "Mercados y política monetaria",
+      "importancia": 5,
+      "resumen": "Las actas de la reunión del 8–9 de diciembre, publicadas el 30, muestran que \"casi todos\" los participantes consideran apropiadas nuevas alzas y ven riesgos de inflación al alza; algunos no descartan subidas mayores a un cuarto de punto. El S&P 500 cayó 0,84 % y el Dow cerca de 1 %. El petróleo bajó cerca de 3 % por un aumento inesperado de 5 millones de barriles en inventarios de EE. UU.",
+      "por_que_importa": "Tasas más altas en EE. UU. encarecen el crédito externo y presionan al peso colombiano; el crudo más barato reduce ingresos petroleros.",
+      "perspectivas": [
+        {
+          "medio": "CNBC",
+          "enfoque": "Subraya que algunos funcionarios están abiertos a alzas más grandes."
+        },
+        {
+          "medio": "CoinDesk",
+          "enfoque": "Describe una Fed \"en modo halcón total\" y el Nasdaq en mínimos de la sesión."
+        },
+        {
+          "medio": "AP (vía Yahoo Finance)",
+          "enfoque": "Reporta la venta generalizada liderada por tecnología."
+        },
+        {
+          "medio": "CNBC (petróleo)",
+          "enfoque": "Atribuye la caída del crudo a los inventarios, pese a los ataques a buques en Oriente Medio."
+        }
+      ],
+      "coincidencias": "Coinciden en el tono restrictivo de las actas y en la caída de los mercados.",
+      "diferencias": "Hay reportes distintos sobre el efecto en los bonos: uno señala alzas en el rendimiento a 30 años; otro, leves caídas.",
+      "analisis": "El mercado asigna alta probabilidad a una nueva alza en la reunión del 26–27 de enero, según el FedWatch de CME citado por la prensa. El ciclo alcista choca con un año de crudo alto.",
+      "implicaciones": "Empresas con deuda en dólares deben revisar coberturas; el diferencial de tasas con Colombia se estrecharía si la Fed sube y BanRep mantiene.",
+      "que_vigilar": "Reunión de la Fed del 26–27 de enero; datos de inflación de diciembre.",
+      "fuentes": [
+        {
+          "medio": "CNBC",
+          "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        },
+        {
+          "medio": "CoinDesk",
+          "titulo": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+          "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+        },
+        {
+          "medio": "Yahoo Finance",
+          "titulo": "How major US stock indexes fared Wednesday 12/30/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Oil down 3% as U.S. inventories rise, prices still up sharply for year",
+          "url": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html"
+        }
+      ]
+    },
+    {
+      "titulo": "Irán: minas en Ormuz y Trump evalúa reanudar ataques",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Trump se reunió con su equipo de seguridad nacional en Mar-a-Lago para evaluar si reanuda operaciones de combate, según Al Jazeera; a la fecha de los reportes no había decidido. El canciller Araghchi dijo que Irán está \"más listo que nunca\" para la guerra. La Guardia Revolucionaria afirmó que tanqueros que usaban rutas no autorizadas chocaron con minas cerca de Ormuz; el número de buques varía entre reportes.",
+      "por_que_importa": "Una reanudación del conflicto en Ormuz es el principal riesgo al alza para el petróleo en 2027.",
+      "perspectivas": [
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Cubre en vivo los incendios de tanqueros y la respuesta desafiante de Araghchi."
+        },
+        {
+          "medio": "Liveuamap (Radio del Ejército israelí)",
+          "enfoque": "Reporta que el ejército de Israel está en alerta por una posible decisión de Trump."
+        }
+      ],
+      "coincidencias": "Coinciden en que no hay negociación seria en curso.",
+      "diferencias": "El conteo de tanqueros afectados difiere entre fuentes (tres o siete).",
+      "analisis": "Teherán exige levantar sanciones y bloqueo antes de dialogar; Washington combina presión militar y canales indirectos. El rial superó los 3 millones por dólar en el mercado libre, según reportes.",
+      "implicaciones": "Prima de riesgo en fletes y seguros marítimos; el crudo podría revertir rápido la caída del 30 de diciembre.",
+      "que_vigilar": "Decisión de Trump; tráfico de tanqueros en Ormuz.",
+      "fuentes": [
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+        },
+        {
+          "medio": "Liveuamap",
+          "titulo": "The Israeli military is on alert for a possible decision by President Trump to launch strikes against Iran",
+          "url": "https://iran.liveuamap.com/en/2026/30-december-21-the-israeli-military-is-on-alert-for-a-possible"
+        }
+      ]
+    },
+    {
+      "titulo": "Cuba: sin negociación con EE. UU. y calma tensa en La Habana",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Un viceministro cubano dijo que no hay negociaciones con Washington tras los ataques del 28 de diciembre. Trump advirtió que su paciencia con la \"dictadura cubana\" no es ilimitada y que cualquier acción ofensiva tendría una respuesta más severa. Según Fox News, Cuba suspendió los vuelos de deportación y EE. UU. pidió a sus ciudadanos en la isla quedarse en casa y considerar salir.",
+      "por_que_importa": "La crisis se prolonga al nuevo año, con efectos en migración, turismo y en la relación de EE. UU. con América Latina.",
+      "perspectivas": [
+        {
+          "medio": "CNN",
+          "enfoque": "Destaca la negativa cubana a negociar."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Enfatiza la advertencia de Trump y la condena del secretario general de la ONU."
+        },
+        {
+          "medio": "Fox News",
+          "enfoque": "Se enfoca en las amenazas de resistencia de Cuba y la suspensión de vuelos de deportación."
+        },
+        {
+          "medio": "PBS",
+          "enfoque": "Describe la creciente crítica internacional y la calma tensa en La Habana."
+        },
+        {
+          "medio": "NBC News",
+          "enfoque": "Recoge que funcionarios consultados por la cadena consideran que los objetivos representaban poca amenaza para EE. UU."
+        }
+      ],
+      "coincidencias": "Coinciden en que no hay diálogo y en que Trump mantiene su decisión.",
+      "diferencias": "Los medios de EE. UU. difieren en el peso que dan a la justificación oficial: NBC recoge dudas de funcionarios; Fox enfatiza la postura desafiante de La Habana.",
+      "analisis": "Washington apuesta por la presión militar para forzar concesiones; La Habana busca respaldo internacional. El Papa pidió diálogo, según PBS.",
+      "implicaciones": "Aerolíneas y turismo en el Caribe enfrentan incertidumbre; posible presión migratoria regional.",
+      "que_vigilar": "Respuesta de La Habana a los \"términos\" de EE. UU. entregados por Rubio; nuevas acciones militares.",
+      "fuentes": [
+        {
+          "medio": "CNN",
+          "titulo": "Cuban diplomat says there is ‘no negotiation’ with the US after Havana strikes",
+          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+        },
+        {
+          "medio": "Fox News",
+          "titulo": "Cuba threatens resistance against US military action, halts deportation flights",
+          "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
+        },
+        {
+          "medio": "PBS",
+          "titulo": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+          "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
+        },
+        {
+          "medio": "NBC News",
+          "titulo": "Trump ‘did his duty’ with Cuba strike, U.S. ambassador tells U.N.",
+          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+        }
+      ]
+    },
+    {
+      "titulo": "Rusia y Ucrania canjean prisioneros y entran en tregua de Año Nuevo",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Rusia y Ucrania intercambiaron 350 prisioneros por lado el 30 de diciembre en Bielorrusia, con mediación de EE. UU. y Emiratos, según el Ministerio de Defensa ruso. Ambas partes entraron en una tregua de dos días por Año Nuevo y prevén completar el canje. Los bombardeos continuaron hasta poco antes, con acusaciones mutuas de violar treguas previas.",
+      "por_que_importa": "Las pausas y canjes son señales de un proceso de negociación vivo, aunque frágil; el resultado incide en energía y granos.",
+      "perspectivas": [
+        {
+          "medio": "Washington Post (AP)",
+          "enfoque": "Subraya que el canje ocurre pese a los ataques mutuos."
+        },
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Destaca los ataques mortales previos a la tregua, incluidos mineros atrapados."
+        },
+        {
+          "medio": "KSAT (AP)",
+          "enfoque": "Informa la entrada en vigor de la tregua y el canje pendiente."
+        }
+      ],
+      "coincidencias": "Coinciden en el canje y en la tregua de dos días.",
+      "diferencias": "Las cifras acumuladas del acuerdo varían entre fuentes (3.400 o 4.400 personas).",
+      "analisis": "Las treguas cortas sirven para generar confianza, pero no han frenado los ataques de largo alcance.",
+      "implicaciones": "Persiste el riesgo sobre infraestructura energética rusa y ucraniana.",
+      "que_vigilar": "Cumplimiento de la tregua; canje adicional previsto alrededor del 7 de enero.",
+      "fuentes": [
+        {
+          "medio": "Washington Post",
+          "titulo": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+          "url": "https://www.washingtonpost.com/world/2026/12/30/russia-ukraine-war-attack-prisoner-swap-ceasefire/c7723cec-042c-11f2-8f0a-79edf4db0f21_story.html"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+        },
+        {
+          "medio": "KSAT",
+          "titulo": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.ksat.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
+        }
+      ]
+    }
+  ],
+  "lectura_mercados": "Las bolsas de EE. UU. cayeron por tercera sesión: el S&P 500 perdió 0,84 % y el Dow cerca de 1 %, tras unas actas de la Fed más restrictivas. El crudo bajó cerca de 3 % por inventarios, aunque cierra el año con fuertes ganancias. El dólar saltó en Colombia y la TRM de fin de año quedó en $3.466,66. El riesgo en Ormuz puede revertir rápido la caída del petróleo.",
+  "agenda": [
+    "31 de diciembre–2 de enero: tregua de Año Nuevo en Ucrania y cierre del canje de prisioneros.",
+    "1 de enero de 2027: festivo; rigen el nuevo salario mínimo, el IVA a compras internacionales de bajo valor y la Ley de Rescate.",
+    "4 de enero de 2027: primera jornada del mercado cambiario colombiano en 2027.",
+    "Enero de 2027: decisión de Trump sobre Irán; admisión de demandas contra la Ley de Rescate.",
+    "26–27 de enero de 2027: reunión de política monetaria de la Fed.",
+    "Junio de 2027: vencen las facultades extraordinarias para la reforma del Estado."
+  ],
+  "balance_cobertura": "Se confirmaron 3 temas de Colombia y 4 del mundo con notas del 30 y 31 de diciembre; no se halló un cuarto tema colombiano con fuente del día. El dólar de cierre del 30 varía entre fuentes ($3.459–3.470); se usa la TRM oficial. En petróleo, un reporte da el Brent de marzo en US$84,30; se usa el contrato de febrero (US$87,03) citado por CNBC. Las cifras de masacres del balance de MinDefensa difieren entre medios y no se incluyeron. El número de tanqueros afectados en Ormuz varía entre tres y siete según la fuente. La información sobre Irán proviene en parte de blogs en vivo y agregadores. No se actualizaron oro, café ni COLCAP. Los datos macro se mantienen respecto a la edición anterior.",
+  "mercados": [
+    {
+      "id": "trm",
+      "nombre": "TRM oficial",
+      "grupo": "Divisas",
+      "unidad": "COP",
+      "decimales": 2,
+      "valor": 3466.66,
+      "variacion_pct": 1.38,
+      "variacion_mes_pct": null,
+      "vigencia": "Vigente 31 dic–4 ene",
+      "fuente": "Superfinanciera (vía Teleantioquia)"
+    },
+    {
+      "id": "brent",
+      "nombre": "Petróleo Brent",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 87.03,
+      "variacion_pct": -2.62,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 30 dic (contrato feb.)",
+      "fuente": "CNBC"
+    },
+    {
+      "id": "wti",
+      "nombre": "Petróleo WTI",
+      "grupo": "Materias primas",
+      "unidad": "USD/bbl",
+      "decimales": 2,
+      "valor": 76.36,
+      "variacion_pct": -3.26,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 30 dic",
+      "fuente": "CNBC"
+    },
+    {
+      "id": "sp500",
+      "nombre": "S&P 500",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 7331.44,
+      "variacion_pct": -0.84,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 30 dic",
+      "fuente": "AP vía Yahoo Finance"
+    },
+    {
+      "id": "nasdaq",
+      "nombre": "Nasdaq Composite",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 24729.82,
+      "variacion_pct": -0.83,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 30 dic",
+      "fuente": "AP vía Yahoo Finance"
+    },
+    {
+      "id": "dow",
+      "nombre": "Dow Jones",
+      "grupo": "Bolsas",
+      "unidad": "pts",
+      "decimales": 2,
+      "valor": 49962.51,
+      "variacion_pct": -0.98,
+      "variacion_mes_pct": null,
+      "vigencia": "Cierre 30 dic",
+      "fuente": "AP vía Yahoo Finance"
+    }
+  ],
+  "macro": [
+    {
+      "nombre": "Tasa Banco de la República",
+      "valor": "12,50 %",
+      "fecha_dato": "Decisión del 18 dic 2026",
+      "fuente": "Banco de la República",
+      "url": "https://www.banrep.gov.co/en/news/board-directors/december-2026",
+      "comentario": "Alza de 25 pb por mayoría (4 a favor, 2 por mantener, 1 por bajar 50 pb)."
+    },
+    {
+      "nombre": "Proyección de inflación BanRep (cierre 2026)",
+      "valor": "7,1 %",
+      "fecha_dato": "Informe de Política Monetaria, publicado 4 nov 2026",
+      "fuente": "El Espectador / Moncloa.com",
+      "url": "https://www.elespectador.com/economia/macroeconomia/hacia-donde-va-la-inflacion-y-la-economia-colombiana-esto-dice-el-banco-de-la-republica/",
+      "comentario": "Sube desde 6,9 %; 4,8 % a fines de 2027. PIB 2,0 % en 2026 y 1,7 % en 2027. Causa principal: El Niño."
+    },
+    {
+      "nombre": "Inflación anual Colombia",
+      "valor": "6,62 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "DANE (vía Infobae)",
+      "url": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-el-dane-revelo-el-dato-de-inflacion-de-noviembre-de-2026-clave-para-el-aumento-del-sueldo-de-millones-de-trabajadores/",
+      "comentario": "Sube desde 6,30 % en octubre; la más alta desde julio de 2024. Mensual 0,37 %."
+    },
+    {
+      "nombre": "PIB Colombia",
+      "valor": "+0,5 % anual",
+      "fecha_dato": "Tercer trimestre 2026 (preliminar)",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/economia-apenas-crecio-0-5-en-tercer-trimestre-el-menor-crecimiento-del-ano-4526673",
+      "comentario": "−0,8 % frente al segundo trimestre; acumulado enero–septiembre +2,1 %."
+    },
+    {
+      "nombre": "Desempleo Colombia",
+      "valor": "8,4 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "DANE (vía El Nuevo Siglo)",
+      "url": "https://www.elnuevosiglo.com.co/economia/desempleo-en-colombia-se-ubico-en-84-durante-octubre",
+      "comentario": "Frente a 8,2 % en octubre de 2025; 325.000 ocupados menos."
+    },
+    {
+      "nombre": "Exportaciones Colombia",
+      "valor": "US$5.410,7 millones",
+      "fecha_dato": "Septiembre 2026",
+      "fuente": "DANE (vía La República)",
+      "url": "https://www.larepublica.co/economia/balance-de-exportaciones-con-corte-a-septiembre-y-en-lo-corrido-del-ano-4517438",
+      "comentario": "+16,4 % anual, mayor nivel desde julio de 2022; enero–septiembre +13,3 %."
+    },
+    {
+      "nombre": "Tasa Banco de Inglaterra",
+      "valor": "4,00 %",
+      "fecha_dato": "Decisión del 17 dic 2026",
+      "fuente": "Banco de Inglaterra (vía Morningstar)",
+      "url": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17",
+      "comentario": "Mantuvo la tasa en votación 5–4, contra la expectativa de un alza."
+    },
+    {
+      "nombre": "Tasa Reserva Federal (EE. UU.)",
+      "valor": "4,00 %–4,25 %",
+      "fecha_dato": "Decisión del 9 dic 2026",
+      "fuente": "Reserva Federal (vía CBS News)",
+      "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+      "comentario": "Alza de 25 pb, unánime; la mediana proyecta 4,6 % a fines de 2027."
+    },
+    {
+      "nombre": "Salario mínimo 2027",
+      "valor": "$1.927.746 (+10,1 %)",
+      "fecha_dato": "Decreto 1985 de 2026",
+      "fuente": "Gobierno (vía El Tiempo)",
+      "url": "https://www.eltiempo.com/economia/sectores/gobierno-de-de-la-espriella-expidio-decreto-que-oficializa-aumento-del-salario-minimo-para-2027-en-colombia-asi-quedo-y-fecha-desde-la-que-aplicara-3611671",
+      "comentario": "Rige desde el 1 de enero de 2027; auxilio de transporte $294.254."
+    },
+    {
+      "nombre": "Desempleo EE. UU.",
+      "valor": "4,0 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+      "comentario": "Las nóminas cayeron en 6.000; la baja del desempleo refleja una fuerza laboral más pequeña."
+    },
+    {
+      "nombre": "Tasa Banco de México",
+      "valor": "6,25 %",
+      "fecha_dato": "Decisión del 5 nov 2026",
+      "fuente": "El Financiero",
+      "url": "https://elfinanciero.com.mx/economia/2026/11/05/tasa-de-interes-del-banco-de-mexico-en-cuanto-quedo-hoy-5-de-noviembre",
+      "comentario": "Recorte sorpresivo, en contraste con las alzas del Banco de Inglaterra y la Fed."
+    },
+    {
+      "nombre": "Precios al productor China (PPI)",
+      "valor": "+5,7 %",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/09/china-wholesale-inflation-rises-consumer.html",
+      "comentario": "Máximo desde junio de 2022; la inflación al consumidor bajó a 0,7 %."
+    },
+    {
+      "nombre": "Superávit comercial China (ene–oct)",
+      "valor": "US$1,04 billones",
+      "fecha_dato": "Octubre 2026",
+      "fuente": "ABC News (AP)",
+      "url": "https://abcnews.com/US/wireStory/china-trade-surplus-exceeded-1-trillion-2nd-straight-137999886",
+      "comentario": "Exportaciones +35,2 % anual en octubre."
+    },
+    {
+      "nombre": "Inflación EE. UU. (mensual)",
+      "valor": "−0,1 %",
+      "fecha_dato": "Noviembre 2026",
+      "fuente": "BLS (vía Forex Fundamentals)",
+      "url": "https://forexfundamentals.com/economic-calendar/us-cpi/2026-12-10",
+      "comentario": "Anual 3,7 %; subyacente anual 2,9 % y mensual 0,2 %. La gasolina explicó la baja mensual."
+    },
+    {
+      "nombre": "Proyección de crecimiento OCDE (Colombia 2027)",
+      "valor": "2,1 %",
+      "fecha_dato": "Estudio Económico, 20 nov 2026",
+      "fuente": "OCDE (vía La República)",
+      "url": "https://www.larepublica.co/economia/la-ocde-presento-el-informe-de-estudios-economicos-de-la-ocde-colombia-2026-4528958",
+      "comentario": "Prevé 2,6 % en 2026, inflación de 5,9 % en 2027 y déficit de 7,2 % del PIB."
+    },
+    {
+      "nombre": "Nivel de embalses (Colombia)",
+      "valor": "74,69 %",
+      "fecha_dato": "9 dic 2026",
+      "fuente": "XM (vía La FM)",
+      "url": "https://www.lafm.com.co/economia/ecopetrol-suministro-diesel-termolectricas-fenomeno-el-nino-419778",
+      "comentario": "Por debajo del 80 % esperado; El Niño tendría su pico entre diciembre y enero."
+    }
+  ],
+  "cobertura": {
+    "total_articulos": 24,
+    "medios": [
+      {
+        "medio": "Infobae",
+        "articulos": 3,
+        "ok": true
+      },
+      {
+        "medio": "CNBC",
+        "articulos": 3,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Minuto30",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Al Jazeera",
+        "articulos": 2,
+        "ok": true
+      },
+      {
+        "medio": "Noticias RCN",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Teleantioquia",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "El Espectador",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CoinDesk",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Yahoo Finance",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Liveuamap",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "CNN",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Fox News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "PBS",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Washington Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "KSAT",
+        "articulos": 1,
+        "ok": true
+      }
+    ]
+  },
+  "uso": null
+}

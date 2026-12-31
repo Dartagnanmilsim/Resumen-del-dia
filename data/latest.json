@@ -1,389 +1,359 @@
 {
-  "fecha": "2026-12-30",
-  "generado": "2026-12-30T10:40:41.452577Z",
+  "fecha": "2026-12-31",
+  "generado": "2026-12-31T10:39:48.442277Z",
   "modelo": null,
   "demo": false,
-  "titular_del_dia": "Colombia y Cuba chocan en la ONU por el ataque de EE. UU., que el Consejo de Seguridad discute sin tomar medidas; desde el 1 de enero rige el IVA a compras internacionales de bajo valor.",
+  "titular_del_dia": "La Fed anticipa más alzas de tasas y el dólar cierra el año en $3.466 en Colombia, mientras la Ley de Rescate enfrenta nuevas demandas y crece la tensión en Ormuz.",
   "lo_esencial": [
-    "El embajador Gaona llamó \"infame\" al régimen cubano en la ONU; Cuba respondió que el Gobierno colombiano irá al \"basurero de la historia\".",
-    "El Consejo de Seguridad cerró sin acción su sesión sobre el ataque a La Habana; Guterres lo calificó de violación del derecho internacional.",
-    "Desde el 1 de enero, envíos internacionales de hasta US$200 pagarán IVA del 19 % por la Ley de Rescate.",
-    "El ELN llamó a un \"frente común\" para sacar del poder a De la Espriella en 2027; el Gobierno suma 233 extradiciones.",
-    "Irán condiciona el diálogo; según un funcionario de EE. UU., Trump evalúa reanudar la guerra.",
-    "Rusia y Ucrania canjean 1.400 prisioneros el 30 y 31 de diciembre; Zelenski alerta de un ataque de fin de año."
+    "La TRM de fin de año es $3.466,66 (+1,4 %) y rige hasta el 4 de enero.",
+    "Las actas de la Fed muestran que casi todos sus miembros ven apropiadas nuevas alzas de tasas; Wall Street y el petróleo cayeron.",
+    "Nuevas demandas buscan tumbar las facultades del presidente para reformar el Estado y el traslado de CDT no reclamados.",
+    "MinDefensa reporta caída de 50 % en hurtos y de 1,3 % en homicidios en 133 días; otros delitos aumentaron, según la prensa.",
+    "Trump evalúa reanudar ataques a Irán mientras tanqueros chocan con minas cerca de Ormuz.",
+    "Cuba descarta negociar con EE. UU.; Rusia y Ucrania canjean prisioneros y entran en tregua de Año Nuevo."
   ],
   "colombia": [
     {
-      "titulo": "Choque Colombia–Cuba en el Consejo de Seguridad de la ONU",
-      "categoria": "Relaciones exteriores",
+      "titulo": "El dólar cierra 2026 al alza: TRM de $3.466,66 para fin de año",
+      "categoria": "Economía",
       "importancia": 5,
-      "resumen": "En la sesión de emergencia del 29 de diciembre por el ataque de EE. UU. a La Habana, el embajador Mauricio Gaona calificó de \"infame\" al régimen cubano y recordó su acogida a guerrillas como el ELN y las FARC. El representante cubano, Ernesto Soberón, respondió que el Gobierno colombiano irá al \"basurero de la historia\" y negó que Cuba sea una amenaza.",
-      "por_que_importa": "Ubica a Colombia como el aliado regional más visible de Washington en la crisis con Cuba, en un momento en que la mayoría del Consejo criticó el ataque.",
+      "resumen": "El dólar subió con fuerza el 30 de diciembre: según Semana y RCN se negoció en promedio a $3.466,43, $46,79 más que la TRM del día, con máximo de $3.495. La TRM del 31 de diciembre quedó en $3.466,66 y rige hasta el lunes 4 de enero por el festivo de Año Nuevo.",
+      "por_que_importa": "Es la tasa de cierre de año: la usan empresas y personas para valorar activos y pasivos en dólares en estados financieros y declaraciones tributarias.",
       "perspectivas": [
         {
           "medio": "Semana",
-          "enfoque": "Destaca la dureza de la respuesta cubana: \"Cuba estalla contra Colombia\"."
+          "enfoque": "Destaca que la divisa está \"más cara\" en la última jornada del año."
         },
         {
-          "medio": "Cambio",
-          "enfoque": "Reconstruye el cruce de intervenciones entre Gaona, Soberón y el embajador de EE. UU., Mike Waltz."
+          "medio": "Noticias RCN",
+          "enfoque": "Habla de una \"fuerte subida\" sorpresiva antes de finalizar 2026 y detalla máximos y mínimos."
         },
         {
-          "medio": "El Colombiano",
-          "enfoque": "Pone en primer plano la frase de Gaona: un poder que reprime a millones \"es sencillamente una tiranía\"."
-        },
-        {
-          "medio": "Infobae",
-          "enfoque": "Enfatiza el respaldo de Bogotá a la operación de EE. UU. y las críticas históricas de Gaona a La Habana."
+          "medio": "Teleantioquia",
+          "enfoque": "Informa la TRM oficial del 31 de diciembre con fines prácticos."
         }
       ],
-      "coincidencias": "Todos los medios registran el cruce verbal y la frase cubana sobre el \"basurero de la historia\".",
-      "diferencias": "Difieren en el alcance del apoyo colombiano: Infobae lo describe como defensa explícita del ataque; otras notas lo centran en la crítica al régimen cubano.",
-      "analisis": "El Gobierno De la Espriella convierte la política exterior en extensión de su agenda de seguridad (ELN, narcotráfico). Semana y Cambio resaltan el costo diplomático del cruce; Infobae y El Colombiano, la firmeza del discurso.",
-      "implicaciones": "Empresas con negocios en Cuba o con exposición a turismo y comercio caribeño deben prever más fricción diplomática. Riesgo bajo para el comercio total, que es marginal.",
-      "que_vigilar": "Si La Habana o Bogotá toman medidas formales sobre relaciones bilaterales; posición de otros gobiernos latinoamericanos.",
+      "coincidencias": "Coinciden en el promedio de $3.466,43 y en el alza cercana a $47.",
+      "diferencias": "Las cifras de cierre varían entre fuentes ($3.459 a $3.470) según la métrica (promedio o último precio).",
+      "analisis": "El alza coincide con un dólar global más firme tras las actas hawkish de la Fed y la caída del petróleo, dos factores que suelen presionar al peso. Las notas consultadas no atribuyen el movimiento a una causa única.",
+      "implicaciones": "Importadores enfrentan un costo mayor en enero; la TRM del 31 de diciembre afecta el ajuste por diferencia en cambio en balances de 2026.",
+      "que_vigilar": "Apertura del lunes 4 de enero; petróleo y tono de la Fed.",
       "fuentes": [
         {
           "medio": "Semana",
-          "titulo": "Cuba estalla contra Colombia en la ONU y lo manda al “basurero de la historia” por defender ataque de EE.UU.",
-          "url": "https://www.semana.com/mundo/articulo/cuba-estalla-contra-colombia-en-la-onu-y-lo-manda-al-basurero-de-la-historia-por-defender-ataque-de-ee-uu/202625/"
+          "titulo": "Así cerró el precio del dólar hoy, 30 de diciembre: la moneda estadounidense está más cara",
+          "url": "https://www.semana.com/economia/macroeconomia/articulo/asi-cerro-el-precio-del-dolar-hoy-30-de-diciembre-la-moneda-estadounidense-esta-mas-cara/202616/"
         },
         {
-          "medio": "Cambio",
-          "titulo": "Colombia y Cuba chocan en la ONU por el ataque de Estados Unidos: qué dijeron Gaona y Soberón",
-          "url": "https://cambiocolombia.com/internacional/articulo/2026/12/el-basurero-de-la-historia-y-los-dos-asientos-de-washington-asi-fue-el-cruce-entre-colombia-y-cuba-en-la-onu"
+          "medio": "Noticias RCN",
+          "titulo": "Dólar sorprendió con fuerte subida en Colombia antes de finalizar 2026: así cerró hoy",
+          "url": "https://www.noticiasrcn.com/economia/precio-del-dolar-hoy-30-de-diciembre-asi-cerro-1096305"
         },
         {
-          "medio": "El Colombiano",
-          "titulo": "Mauricio Gaona sobre Cuba ante la ONU: “Un poder que reprime la libertad de millones es sencillamente una tiranía”",
-          "url": "https://www.elcolombiano.com/colombia/mauricio-gaona-habla-ante-onu-sobre-cuba-HG45343466"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Mauricio Gaona, embajador de Colombia ante la ONU, lanzó duras críticas contra el régimen cubano",
-          "url": "https://www.infobae.com/colombia/2026/12/29/mauricio-gaona-embajador-de-colombia-ante-la-onu-lanzo-duras-criticas-contra-el-regimen-cubano-el-lugar-de-cuba-en-la-historia-es-el-de-la-infamia/"
+          "medio": "Teleantioquia",
+          "titulo": "Dólar hoy en Colombia: TRM del 31 de diciembre",
+          "url": "https://www.teleantioquia.co/noticias/dolar-hoy-en-colombia-trm-del-31-de-diciembre-636499"
         }
       ]
     },
     {
-      "titulo": "Ley de Rescate: desde el 1 de enero, IVA del 19 % a compras internacionales de bajo valor",
-      "categoria": "Economía y política fiscal",
+      "titulo": "Nuevas demandas contra la Ley de Rescate: facultades para recortar el Estado y CDT no reclamados",
+      "categoria": "Política fiscal",
       "importancia": 5,
-      "resumen": "La Ley 2646 de 2026, sancionada el 24 de diciembre, elimina la exclusión de IVA para envíos de hasta US$200 por tráfico postal o entrega rápida desde el 1 de enero de 2027, incluidos los que llegan por casilleros. Infobae reporta además que los CDT no reclamados pasan a alimentar un fondo judicial ya existente.",
-      "por_que_importa": "Es el primer efecto tangible de la reforma para el consumidor y cambia la competencia entre comercio local y plataformas como Temu, Shein y Amazon.",
+      "resumen": "La congresista Laura Daniela Beltrán y el activista Alejo Vergel anunciaron una demanda contra el artículo 7 de la Ley 2646 de 2026, que da facultades al presidente para suprimir y fusionar entidades; piden suspenderlo provisionalmente. El activista Jerome Sanabria prepara otra contra el artículo que traslada los CDT no reclamados por más de tres años, por considerar que vulnera la propiedad privada.",
+      "por_que_importa": "Las facultades del artículo 7 son la base de la reforma que busca bajar 40 % el costo de la burocracia; si la Corte las suspende, el plan se frena.",
       "perspectivas": [
         {
-          "medio": "El Colombiano",
-          "enfoque": "Lo presenta como un \"golpe\" que arranca en enero, con IVA a compras en línea y celulares."
-        },
-        {
-          "medio": "Bloomberg Línea",
-          "enfoque": "Explica la mecánica del cobro y señala que el Gobierno tiene tres meses para eliminar el arancel de 0 % a envíos desde países sin tratado."
-        },
-        {
           "medio": "Infobae",
-          "enfoque": "Se centra en el bolsillo del usuario: alzas de precios en plataformas y el cambio sobre CDT no reclamados."
+          "enfoque": "Presenta la demanda como iniciativa de la oposición para tumbar las facultades de recorte de cargos."
         },
         {
-          "medio": "Cambio",
-          "enfoque": "Ordena el calendario de cobros 2027–2029 y advierte que varios alivios llegarán más tarde."
+          "medio": "Minuto30",
+          "enfoque": "Detalla el contenido jurídico de la demanda y la solicitud de suspensión provisional."
+        },
+        {
+          "medio": "Infobae (CDT)",
+          "enfoque": "Enfoca la demanda sobre CDT como defensa de la propiedad de los ahorradores."
         }
       ],
-      "coincidencias": "Coinciden en la fecha de entrada en vigor (1 de enero de 2027) y en el umbral de US$200.",
-      "diferencias": "Algunos medios subrayan el costo para el consumidor; otros, la nivelación de cargas con el comercio formal local. Ninguna fuente consultada detalla plazos para reclamar CDT.",
-      "analisis": "En la práctica, la medida iguala el tratamiento de IVA entre compras en plataformas extranjeras y comercio local. Infobae y El Colombiano destacan el mayor costo para el consumidor de compras de bajo monto.",
-      "implicaciones": "Comercio minorista local gana competitividad relativa; logística de casilleros y courier puede ver menos volumen. Las empresas deben revisar precios y retenciones de enero.",
-      "que_vigilar": "Decreto sobre aranceles de envíos de bajo valor; reglamentación del cobro por las plataformas; texto oficial sobre CDT no reclamados.",
+      "coincidencias": "Coinciden en que son anuncios o radicaciones recientes y que la Corte no se ha pronunciado.",
+      "diferencias": "Infobae enmarca las demandas en la confrontación con la oposición; Minuto30 se centra en los argumentos jurídicos.",
+      "analisis": "El Gobierno sostiene que la reforma del Estado es necesaria para la sostenibilidad fiscal; los demandantes alegan que las facultades son excesivas. La decisión dependerá de la Corte, que suele tardar meses.",
+      "implicaciones": "Contratistas y proveedores del Estado deben prever incertidumbre en la reestructuración. Bancos deben revisar sus procesos sobre CDT inactivos.",
+      "que_vigilar": "Admisión de las demandas y eventual decisión sobre suspensión provisional; primeros decretos de fusión.",
       "fuentes": [
         {
           "medio": "Infobae",
-          "titulo": "Gobierno de Abelardo de la Espriella incluyó cambios para los CDT en la Ley de Rescate: puede perder su dinero si no lo reclama",
-          "url": "https://www.infobae.com/colombia/2026/12/29/gobierno-de-abelardo-de-la-espriella-incluyo-cambios-para-los-cdt-en-la-ley-de-rescate-puede-perder-su-dinero-si-no-lo-reclama/"
+          "titulo": "Oposición anunció nueva demanda contra la Ley de Rescate de Abelardo de la Espriella: buscan tumbar artículo que le dio facultades al presidente para recorte de cargos públicos",
+          "url": "https://www.infobae.com/colombia/2026/12/30/oposicion-anuncio-nueva-demanda-contra-la-ley-de-rescate-de-abelardo-de-la-espriella-buscan-tumbar-articulo-que-le-dio-facultades-al-presidente-para-recorte-de-cargos-publicos/"
         },
         {
-          "medio": "El Colombiano",
-          "titulo": "Golpe de la Ley de Rescate arranca en enero con IVA de 19% a compras en línea y celulares",
-          "url": "https://www.elcolombiano.com/negocios/ley-rescate-fiscal-nuevos-impuestos-colombia-2027-FD45136740"
+          "medio": "Minuto30",
+          "titulo": "Nueva demanda contra la Ley de Rescate: quieren tumbar las facultades para recortar cargos",
+          "url": "https://www.minuto30.com/demanda-ley-de-rescate-articulo-7-facultades-recorte-cargos/2467220/"
         },
         {
-          "medio": "Bloomberg Línea",
-          "titulo": "Compras en Temu y Shein de hasta US$200 pagarían IVA de 19%: cómo se cobraría en cada pedido y desde qué fecha",
-          "url": "https://www.bloomberglinea.com/latinoamerica/colombia/compras-en-temu-y-shein-de-hasta-us200-pagarian-iva-de-19-como-se-cobraria-en-cada-pedido-y-desde-que-fecha/"
-        },
-        {
-          "medio": "Cambio",
-          "titulo": "Ley de Rescate: calendario de impuestos de 2027 a 2029 y fechas en que empieza cada cobro",
-          "url": "https://cambiocolombia.com/economia/articulo/2026/12/asi-es-el-calendario-de-los-impuestos-con-la-ley-de-rescate-los-cobros-tienen-fecha-pero-varios-alivios-tendran-que-esperar"
+          "medio": "Infobae",
+          "titulo": "Jerome Sanabria prepara demanda contra artículo de la Ley de Rescate Económico que ordena trasladar los CDT no reclamados",
+          "url": "https://www.infobae.com/colombia/2026/12/31/jerome-sanabria-prepara-demanda-contra-articulo-de-la-ley-de-rescate-economico-que-ordena-trasladar-los-cdt-no-reclamados/"
         }
       ]
     },
     {
-      "titulo": "ELN llama a un \"frente común\" para sacar del poder a De la Espriella; Gobierno suma 233 extradiciones",
+      "titulo": "Balance de seguridad de 133 días: caen hurtos y homicidios, suben otros delitos",
       "categoria": "Orden público",
       "importancia": 4,
-      "resumen": "En su mensaje de Año Nuevo, el ELN convocó a un \"frente de resistencia\" para poner fin al Gobierno en 2027 y advirtió que \"vienen tiempos de represión y guerra\". El mensaje no anuncia tregua ni ofensiva. El mismo día, el presidente informó que firmó 23 extradiciones más, para un total de 233 en 143 días de gobierno.",
-      "por_que_importa": "Confirma que no hay canal de diálogo con el ELN y que la confrontación seguirá en 2027, con riesgos para zonas como el Catatumbo y la infraestructura energética.",
+      "resumen": "El Ministerio de Defensa comparó el periodo del 7 de agosto al 17 de diciembre de 2026 con el mismo lapso de 2022. Los homicidios pasaron de 4.978 a 4.913 (−1,3 %) y el hurto a personas cayó 50 %. Reporta 283 toneladas de cocaína incautadas y 228 integrantes de grupos armados muertos en operaciones. Según IFM Noticias e Infobae, otros delitos como secuestro, terrorismo y ataques a la Fuerza Pública aumentaron.",
+      "por_que_importa": "La seguridad es la bandera del Gobierno; los datos definen el debate político de 2027 y el riesgo operativo para empresas en regiones.",
       "perspectivas": [
         {
+          "medio": "El Espectador",
+          "enfoque": "Destaca que el Gobierno compara sus cifras con el mandato de Petro."
+        },
+        {
           "medio": "Infobae",
-          "enfoque": "Destaca la frase \"tiempos de represión y guerra\" y, en otra nota, las críticas del jefe del ELN, Antonio García, a las recompensas del Gobierno."
+          "enfoque": "Equilibra el anuncio: bajan homicidios y masacres, pero otros delitos \"se dispararon\"."
+        },
+        {
+          "medio": "Semana",
+          "enfoque": "Pone el foco en las 228 bajas de integrantes de grupos armados."
         },
         {
           "medio": "Minuto30",
-          "enfoque": "Resalta el llamado a un frente común y describe la posición oficial como de cierre total."
-        },
-        {
-          "medio": "El Universal",
-          "enfoque": "Se enfoca en la cifra de extradiciones como indicador de la línea dura del Gobierno."
+          "enfoque": "Resalta la cifra absoluta de homicidios (4.913) y la incautación de cocaína."
         }
       ],
-      "coincidencias": "Todos reportan el llamado a un frente para sacar al presidente en 2027.",
-      "diferencias": "Infobae se detiene en las críticas del ELN a las recompensas; El Universal no vincula las extradiciones con el mensaje. No se encontró una respuesta oficial textual al mensaje.",
-      "analisis": "La estrategia oficial combina ofensiva militar, recompensas de $4.000–5.000 millones por cabecillas y extradiciones. El ELN, por su parte, la presenta como represión. Sin canal de diálogo, el escenario más probable es de confrontación sostenida.",
-      "implicaciones": "Empresas con operaciones en zonas de presencia del ELN (oleoductos, minería, transporte) deben mantener protocolos de seguridad reforzados en enero.",
-      "que_vigilar": "Ataques a infraestructura en las primeras semanas de 2027; respuesta formal del Gobierno al mensaje.",
+      "coincidencias": "Coinciden en la caída del 50 % en hurto a personas y en el periodo comparado.",
+      "diferencias": "Difieren en el énfasis: logros operativos frente a aumento de secuestro y terrorismo. Las cifras de masacres varían entre fuentes.",
+      "analisis": "La comparación con 2022 (primer año del gobierno anterior) es una elección del Ministerio. Semana señala que las cifras deberán contrastarse con registros forenses y judiciales.",
+      "implicaciones": "Las empresas con operaciones rurales deben seguir de cerca secuestro y extorsión, que no muestran mejora en las notas consultadas.",
+      "que_vigilar": "Cifras oficiales de cierre de año de Medicina Legal y la Policía.",
       "fuentes": [
         {
+          "medio": "El Espectador",
+          "titulo": "Gobierno De la Espriella asegura que mejoró cifras de seguridad frente al mandato de Petro",
+          "url": "https://www.elespectador.com/judicial/gobierno-de-la-espriella-asegura-que-mejoro-cifras-de-seguridad-frente-al-mandato-de-petro/"
+        },
+        {
           "medio": "Infobae",
-          "titulo": "En mensaje de Año Nuevo, el ELN planteó un “frente de resistencia” para sacar del poder a Abelardo de la Espriella en 2027",
-          "url": "https://www.infobae.com/colombia/2026/12/29/en-mensaje-de-ano-nuevo-el-eln-planteo-un-frente-de-resistencia-para-sacar-del-poder-a-abelardo-de-la-espriella-en-2027-vienen-tiempos-de-represion-y-guerra/"
+          "titulo": "Gobierno de Abelardo de la Espriella anunció que redujo homicidios y masacres en sus primeros cinco meses, pero otros delitos se dispararon",
+          "url": "https://www.infobae.com/colombia/2026/12/30/gobierno-de-abelardo-de-la-espriella-anuncio-que-redujo-homicidios-y-masacres-en-sus-primeros-cinco-meses-pero-otros-delitos-se-dispararon/"
+        },
+        {
+          "medio": "Semana",
+          "titulo": "MinDefensa reportó 228 bajas de integrantes de grupos al margen de la ley: este es el informe completo",
+          "url": "https://www.semana.com/nacion/articulo/mindefensa-reporto-228-bajas-de-integrantes-de-grupos-al-margen-de-la-ley-este-es-el-informe-completo/202614/"
         },
         {
           "medio": "Minuto30",
-          "titulo": "ELN llama a un frente común contra De la Espriella en 2027",
-          "url": "https://www.minuto30.com/eln-llama-a-un-frente-comun-de-lucha-para-sacar-del-poder-a-de-la-espriella-en-2027/2466906/"
-        },
-        {
-          "medio": "El Universal",
-          "titulo": "Abelardo de la Espriella firma 23 nuevas extradiciones y eleva la cifra a 233",
-          "url": "https://www.eluniversal.com.co/colombia/2026/12/29/abelardo-de-la-espriella-firma-23-nuevas-extradiciones-y-eleva-la-cifra-a-233/"
-        },
-        {
-          "medio": "Infobae",
-          "titulo": "Antonio García cuestionó las recompensas de De la Espriella contra el ELN",
-          "url": "https://www.infobae.com/colombia/2026/12/29/antonio-garcia-lider-del-eln-cuestiono-las-recompensas-que-ofrecio-abelardo-de-la-espriella-por-los-cabecillas-del-grupo-guerrillero-por-eso-pasa-lo-que-pasa/"
-        }
-      ]
-    },
-    {
-      "titulo": "Salud y recorte del Estado: plan de choque cerca de la meta y sindicatos en alerta",
-      "categoria": "Gobierno",
-      "importancia": 3,
-      "resumen": "Según Infobae, el Plan de Choque en Salud ha atendido a 1.652.855 personas, pero más de 200.000 pacientes siguen esperando respuesta y la entrega de medicamentos va en 84,82 %. Paralelamente, sindicatos del Ministerio de Educación rechazaron las órdenes de reducción de personal derivadas de la reforma que permite recortar el Estado hasta 40 %.",
-      "por_que_importa": "Salud y empleo público son los dos frentes donde la austeridad del Gobierno toca a más ciudadanos; ambos condicionan la gobernabilidad en 2027.",
-      "perspectivas": [
-        {
-          "medio": "Infobae",
-          "enfoque": "Mide el plan de salud con cifras de avance y destaca el rezago en pacientes y medicamentos."
-        },
-        {
-          "medio": "Red+ Noticias",
-          "enfoque": "Da voz a los trabajadores del Ministerio de Educación y su consigna \"No aceptaremos\" frente a la ministra Ilva Hoyos."
-        }
-      ],
-      "coincidencias": "Ambos temas muestran resultados parciales y resistencias a la reestructuración.",
-      "diferencias": "Infobae enfatiza avances con pendientes; Red+ se centra en el conflicto laboral.",
-      "analisis": "El Gobierno presenta el recorte como parte de su programa de austeridad; los trabajadores del Ministerio de Educación, según Red+, dicen que no lo aceptarán. La tensión podría escalar en enero.",
-      "implicaciones": "Proveedores del sector salud y contratistas del Estado deben anticipar cambios en contratación y pagos.",
-      "que_vigilar": "Decretos de fusión de ministerios y supresión de entidades; balance final del plan de choque.",
-      "fuentes": [
-        {
-          "medio": "Infobae",
-          "titulo": "Plan de Choque en Salud del Gobierno De la Espriella se acerca a la meta, pero más de 200.000 pacientes aún esperan respuesta",
-          "url": "https://www.infobae.com/colombia/2026/12/29/plan-de-choque-en-salud-del-gobierno-de-la-espriella-se-acerca-a-la-meta-pero-mas-de-200000-pacientes-aun-esperan-respuesta/"
-        },
-        {
-          "medio": "Red+ Noticias",
-          "titulo": "'No aceptaremos': Trabajadores del Ministerio de Educación alzan su voz contra Ilva Hoyos ante nueva realidad en Colombia",
-          "url": "https://redmas.com.co/colombia/no-aceptaremos-trabajadores-del-ministerio-de-educacion-alzan-su-voz-contra-ilva-hoyos-ante-nueva-realidad-en-colombia-20261229-0015.html"
+          "titulo": "Balance de seguridad de los 133 días: 4.913 homicidios y 283 toneladas de cocaína",
+          "url": "https://www.minuto30.com/balance-seguridad-133-dias-gobierno-de-la-espriella/2467240/"
         }
       ]
     }
   ],
   "mundo": [
     {
-      "titulo": "La ONU discute el ataque de EE. UU. a Cuba sin tomar medidas",
-      "categoria": "Geopolítica",
+      "titulo": "Actas de la Fed: casi todos ven más alzas de tasas; caen bolsas y petróleo",
+      "categoria": "Mercados y política monetaria",
       "importancia": 5,
-      "resumen": "El Consejo de Seguridad cerró el 29 de diciembre su sesión de emergencia, pedida por Cuba, sin adoptar ninguna acción. El secretario general, António Guterres, calificó el ataque al astillero naval de La Habana como \"violación del derecho internacional\". China, Rusia y Francia lo criticaron; EE. UU. lo defendió con apoyo de Colombia. Díaz-Canel lo llamó un ataque \"limitado pero injustificado\" con un herido.",
-      "por_que_importa": "Muestra el aislamiento diplomático de Washington en este tema y fija precedente sobre el uso de la fuerza en el hemisferio.",
+      "resumen": "Las actas de la reunión del 8–9 de diciembre, publicadas el 30, muestran que \"casi todos\" los participantes consideran apropiadas nuevas alzas y ven riesgos de inflación al alza; algunos no descartan subidas mayores a un cuarto de punto. El S&P 500 cayó 0,84 % y el Dow cerca de 1 %. El petróleo bajó cerca de 3 % por un aumento inesperado de 5 millones de barriles en inventarios de EE. UU.",
+      "por_que_importa": "Tasas más altas en EE. UU. encarecen el crédito externo y presionan al peso colombiano; el crudo más barato reduce ingresos petroleros.",
       "perspectivas": [
         {
-          "medio": "Al Jazeera",
-          "enfoque": "Encuadra el debate en el derecho internacional y el choque entre miembros del Consejo."
+          "medio": "CNBC",
+          "enfoque": "Subraya que algunos funcionarios están abiertos a alzas más grandes."
         },
         {
-          "medio": "The Washington Post",
-          "enfoque": "Subraya que aliados y rivales de EE. UU. coincidieron en criticar el ataque."
+          "medio": "CoinDesk",
+          "enfoque": "Describe una Fed \"en modo halcón total\" y el Nasdaq en mínimos de la sesión."
         },
-        {
-          "medio": "NPR",
-          "enfoque": "Pone el foco en la defensa de EE. UU.: según Trump, Cuba acumulaba armas y tecnología que amenazan a su país."
-        },
-        {
-          "medio": "UPI",
-          "enfoque": "Resalta el llamado del Consejo a una solución pacífica."
-        }
-      ],
-      "coincidencias": "Todos coinciden en que no hubo resolución y en la condena de Guterres.",
-      "diferencias": "Medios estadounidenses dan más espacio a la justificación de Washington (programa de drones y misiles); Al Jazeera, a la legalidad.",
-      "analisis": "EE. UU. usa su veto implícito para bloquear cualquier condena. El episodio refuerza la polarización regional entre gobiernos alineados con Trump y los críticos.",
-      "implicaciones": "Riesgo geopolítico en el Caribe; posible impacto en turismo y rutas marítimas. Volatilidad acotada en mercados.",
-      "que_vigilar": "Nuevas acciones militares, sanciones o represalias cubanas; votación en la Asamblea General.",
-      "fuentes": [
-        {
-          "medio": "Al Jazeera",
-          "titulo": "UN Security Council members spar over US strike on Cuba, international law",
-          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law"
-        },
-        {
-          "medio": "The Washington Post",
-          "titulo": "U.N. chief, U.S. allies and rivals criticize Cuba strikes at emergency meeting",
-          "url": "https://www.washingtonpost.com/national-security/2026/12/29/un-chief-china-russia-condemn-trumps-cuba-strikes-emergency-meeting/"
-        },
-        {
-          "medio": "NPR",
-          "titulo": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
-        },
-        {
-          "medio": "UPI",
-          "titulo": "U.N. Security Council calls for peaceful resolution between U.S., Cuba",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885"
-        }
-      ]
-    },
-    {
-      "titulo": "Irán condiciona el diálogo y Trump evalúa reanudar la guerra",
-      "categoria": "Geopolítica",
-      "importancia": 5,
-      "resumen": "Irán reiteró que una negociación directa con EE. UU. no tiene sentido si no incluye sanciones y el bloqueo. Según un funcionario estadounidense citado por Canal 12 de Israel, Trump considera \"seriamente\" reanudar la guerra, aunque no ha decidido. El Ejército de EE. UU. dijo haber destruido un dron marítimo iraní sospechoso de sembrar minas en Ormuz.",
-      "por_que_importa": "Ormuz es clave para el petróleo; una reanudación del conflicto presionaría al alza el crudo, con efecto directo en ingresos fiscales de Colombia.",
-      "perspectivas": [
-        {
-          "medio": "The Times of Israel",
-          "enfoque": "Prioriza la posibilidad de una nueva ofensiva de EE. UU."
-        },
-        {
-          "medio": "Critical Threats (AEI/ISW)",
-          "enfoque": "Detalla el incidente en Ormuz y la crisis interna iraní: escasez simultánea de electricidad, gas y gasolina."
-        }
-      ],
-      "coincidencias": "Coinciden en que el diálogo está estancado.",
-      "diferencias": "La prensa israelí enfatiza la opción militar; los análisis especializados, la fragilidad económica de Irán.",
-      "analisis": "Teherán busca alivio económico antes de negociar; Washington mantiene presión militar. La falta de canal directo eleva el riesgo de errores de cálculo.",
-      "implicaciones": "Prima de riesgo en petróleo y seguros marítimos. Exportadores de crudo colombianos podrían beneficiarse en precio, con más volatilidad.",
-      "que_vigilar": "Decisión de Trump en enero; nuevos incidentes en Ormuz.",
-      "fuentes": [
-        {
-          "medio": "The Times of Israel",
-          "titulo": "Dec. 29: Trump ‘seriously considering renewing Iran war’ — report",
-          "url": "https://www.timesofisrael.com/liveblog-december-29-2026/"
-        },
-        {
-          "medio": "Critical Threats",
-          "titulo": "Iran Update: December 29, 2026",
-          "url": "https://www.criticalthreats.org/analysis/iran-update-december-29-2026"
-        }
-      ]
-    },
-    {
-      "titulo": "Ucrania: canje de 1.400 prisioneros y alerta por ataque de Año Nuevo",
-      "categoria": "Geopolítica",
-      "importancia": 4,
-      "resumen": "Rusia y Ucrania intercambiarán 1.400 prisioneros el 30 y 31 de diciembre, última parte de un acuerdo por 3.400, según el negociador ruso Vladimir Medinsky. Las partes pactaron pausas de 48 horas en Año Nuevo y la Navidad ortodoxa. Zelenski advirtió que Rusia prepara un ataque masivo con misiles antes de la tregua.",
-      "por_que_importa": "Los gestos humanitarios conviven con la escalada militar; la guerra sigue afectando el suministro de energía global.",
-      "perspectivas": [
-        {
-          "medio": "Reuters (vía US News)",
-          "enfoque": "Informa el canje y las treguas como avances concretos."
-        },
-        {
-          "medio": "Al Jazeera",
-          "enfoque": "Destaca la advertencia de Zelenski sobre unos 70 misiles listos."
-        },
-        {
-          "medio": "Kyiv Post (ISW)",
-          "enfoque": "Reporta que ninguna de las partes avanzó en el terreno el 29 de diciembre."
-        }
-      ],
-      "coincidencias": "Coinciden en el canje y en la continuidad de los ataques con drones.",
-      "diferencias": "Difieren en el conteo de drones de la noche del 28 al 29 (169 frente a 299 según la fuente).",
-      "analisis": "Las treguas cortas no cambian la dinámica de desgaste. El canje se presenta como fruto de la mediación de EE. UU.",
-      "implicaciones": "Persisten riesgos para la infraestructura energética de Rusia y Ucrania, que sostiene precios altos del crudo.",
-      "que_vigilar": "Cumplimiento del canje y de la tregua; posible ataque de fin de año.",
-      "fuentes": [
-        {
-          "medio": "US News",
-          "titulo": "Russia, Ukraine to Exchange 1,400 Prisoners of War on December 30 to 31",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-29/russia-ukraine-to-exchange-1-400-prisoners-of-war-on-december-30-to-31"
-        },
-        {
-          "medio": "Al Jazeera",
-          "titulo": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike"
-        },
-        {
-          "medio": "Kyiv Post",
-          "titulo": "ISW Russian Offensive Campaign Assessment, December 29, 2026",
-          "url": "https://www.kyivpost.com/post/94199"
-        }
-      ]
-    },
-    {
-      "titulo": "Wall Street cae por tecnología y el Brent cierra bajo US$90",
-      "categoria": "Mercados",
-      "importancia": 3,
-      "resumen": "El 29 de diciembre el S&P 500 bajó 0,34 % a 7.393,40, el Nasdaq 0,61 % a 24.936,33 y el Dow 0,05 % a 50.455,94. Los rendimientos de los bonos subieron. El Brent cedió 78 centavos a US$89,37 pese a nuevos temores por ataques a buques en el Golfo, según Nation Thailand.",
-      "por_que_importa": "Cierre de año con tono defensivo; el petróleo sigue cerca de máximos del año (+~50 % en 2026), clave para la balanza colombiana.",
-      "perspectivas": [
         {
           "medio": "AP (vía Yahoo Finance)",
-          "enfoque": "Reporta el cierre general a la baja y la subida de rendimientos."
+          "enfoque": "Reporta la venta generalizada liderada por tecnología."
         },
         {
-          "medio": "Nation Thailand",
-          "enfoque": "Enfatiza que el Brent cayó pese a los ataques a tanqueros."
-        },
-        {
-          "medio": "Invezz",
-          "enfoque": "Explica por qué el crudo sube en 2026 pese a pronósticos de petróleo más barato en 2027."
+          "medio": "CNBC (petróleo)",
+          "enfoque": "Atribuye la caída del crudo a los inventarios, pese a los ataques a buques en Oriente Medio."
         }
       ],
-      "coincidencias": "Coinciden en la caída de bolsas y del crudo en la sesión.",
-      "diferencias": "Las cifras exactas de cierre del crudo difieren entre fuentes.",
-      "analisis": "El mercado sopesa riesgo geopolítico (Cuba, Irán, Ucrania) frente a expectativas de mayor oferta en 2027.",
-      "implicaciones": "Para Colombia, crudo alto sostiene ingresos de Ecopetrol y regalías; un dólar estable cerca de $3.400 ayuda a importadores.",
-      "que_vigilar": "Últimas sesiones del año; vencimiento del contrato de febrero del Brent el 30 de diciembre.",
+      "coincidencias": "Coinciden en el tono restrictivo de las actas y en la caída de los mercados.",
+      "diferencias": "Hay reportes distintos sobre el efecto en los bonos: uno señala alzas en el rendimiento a 30 años; otro, leves caídas.",
+      "analisis": "El mercado asigna alta probabilidad a una nueva alza en la reunión del 26–27 de enero, según el FedWatch de CME citado por la prensa. El ciclo alcista choca con un año de crudo alto.",
+      "implicaciones": "Empresas con deuda en dólares deben revisar coberturas; el diferencial de tasas con Colombia se estrecharía si la Fed sube y BanRep mantiene.",
+      "que_vigilar": "Reunión de la Fed del 26–27 de enero; datos de inflación de diciembre.",
       "fuentes": [
         {
+          "medio": "CNBC",
+          "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        },
+        {
+          "medio": "CoinDesk",
+          "titulo": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+          "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+        },
+        {
           "medio": "Yahoo Finance",
-          "titulo": "How major US stock indexes fared Tuesday 12/29/2026",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+          "titulo": "How major US stock indexes fared Wednesday 12/30/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
         },
         {
-          "medio": "Nation Thailand",
-          "titulo": "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks",
-          "url": "https://www.nationthailand.com/news/world/40075221"
+          "medio": "CNBC",
+          "titulo": "Oil down 3% as U.S. inventories rise, prices still up sharply for year",
+          "url": "https://www.cnbc.com/2026/12/30/oil-price-today-wti-brent-hormuz.html"
+        }
+      ]
+    },
+    {
+      "titulo": "Irán: minas en Ormuz y Trump evalúa reanudar ataques",
+      "categoria": "Geopolítica",
+      "importancia": 5,
+      "resumen": "Trump se reunió con su equipo de seguridad nacional en Mar-a-Lago para evaluar si reanuda operaciones de combate, según Al Jazeera; a la fecha de los reportes no había decidido. El canciller Araghchi dijo que Irán está \"más listo que nunca\" para la guerra. La Guardia Revolucionaria afirmó que tanqueros que usaban rutas no autorizadas chocaron con minas cerca de Ormuz; el número de buques varía entre reportes.",
+      "por_que_importa": "Una reanudación del conflicto en Ormuz es el principal riesgo al alza para el petróleo en 2027.",
+      "perspectivas": [
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Cubre en vivo los incendios de tanqueros y la respuesta desafiante de Araghchi."
         },
         {
-          "medio": "Invezz",
-          "titulo": "Why oil prices are rising despite forecasts of cheaper crude in 2027",
-          "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+          "medio": "Liveuamap (Radio del Ejército israelí)",
+          "enfoque": "Reporta que el ejército de Israel está en alerta por una posible decisión de Trump."
+        }
+      ],
+      "coincidencias": "Coinciden en que no hay negociación seria en curso.",
+      "diferencias": "El conteo de tanqueros afectados difiere entre fuentes (tres o siete).",
+      "analisis": "Teherán exige levantar sanciones y bloqueo antes de dialogar; Washington combina presión militar y canales indirectos. El rial superó los 3 millones por dólar en el mercado libre, según reportes.",
+      "implicaciones": "Prima de riesgo en fletes y seguros marítimos; el crudo podría revertir rápido la caída del 30 de diciembre.",
+      "que_vigilar": "Decisión de Trump; tráfico de tanqueros en Ormuz.",
+      "fuentes": [
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Iran war live: Araghchi says Iran ‘ready’ for war as Trump weighs strikes",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+        },
+        {
+          "medio": "Liveuamap",
+          "titulo": "The Israeli military is on alert for a possible decision by President Trump to launch strikes against Iran",
+          "url": "https://iran.liveuamap.com/en/2026/30-december-21-the-israeli-military-is-on-alert-for-a-possible"
+        }
+      ]
+    },
+    {
+      "titulo": "Cuba: sin negociación con EE. UU. y calma tensa en La Habana",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Un viceministro cubano dijo que no hay negociaciones con Washington tras los ataques del 28 de diciembre. Trump advirtió que su paciencia con la \"dictadura cubana\" no es ilimitada y que cualquier acción ofensiva tendría una respuesta más severa. Según Fox News, Cuba suspendió los vuelos de deportación y EE. UU. pidió a sus ciudadanos en la isla quedarse en casa y considerar salir.",
+      "por_que_importa": "La crisis se prolonga al nuevo año, con efectos en migración, turismo y en la relación de EE. UU. con América Latina.",
+      "perspectivas": [
+        {
+          "medio": "CNN",
+          "enfoque": "Destaca la negativa cubana a negociar."
+        },
+        {
+          "medio": "CNBC",
+          "enfoque": "Enfatiza la advertencia de Trump y la condena del secretario general de la ONU."
+        },
+        {
+          "medio": "Fox News",
+          "enfoque": "Se enfoca en las amenazas de resistencia de Cuba y la suspensión de vuelos de deportación."
+        },
+        {
+          "medio": "PBS",
+          "enfoque": "Describe la creciente crítica internacional y la calma tensa en La Habana."
+        },
+        {
+          "medio": "NBC News",
+          "enfoque": "Recoge que funcionarios consultados por la cadena consideran que los objetivos representaban poca amenaza para EE. UU."
+        }
+      ],
+      "coincidencias": "Coinciden en que no hay diálogo y en que Trump mantiene su decisión.",
+      "diferencias": "Los medios de EE. UU. difieren en el peso que dan a la justificación oficial: NBC recoge dudas de funcionarios; Fox enfatiza la postura desafiante de La Habana.",
+      "analisis": "Washington apuesta por la presión militar para forzar concesiones; La Habana busca respaldo internacional. El Papa pidió diálogo, según PBS.",
+      "implicaciones": "Aerolíneas y turismo en el Caribe enfrentan incertidumbre; posible presión migratoria regional.",
+      "que_vigilar": "Respuesta de La Habana a los \"términos\" de EE. UU. entregados por Rubio; nuevas acciones militares.",
+      "fuentes": [
+        {
+          "medio": "CNN",
+          "titulo": "Cuban diplomat says there is ‘no negotiation’ with the US after Havana strikes",
+          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "medio": "CNBC",
+          "titulo": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+        },
+        {
+          "medio": "Fox News",
+          "titulo": "Cuba threatens resistance against US military action, halts deportation flights",
+          "url": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
+        },
+        {
+          "medio": "PBS",
+          "titulo": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+          "url": "https://www.pbs.org/newshour/show/global-criticism-grows-after-u-s-strikes-on-cuba-as-trump-doubles-down-on-decision"
+        },
+        {
+          "medio": "NBC News",
+          "titulo": "Trump ‘did his duty’ with Cuba strike, U.S. ambassador tells U.N.",
+          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+        }
+      ]
+    },
+    {
+      "titulo": "Rusia y Ucrania canjean prisioneros y entran en tregua de Año Nuevo",
+      "categoria": "Geopolítica",
+      "importancia": 4,
+      "resumen": "Rusia y Ucrania intercambiaron 350 prisioneros por lado el 30 de diciembre en Bielorrusia, con mediación de EE. UU. y Emiratos, según el Ministerio de Defensa ruso. Ambas partes entraron en una tregua de dos días por Año Nuevo y prevén completar el canje. Los bombardeos continuaron hasta poco antes, con acusaciones mutuas de violar treguas previas.",
+      "por_que_importa": "Las pausas y canjes son señales de un proceso de negociación vivo, aunque frágil; el resultado incide en energía y granos.",
+      "perspectivas": [
+        {
+          "medio": "Washington Post (AP)",
+          "enfoque": "Subraya que el canje ocurre pese a los ataques mutuos."
+        },
+        {
+          "medio": "Al Jazeera",
+          "enfoque": "Destaca los ataques mortales previos a la tregua, incluidos mineros atrapados."
+        },
+        {
+          "medio": "KSAT (AP)",
+          "enfoque": "Informa la entrada en vigor de la tregua y el canje pendiente."
+        }
+      ],
+      "coincidencias": "Coinciden en el canje y en la tregua de dos días.",
+      "diferencias": "Las cifras acumuladas del acuerdo varían entre fuentes (3.400 o 4.400 personas).",
+      "analisis": "Las treguas cortas sirven para generar confianza, pero no han frenado los ataques de largo alcance.",
+      "implicaciones": "Persiste el riesgo sobre infraestructura energética rusa y ucraniana.",
+      "que_vigilar": "Cumplimiento de la tregua; canje adicional previsto alrededor del 7 de enero.",
+      "fuentes": [
+        {
+          "medio": "Washington Post",
+          "titulo": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+          "url": "https://www.washingtonpost.com/world/2026/12/30/russia-ukraine-war-attack-prisoner-swap-ceasefire/c7723cec-042c-11f2-8f0a-79edf4db0f21_story.html"
+        },
+        {
+          "medio": "Al Jazeera",
+          "titulo": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+        },
+        {
+          "medio": "KSAT",
+          "titulo": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "url": "https://www.ksat.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/"
         }
       ]
     }
   ],
-  "lectura_mercados": "Wall Street cerró el 29 de diciembre a la baja, arrastrada por tecnología: el Nasdaq perdió 0,61 %. El Brent bajó a US$89,37 pese a la tensión en el Golfo, aunque acumula una fuerte alza en el año. La TRM sube a $3.419,64 (+0,37 %). El riesgo geopolítico (Cuba, Irán, Ucrania) sigue siendo el principal motor de volatilidad para el cierre de año.",
+  "lectura_mercados": "Las bolsas de EE. UU. cayeron por tercera sesión: el S&P 500 perdió 0,84 % y el Dow cerca de 1 %, tras unas actas de la Fed más restrictivas. El crudo bajó cerca de 3 % por inventarios, aunque cierra el año con fuertes ganancias. El dólar saltó en Colombia y la TRM de fin de año quedó en $3.466,66. El riesgo en Ormuz puede revertir rápido la caída del petróleo.",
   "agenda": [
-    "30 y 31 de diciembre: canje de 1.400 prisioneros entre Rusia y Ucrania.",
-    "31 de diciembre: último día hábil del año en mercados.",
-    "1 de enero de 2027: rigen el nuevo salario mínimo, el IVA a compras internacionales de bajo valor y la Ley de Rescate.",
-    "Enero de 2027: Trump decidirá los próximos pasos con Irán.",
-    "Marzo de 2027: plazo de tres meses para que el Gobierno decida sobre aranceles a envíos de bajo valor.",
+    "31 de diciembre–2 de enero: tregua de Año Nuevo en Ucrania y cierre del canje de prisioneros.",
+    "1 de enero de 2027: festivo; rigen el nuevo salario mínimo, el IVA a compras internacionales de bajo valor y la Ley de Rescate.",
+    "4 de enero de 2027: primera jornada del mercado cambiario colombiano en 2027.",
+    "Enero de 2027: decisión de Trump sobre Irán; admisión de demandas contra la Ley de Rescate.",
+    "26–27 de enero de 2027: reunión de política monetaria de la Fed.",
     "Junio de 2027: vencen las facultades extraordinarias para la reforma del Estado."
   ],
-  "balance_cobertura": "Se confirmaron 4 temas por sección con notas del 29 de diciembre. La cobertura colombiana del choque con Cuba en la ONU varía en el tono: Semana y Cambio enfatizan la réplica cubana; El Colombiano e Infobae, el discurso de Gaona. Una nota afirma que hubo ruptura de relaciones entre Colombia y Cuba, pero no se pudo confirmar con una segunda fuente y se dejó fuera; tampoco se confirmó con varias fuentes que Cuba rompió relaciones con EE. UU. No se halló una respuesta oficial textual al mensaje del ELN. Sobre crudo: el Brent de Nation Thailand (89,37) no coincide con el de Investing (88,80); el WTI aparece en 78,93 y 78,72 según la fuente, por lo que su variación se deja en blanco. El cambio sobre reglas de traslado a Colpensiones solo apareció en un boletín y no se incluyó. No se actualizaron oro, café ni COLCAP por falta de fuentes fechadas confiables. Los datos macro se mantienen respecto a la edición anterior.",
+  "balance_cobertura": "Se confirmaron 3 temas de Colombia y 4 del mundo con notas del 30 y 31 de diciembre; no se halló un cuarto tema colombiano con fuente del día. El dólar de cierre del 30 varía entre fuentes ($3.459–3.470); se usa la TRM oficial. En petróleo, un reporte da el Brent de marzo en US$84,30; se usa el contrato de febrero (US$87,03) citado por CNBC. Las cifras de masacres del balance de MinDefensa difieren entre medios y no se incluyeron. El número de tanqueros afectados en Ormuz varía entre tres y siete según la fuente. La información sobre Irán proviene en parte de blogs en vivo y agregadores. No se actualizaron oro, café ni COLCAP. Los datos macro se mantienen respecto a la edición anterior.",
   "mercados": [
     {
       "id": "trm",
@@ -391,10 +361,10 @@
       "grupo": "Divisas",
       "unidad": "COP",
       "decimales": 2,
-      "valor": 3419.64,
-      "variacion_pct": 0.37,
+      "valor": 3466.66,
+      "variacion_pct": 1.38,
       "variacion_mes_pct": null,
-      "vigencia": "Vigente 30 dic",
+      "vigencia": "Vigente 31 dic–4 ene",
       "fuente": "Superfinanciera (vía Teleantioquia)"
     },
     {
@@ -403,11 +373,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 89.37,
-      "variacion_pct": -0.87,
+      "valor": 87.03,
+      "variacion_pct": -2.62,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 29 dic",
-      "fuente": "Nation Thailand"
+      "vigencia": "Cierre 30 dic (contrato feb.)",
+      "fuente": "CNBC"
     },
     {
       "id": "wti",
@@ -415,11 +385,11 @@
       "grupo": "Materias primas",
       "unidad": "USD/bbl",
       "decimales": 2,
-      "valor": 78.93,
-      "variacion_pct": null,
+      "valor": 76.36,
+      "variacion_pct": -3.26,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 29 dic",
-      "fuente": "Nation Thailand (cifras discrepantes)"
+      "vigencia": "Cierre 30 dic",
+      "fuente": "CNBC"
     },
     {
       "id": "sp500",
@@ -427,10 +397,10 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 7393.4,
-      "variacion_pct": -0.34,
+      "valor": 7331.44,
+      "variacion_pct": -0.84,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 29 dic",
+      "vigencia": "Cierre 30 dic",
       "fuente": "AP vía Yahoo Finance"
     },
     {
@@ -439,10 +409,10 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 24936.33,
-      "variacion_pct": -0.61,
+      "valor": 24729.82,
+      "variacion_pct": -0.83,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 29 dic",
+      "vigencia": "Cierre 30 dic",
       "fuente": "AP vía Yahoo Finance"
     },
     {
@@ -451,10 +421,10 @@
       "grupo": "Bolsas",
       "unidad": "pts",
       "decimales": 2,
-      "valor": 50455.94,
-      "variacion_pct": -0.05,
+      "valor": 49962.51,
+      "variacion_pct": -0.98,
       "variacion_mes_pct": null,
-      "vigencia": "Cierre 29 dic",
+      "vigencia": "Cierre 30 dic",
       "fuente": "AP vía Yahoo Finance"
     }
   ],
@@ -589,20 +559,25 @@
     }
   ],
   "cobertura": {
-    "total_articulos": 26,
+    "total_articulos": 24,
     "medios": [
       {
         "medio": "Infobae",
-        "articulos": 5,
+        "articulos": 3,
         "ok": true
       },
       {
-        "medio": "Cambio",
+        "medio": "CNBC",
+        "articulos": 3,
+        "ok": true
+      },
+      {
+        "medio": "Semana",
         "articulos": 2,
         "ok": true
       },
       {
-        "medio": "El Colombiano",
+        "medio": "Minuto30",
         "articulos": 2,
         "ok": true
       },
@@ -612,62 +587,22 @@
         "ok": true
       },
       {
-        "medio": "Semana",
+        "medio": "Noticias RCN",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Bloomberg Línea",
+        "medio": "Teleantioquia",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Minuto30",
+        "medio": "El Espectador",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "El Universal",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Red+ Noticias",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "The Washington Post",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "NPR",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "UPI",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "The Times of Israel",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Critical Threats",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "US News",
-        "articulos": 1,
-        "ok": true
-      },
-      {
-        "medio": "Kyiv Post",
+        "medio": "CoinDesk",
         "articulos": 1,
         "ok": true
       },
@@ -677,12 +612,37 @@
         "ok": true
       },
       {
-        "medio": "Nation Thailand",
+        "medio": "Liveuamap",
         "articulos": 1,
         "ok": true
       },
       {
-        "medio": "Invezz",
+        "medio": "CNN",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Fox News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "PBS",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "NBC News",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "Washington Post",
+        "articulos": 1,
+        "ok": true
+      },
+      {
+        "medio": "KSAT",
         "articulos": 1,
         "ok": true
       }
